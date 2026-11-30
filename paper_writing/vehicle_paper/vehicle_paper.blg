@@ -1,27 +1,27 @@
 [0] Config.pm:328> INFO - This is Biber 2.21
 [0] Config.pm:331> INFO - Logfile is 'vehicle_paper.blg'
-[191] biber-MSWIN64:342> INFO - === 
-[257] Biber.pm:421> INFO - Reading 'vehicle_paper.bcf'
-[485] Biber.pm:1002> INFO - Found 39 citekeys in bib section 0
-[517] Biber.pm:4487> INFO - Processing section 0
-[533] Biber.pm:4678> INFO - Looking for bibtex file 'DCE_lit_review.bib' for section 0
-[601] bibtex.pm:1713> INFO - LaTeX decoding ...
-[742] bibtex.pm:1519> INFO - Found BibTeX data source 'DCE_lit_review.bib'
-[918] Biber.pm:4678> INFO - Looking for bibtex file 'used_EV_lit_review.bib' for section 0
-[986] bibtex.pm:1713> INFO - LaTeX decoding ...
-[1015] bibtex.pm:1519> INFO - Found BibTeX data source 'used_EV_lit_review.bib'
-[1148] Biber.pm:4678> INFO - Looking for bibtex file 'Used EV.bib' for section 0
-[1242] bibtex.pm:1713> INFO - LaTeX decoding ...
-[1354] bibtex.pm:1519> INFO - Found BibTeX data source 'Used EV.bib'
-[1445] Biber.pm:4678> INFO - Looking for bibtex file 'EV battery.bib' for section 0
-[1514] bibtex.pm:1713> INFO - LaTeX decoding ...
-[1626] bibtex.pm:1519> INFO - Found BibTeX data source 'EV battery.bib'
-[1784] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[1784] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
-[1784] Biber.pm:4307> INFO - Sorting list 'nyt/global//global/global/global' of type 'entry' with template 'nyt' and locale 'en-US'
-[1784] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
-[1892] bbl.pm:676> INFO - Writing 'vehicle_paper.bbl' with encoding 'UTF-8'
-[1950] bbl.pm:779> INFO - Output to vehicle_paper.bbl
-[1950] Biber.pm:132> WARN - Duplicate entry key: 'englerCausalEffectReligious2019' in file 'EV battery.bib', skipping ...
-[1950] Biber.pm:132> WARN - Duplicate entry key: 'prietoUsingHedonicPrice2015' in file 'EV battery.bib', skipping ...
-[1951] Biber.pm:134> INFO - WARNINGS: 2
+[393] biber-MSWIN64:342> INFO - === 
+[468] Biber.pm:421> INFO - Reading 'vehicle_paper.bcf'
+[968] Biber.pm:1002> INFO - Found 40 citekeys in bib section 0
+[1080] Biber.pm:4487> INFO - Processing section 0
+[1126] Biber.pm:4678> INFO - Looking for bibtex file 'DCE_lit_review.bib' for section 0
+[1267] bibtex.pm:1713> INFO - LaTeX decoding ...
+[1800] bibtex.pm:1519> INFO - Found BibTeX data source 'DCE_lit_review.bib'
+[2440] Biber.pm:4678> INFO - Looking for bibtex file 'used_EV_lit_review.bib' for section 0
+[2568] bibtex.pm:1713> INFO - LaTeX decoding ...
+[2673] bibtex.pm:1519> INFO - Found BibTeX data source 'used_EV_lit_review.bib'
+[3040] Biber.pm:4678> INFO - Looking for bibtex file 'Used EV.bib' for section 0
+[3184] bibtex.pm:1713> INFO - LaTeX decoding ...
+[3458] bibtex.pm:1519> INFO - Found BibTeX data source 'Used EV.bib'
+[3821] Biber.pm:4678> INFO - Looking for bibtex file 'EV battery.bib' for section 0
+[3962] bibtex.pm:1713> INFO - LaTeX decoding ...
+[4326] bibtex.pm:1519> INFO - Found BibTeX data source 'EV battery.bib'
+[4725] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[4725] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[4726] Biber.pm:4307> INFO - Sorting list 'nyt/global//global/global/global' of type 'entry' with template 'nyt' and locale 'en-US'
+[4726] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[5130] bbl.pm:676> INFO - Writing 'vehicle_paper.bbl' with encoding 'UTF-8'
+[5305] bbl.pm:779> INFO - Output to vehicle_paper.bbl
+[5305] Biber.pm:132> WARN - Duplicate entry key: 'englerCausalEffectReligious2019' in file 'EV battery.bib', skipping ...
+[5306] Biber.pm:132> WARN - Duplicate entry key: 'prietoUsingHedonicPrice2015' in file 'EV battery.bib', skipping ...
+[5306] Biber.pm:134> INFO - WARNINGS: 2

@@ -1469,6 +1469,71 @@
       \verb https://www.tandfonline.com/doi/full/10.1080/15568318.2025.2572827
       \endverb
     \endentry
+    \entry{prietoUsingHedonicPrice2015}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=b45a8e7593a5b6f2ec8972bfa4ca0098}{%
+           family={Prieto},
+           familyi={P\bibinitperiod},
+           given={Marc},
+           giveni={M\bibinitperiod}}}%
+        {{hash=fcfcc1673c49a5bf8057d2f39070c7f6}{%
+           family={Caemmerer},
+           familyi={C\bibinitperiod},
+           given={Barbara},
+           giveni={B\bibinitperiod}}}%
+        {{hash=b5e2df74c0843a1cba2f53b7b9c23edc}{%
+           family={Baltas},
+           familyi={B\bibinitperiod},
+           given={George},
+           giveni={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{e926abb4b95be35932d12d7439fec57c}
+      \strng{fullhash}{909668b665b2c6eb6e051abf8ebb7569}
+      \strng{fullhashraw}{909668b665b2c6eb6e051abf8ebb7569}
+      \strng{bibnamehash}{909668b665b2c6eb6e051abf8ebb7569}
+      \strng{authorbibnamehash}{909668b665b2c6eb6e051abf8ebb7569}
+      \strng{authornamehash}{e926abb4b95be35932d12d7439fec57c}
+      \strng{authorfullhash}{909668b665b2c6eb6e051abf8ebb7569}
+      \strng{authorfullhashraw}{909668b665b2c6eb6e051abf8ebb7569}
+      \field{extraname}{1}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{This paper investigates prospect theory implications in used goods markets. In particular, it develops a hedonic price model that addresses the price structure of the used car market in the light of prospect theory. The proposed hedonic price model provides empirical evidence in support of prospect theory predictions for explaining used car prices after controlling for observed product differentiation. It is demonstrated that consumers are risk seeking when used car reliability is below the expected reference value and risk averse when used car reliability is above the expected reference value. The model also illustrates how car quality affects residual values and how buyers evaluate used cars.}
+      \field{day}{1}
+      \field{issn}{0969-6989}
+      \field{journaltitle}{Journal of Retailing and Consumer Services}
+      \field{month}{1}
+      \field{shortjournal}{Journal of Retailing and Consumer Services}
+      \field{shorttitle}{Using a Hedonic Price Model to Test Prospect Theory Assertions}
+      \field{title}{Using a Hedonic Price Model to Test Prospect Theory Assertions: {{The}} Asymmetrical and Nonlinear Effect of Reliability on Used Car Prices}
+      \field{urlday}{3}
+      \field{urlmonth}{7}
+      \field{urlyear}{2025}
+      \field{volume}{22}
+      \field{year}{2015}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{206\bibrangedash 212}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1016/j.jretconser.2014.08.013
+      \endverb
+      \verb{file}
+      \verb /Users/xnw17/Zotero/storage/XL8HVGKY/Prieto et al. - 2015 - Using a hedonic price model to test prospect theory assertions The asymmetrical and nonlinear effec.pdf;/Users/xnw17/Zotero/storage/HFNC87LW/S0969698914001210.html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S0969698914001210
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S0969698914001210
+      \endverb
+      \keyw{Prospect theory,Reliability,Residual prices,Used car market}
+    \endentry
     \entry{prieto2015}{article}{}{}
       \name{author}{3}{}{%
         {{hash=b45a8e7593a5b6f2ec8972bfa4ca0098}{%
@@ -1495,8 +1560,10 @@
       \strng{authornamehash}{e926abb4b95be35932d12d7439fec57c}
       \strng{authorfullhash}{909668b665b2c6eb6e051abf8ebb7569}
       \strng{authorfullhashraw}{909668b665b2c6eb6e051abf8ebb7569}
+      \field{extraname}{2}
       \field{sortinit}{P}
       \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradate}{2}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
       \field{labelnamesource}{author}

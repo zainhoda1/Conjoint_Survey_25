@@ -1,15 +1,15 @@
 # Fdb version 4
-["biber vehicle_paper"] 1794291767.92652 "vehicle_paper.bcf" "vehicle_paper.bbl" "vehicle_paper" 1794291791.49744 0
+["biber vehicle_paper"] 1795536958.27412 "vehicle_paper.bcf" "vehicle_paper.bbl" "vehicle_paper" 1795994784.39995 0
   "DCE_lit_review.bib" 1793718418 71785 575bafce6b93146879dbd5d947f1e9ca ""
   "EV battery.bib" 1779348841 60365 94b0877330a36fa8743e7a3c4709b035 ""
   "Used EV.bib" 1792403081 38706 5ed5a61c99f115b5c0893068fededfbb ""
   "used_EV_lit_review.bib" 1792403081 8500 a4a6085eeb927de0b647148f761227c3 ""
-  "vehicle_paper.bcf" 1794291790 115426 181e355dd3739bf6c32aff8a77d0da28 "pdflatex"
+  "vehicle_paper.bcf" 1795994783 115509 6123b73662b0b0218fb1682f50091f6a "pdflatex"
   (generated)
   "vehicle_paper.bbl"
   "vehicle_paper.blg"
   (rewritten before read)
-["pdflatex"] 1794291785.48425 "d:/Time Periods/Spring 2025/Conjoint_Survey_25/paper_writing/vehicle_paper/vehicle_paper.tex" "vehicle_paper.pdf" "vehicle_paper" 1794291791.49865 0
+["pdflatex"] 1795994778.66636 "d:/Time Periods/Spring 2025/Conjoint_Survey_25/paper_writing/vehicle_paper/vehicle_paper.tex" "vehicle_paper.pdf" "vehicle_paper" 1795994784.40123 0
   "C:/Users/Zoha Shahabuddin/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1791949429 86068 ecdcc1876d169dc9a3f6be1adcfa7b6f ""
   "C:/Users/Zoha Shahabuddin/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ecsi0900.pk" 1778790639 22084 6a533c2400043c85dfe3c3d90ddf0e7c ""
   "C:/Users/Zoha Shahabuddin/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ecso0800.pk" 1787251133 21224 dcff2c88bda17268734884dde3dab32c ""
@@ -187,24 +187,24 @@
   "C:/Users/Zoha Shahabuddin/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "C:/Users/Zoha Shahabuddin/AppData/Local/Programs/MiKTeX/tex/latex/xkeyval/xkeyval.sty" 1656236919 4937 4ce600ce9bd4ec84d0250eb6892fcf4f ""
   "C:/Users/Zoha Shahabuddin/AppData/Local/Programs/MiKTeX/tex/latex/xstring/xstring.sty" 1693735632 123 a302f2c651a95033260db60e51527ae8 ""
-  "attachments/dce_attributes.tex" 1792403081 2759 1a4e1fe00ead2411c7c7277e24542da3 ""
+  "attachments/dce_attributes.tex" 1795994749 2759 ee147e4813f2d1d208ebfe07a177c6cf ""
   "attachments/household_context_vehicle.tex" 1789019988 1639 bc4faf6c9c8436affe1708b93a7b1521 ""
   "attachments/mxl_results_vehicle.tex" 1793944677 4326 4c141c2813d997ef94484c897933b720 ""
-  "attachments/sample_vs_acs_vehicle.tex" 1786458265 2511 bd555f8325ca2bb5161182eb07d5d259 ""
-  "attachments/wtp_vehicle_attributes.tex" 1792404064 2124 6ed2b47ff9d7be28ccda4336d090bb33 ""
-  "d:/Time Periods/Spring 2025/Conjoint_Survey_25/paper_writing/vehicle_paper/vehicle_paper.tex" 1794291760 58420 8eec7dd890f838c04631744dd01ef527 ""
+  "attachments/sample_vs_acs_vehicle.tex" 1795993491 2106 361c82354b39b04e2dd7d9b5a354b88f ""
+  "attachments/wtp_vehicle_attributes.tex" 1795994436 2164 e2577427b356bbbf74f88ecbca4296d0 ""
+  "d:/Time Periods/Spring 2025/Conjoint_Survey_25/paper_writing/vehicle_paper/vehicle_paper.tex" 1795994448 59847 6fb47b717e851a3e8baa83f48572d5b5 ""
   "images/vehicle_analysis/gas_price_sensitivity_bev.png" 1792808923 202200 7f81dc1b734840f3b4ff21145d0594b2 ""
   "images/vehicle_analysis/gas_price_sensitivity_hev.png" 1792808926 148016 796d63f0bd3b0653eb9096f630d864ab ""
   "images/vehicle_analysis/vehicle_choice_image.png" 1786458265 111513 34bf4340cb300126df47440889f356c3 ""
   "images/vehicle_analysis/waterfall_wtp_bev.png" 1792808729 278406 9f7aadb2cbd6f8549a48e8c7e8d9ca9b ""
   "images/vehicle_analysis/waterfall_wtp_hev.png" 1792739465 209449 ecac6508a5e29059569b38e12a4b80a2 ""
   "images/vehicle_analysis/wtp_plot_vehicle_attributes.png" 1792404064 164534 4f83d148ca9f4a0a1fe092a4a570b63a ""
-  "vehicle_paper.abs" 1794291787 998 cced4878d79e2c0327905a88617b9747 "pdflatex"
-  "vehicle_paper.aux" 1794291790 28255 041d5dc8db765936326e45d4df05ee2f "pdflatex"
-  "vehicle_paper.bbl" 1794291772 102825 7d737a958d28d0e942e0603d947e5d50 "biber vehicle_paper"
-  "vehicle_paper.out" 1794291787 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "vehicle_paper.run.xml" 1794291790 2565 a243ddda3f2cd55e0374841a57b420ae "pdflatex"
-  "vehicle_paper.tex" 1794291760 58420 8eec7dd890f838c04631744dd01ef527 ""
+  "vehicle_paper.abs" 1795994780 1246 cc3efc36eed4b9022b0d0ab78d12b35a "pdflatex"
+  "vehicle_paper.aux" 1795994783 28348 b386e3cee442ebfa56b2e9b9c65c2089 "pdflatex"
+  "vehicle_paper.bbl" 1795536972 106473 af3a54068e88e993d3beebfca15534ad "biber vehicle_paper"
+  "vehicle_paper.out" 1795994780 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "vehicle_paper.run.xml" 1795994783 2565 a243ddda3f2cd55e0374841a57b420ae "pdflatex"
+  "vehicle_paper.tex" 1795994448 59847 6fb47b717e851a3e8baa83f48572d5b5 ""
   (generated)
   "vehicle_paper.abs"
   "vehicle_paper.aux"
