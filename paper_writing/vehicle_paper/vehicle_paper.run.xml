@@ -81,10 +81,7 @@
       <file>vehicle_paper.bcf</file>
     </requires>
     <requires type="editable">
-      <file>DCE_lit_review.bib</file>
-      <file>used_EV_lit_review.bib</file>
-      <file>Used EV.bib</file>
-      <file>EV battery.bib</file>
+      <file>Used_Vehicles.bib</file>
     </requires>
   </external>
 </requests>

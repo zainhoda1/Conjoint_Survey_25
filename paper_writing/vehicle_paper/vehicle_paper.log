@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.22)  29 NOV 2026 18:26
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.22)  1 DEC 2026 12:01
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -890,42 +890,42 @@ Package: setspace 2022/12/04 v6.7b set line spacing
 )
 \@quotelevel=\count490
 \@quotereset=\count491
-LaTeX Font Info:    Trying to load font information for T1+stix on input line 76.
+LaTeX Font Info:    Trying to load font information for T1+stix on input line 73.
  (C:\Users\Zoha Shahabuddin\AppData\Local\Programs\MiKTeX\tex/latex/stix\t1stix.fd
 File: t1stix.fd 2015/04/17 v1.1.2-latex STIX T1 font definitions
 ) (vehicle_paper.aux)
 \openout1 = `vehicle_paper.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 76.
-LaTeX Font Info:    ... okay on input line 76.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 76.
-LaTeX Font Info:    ... okay on input line 76.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 76.
-LaTeX Font Info:    ... okay on input line 76.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 76.
-LaTeX Font Info:    ... okay on input line 76.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 76.
-LaTeX Font Info:    ... okay on input line 76.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 76.
-LaTeX Font Info:    ... okay on input line 76.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 76.
-LaTeX Font Info:    ... okay on input line 76.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 76.
-LaTeX Font Info:    ... okay on input line 76.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 76.
-LaTeX Font Info:    ... okay on input line 76.
-LaTeX Font Info:    Checking defaults for LS1/stix/m/n on input line 76.
-LaTeX Font Info:    Trying to load font information for LS1+stix on input line 76.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 73.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for LS1/stix/m/n on input line 73.
+LaTeX Font Info:    Trying to load font information for LS1+stix on input line 73.
  (C:\Users\Zoha Shahabuddin\AppData\Local\Programs\MiKTeX\tex/latex/stix\ls1stix.fd
 File: ls1stix.fd 2015/04/17 v1.1.2-latex STIX LS1 font definitions
 )
-LaTeX Font Info:    ... okay on input line 76.
-LaTeX Font Info:    Checking defaults for LS2/stix/m/n on input line 76.
-LaTeX Font Info:    Trying to load font information for LS2+stix on input line 76.
+LaTeX Font Info:    ... okay on input line 73.
+LaTeX Font Info:    Checking defaults for LS2/stix/m/n on input line 73.
+LaTeX Font Info:    Trying to load font information for LS2+stix on input line 73.
  (C:\Users\Zoha Shahabuddin\AppData\Local\Programs\MiKTeX\tex/latex/stix\ls2stix.fd
 File: ls2stix.fd 2015/04/17 v1.1.2-latex STIX LS2 font definitions
 )
-LaTeX Font Info:    ... okay on input line 76.
+LaTeX Font Info:    ... okay on input line 73.
  (C:\Users\Zoha Shahabuddin\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count492
@@ -945,9 +945,9 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 48
  (C:\Users\Zoha Shahabuddin\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
-LaTeX Info: Command `\dddot' is already robust on input line 76.
-LaTeX Info: Command `\ddddot' is already robust on input line 76.
-Package hyperref Info: Link coloring ON on input line 76.
+LaTeX Info: Command `\dddot' is already robust on input line 73.
+LaTeX Info: Command `\ddddot' is already robust on input line 73.
+Package hyperref Info: Link coloring ON on input line 73.
  (vehicle_paper.out) (vehicle_paper.out)
 \@outlinefile=\write4
 \openout4 = `vehicle_paper.out'.
@@ -1002,54 +1002,54 @@ Package biblatex Info: Automatic encoding selection.
 Package biblatex Info: Trying to load bibliographic data...
 Package biblatex Info: ... file 'vehicle_paper.bbl' found.
  (vehicle_paper.bbl)
-Package biblatex Info: Reference section=0 on input line 76.
-Package biblatex Info: Reference segment=0 on input line 76.
+Package biblatex Info: Reference section=0 on input line 73.
+Package biblatex Info: Reference segment=0 on input line 73.
 \verbatim@out=\write5
 \openout5 = `vehicle_paper.abs'.
 
-LaTeX Font Info:    Trying to load font information for TS1+stix on input line 145.
+LaTeX Font Info:    Trying to load font information for TS1+stix on input line 142.
  (C:\Users\Zoha Shahabuddin\AppData\Local\Programs\MiKTeX\tex/latex/stix\ts1stix.fd
 File: ts1stix.fd 2015/04/17 v1.1.2-latex STIX TS1 font definitions
 ) [0
 
 {C:/Users/Zoha Shahabuddin/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/Zoha Shahabuddin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/stix/stix-t1.enc}{C:/Users/Zoha Shahabuddin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/stix/stix-ts1.enc}]
-LaTeX Font Info:    Trying to load font information for LS1+stixscr on input line 158.
+LaTeX Font Info:    Trying to load font information for LS1+stixscr on input line 155.
  (C:\Users\Zoha Shahabuddin\AppData\Local\Programs\MiKTeX\tex/latex/stix\ls1stixscr.fd
 File: ls1stixscr.fd 2015/04/17 v1.1.2-latex STIX script LS1 font definitions
 )
-LaTeX Font Info:    Trying to load font information for LS2+stixex on input line 158.
+LaTeX Font Info:    Trying to load font information for LS2+stixex on input line 155.
  (C:\Users\Zoha Shahabuddin\AppData\Local\Programs\MiKTeX\tex/latex/stix\ls2stixex.fd
 File: ls2stixex.fd 2015/04/17 v1.1.2-latex STIX extentions LS2 font definitions
 )
-LaTeX Font Info:    Trying to load font information for U+msa on input line 158.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 155.
  (C:\Users\Zoha Shahabuddin\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 158.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 155.
  (C:\Users\Zoha Shahabuddin\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-LaTeX Font Info:    Trying to load font information for LS1+stixfrak on input line 158.
+LaTeX Font Info:    Trying to load font information for LS1+stixfrak on input line 155.
  (C:\Users\Zoha Shahabuddin\AppData\Local\Programs\MiKTeX\tex/latex/stix\ls1stixfrak.fd
 File: ls1stixfrak.fd 2015/04/17 v1.1.2-latex STIX fraktur LS1 font definitions
 )
-LaTeX Font Info:    Trying to load font information for LS1+stixbb on input line 158.
+LaTeX Font Info:    Trying to load font information for LS1+stixbb on input line 155.
  (C:\Users\Zoha Shahabuddin\AppData\Local\Programs\MiKTeX\tex/latex/stix\ls1stixbb.fd
 File: ls1stixbb.fd 2015/04/17 v1.1.2-latex STIX blackboard LS1 font definitions
 )
-LaTeX Font Info:    Trying to load font information for LS2+stixcal on input line 158.
+LaTeX Font Info:    Trying to load font information for LS2+stixcal on input line 155.
  (C:\Users\Zoha Shahabuddin\AppData\Local\Programs\MiKTeX\tex/latex/stix\ls2stixcal.fd
 File: ls2stixcal.fd 2015/04/17 v1.1.2-latex STIX calligraphic LS2 font definitions
 )
-LaTeX Font Info:    Trying to load font information for LS1+stixsf on input line 158.
+LaTeX Font Info:    Trying to load font information for LS1+stixsf on input line 155.
  (C:\Users\Zoha Shahabuddin\AppData\Local\Programs\MiKTeX\tex/latex/stix\ls1stixsf.fd
 File: ls1stixsf.fd 2015/04/17 v1.1.2-latex STIX sans-serif LS1 font definitions
 )
-LaTeX Font Info:    Trying to load font information for LS2+stixtt on input line 158.
+LaTeX Font Info:    Trying to load font information for LS2+stixtt on input line 155.
  (C:\Users\Zoha Shahabuddin\AppData\Local\Programs\MiKTeX\tex/latex/stix\ls2stixtt.fd
 File: ls2stixtt.fd 2015/04/17 v1.1.2-latex STIX typewriter LS2 font definitions
 )
-Overfull \hbox (117.0831pt too wide) detected at line 158
+Overfull \hbox (117.0831pt too wide) detected at line 155
 []
  []
 
@@ -1094,7 +1094,7 @@ $[]$
 <images/vehicle_analysis/vehicle_choice_image.png, id=187, 456.95718pt x 426.09187pt>
 File: images/vehicle_analysis/vehicle_choice_image.png Graphic file (type png)
 <use images/vehicle_analysis/vehicle_choice_image.png>
-Package pdftex.def Info: images/vehicle_analysis/vehicle_choice_image.png  used on input line 242.
+Package pdftex.def Info: images/vehicle_analysis/vehicle_choice_image.png  used on input line 239.
 (pdftex.def)             Requested size: 327.83124pt x 305.70013pt.
  (attachments/sample_vs_acs_vehicle.tex
 Underfull \hbox (badness 10000) has occurred while \output is active
@@ -1153,7 +1153,7 @@ $[]$
 <images/vehicle_analysis/wtp_plot_vehicle_attributes.png, id=273, 578.16pt x 433.62pt>
 File: images/vehicle_analysis/wtp_plot_vehicle_attributes.png Graphic file (type png)
 <use images/vehicle_analysis/wtp_plot_vehicle_attributes.png>
-Package pdftex.def Info: images/vehicle_analysis/wtp_plot_vehicle_attributes.png  used on input line 346.
+Package pdftex.def Info: images/vehicle_analysis/wtp_plot_vehicle_attributes.png  used on input line 343.
 (pdftex.def)             Requested size: 468.3324pt x 351.25012pt.
 
 Underfull \hbox (badness 10000) has occurred while \output is active
@@ -1174,7 +1174,7 @@ $[]$
 <images/vehicle_analysis/waterfall_wtp_bev.png, id=300, 578.16pt x 433.62pt>
 File: images/vehicle_analysis/waterfall_wtp_bev.png Graphic file (type png)
 <use images/vehicle_analysis/waterfall_wtp_bev.png>
-Package pdftex.def Info: images/vehicle_analysis/waterfall_wtp_bev.png  used on input line 380.
+Package pdftex.def Info: images/vehicle_analysis/waterfall_wtp_bev.png  used on input line 377.
 (pdftex.def)             Requested size: 398.08539pt x 298.56294pt.
 
 Underfull \hbox (badness 10000) has occurred while \output is active
@@ -1185,7 +1185,7 @@ $[]$
 <images/vehicle_analysis/waterfall_wtp_hev.png, id=307, 578.16pt x 433.62pt>
 File: images/vehicle_analysis/waterfall_wtp_hev.png Graphic file (type png)
 <use images/vehicle_analysis/waterfall_wtp_hev.png>
-Package pdftex.def Info: images/vehicle_analysis/waterfall_wtp_hev.png  used on input line 387.
+Package pdftex.def Info: images/vehicle_analysis/waterfall_wtp_hev.png  used on input line 384.
 (pdftex.def)             Requested size: 398.08539pt x 298.56294pt.
 
 Underfull \hbox (badness 10000) has occurred while \output is active
@@ -1203,7 +1203,7 @@ $[]$
  []
 
 [23]
-Overfull \hbox (10.50667pt too wide) in paragraph at lines 427--428
+Overfull \hbox (10.50667pt too wide) in paragraph at lines 424--425
 []\T1/stix/m/n/10 This study was funded by the Na-tional In-sti-tute of Stan-dards and Tech-nol-ogy (NIST) (grant number:70NANB25H110-
  []
 
@@ -1213,37 +1213,44 @@ $[]$
  []
 
 [24]
-<images/vehicle_analysis/gas_price_sensitivity_bev.png, id=335, 578.16pt x 433.62pt>
+Underfull \hbox (badness 10000) has occurred while \output is active
+$[]$
+ []
+
+[25]
+<images/vehicle_analysis/gas_price_sensitivity_bev.png, id=340, 578.16pt x 433.62pt>
 File: images/vehicle_analysis/gas_price_sensitivity_bev.png Graphic file (type png)
 <use images/vehicle_analysis/gas_price_sensitivity_bev.png>
-Package pdftex.def Info: images/vehicle_analysis/gas_price_sensitivity_bev.png  used on input line 444.
+Package pdftex.def Info: images/vehicle_analysis/gas_price_sensitivity_bev.png  used on input line 445.
 (pdftex.def)             Requested size: 398.08539pt x 298.56294pt.
-<images/vehicle_analysis/gas_price_sensitivity_hev.png, id=336, 578.16pt x 433.62pt>
+<images/vehicle_analysis/gas_price_sensitivity_hev.png, id=341, 578.16pt x 433.62pt>
 File: images/vehicle_analysis/gas_price_sensitivity_hev.png Graphic file (type png)
 <use images/vehicle_analysis/gas_price_sensitivity_hev.png>
-Package pdftex.def Info: images/vehicle_analysis/gas_price_sensitivity_hev.png  used on input line 451.
+Package pdftex.def Info: images/vehicle_analysis/gas_price_sensitivity_hev.png  used on input line 452.
 (pdftex.def)             Requested size: 398.08539pt x 298.56294pt.
 
 Underfull \hbox (badness 10000) has occurred while \output is active
 $[]$
  []
 
-[25 <./images/vehicle_analysis/gas_price_sensitivity_bev.png>]
+[26
+
+ <./images/vehicle_analysis/gas_price_sensitivity_bev.png>]
 Underfull \hbox (badness 10000) has occurred while \output is active
 $[]$
  []
 
-[26 <./images/vehicle_analysis/gas_price_sensitivity_hev.png>]
-Underfull \hbox (badness 10000) has occurred while \output is active
-$[]$
- []
-
-[27]
+[27 <./images/vehicle_analysis/gas_price_sensitivity_hev.png>]
 Underfull \hbox (badness 10000) has occurred while \output is active
 $[]$
  []
 
 [28]
+Underfull \hbox (badness 10000) has occurred while \output is active
+$[]$
+ []
+
+[29]
 
 Package caption Warning: Unused \captionsetup[longtable] on input line 17.
 See the caption package documentation for explanation.
@@ -1253,7 +1260,7 @@ Underfull \hbox (badness 10000) has occurred while \output is active
 $[]$
  []
 
-[29] (vehicle_paper.aux)
+[30] (vehicle_paper.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-03-20>
@@ -1265,17 +1272,17 @@ Package logreq Info: Writing requests to 'vehicle_paper.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 26696 strings out of 467690
- 464712 string characters out of 5409606
- 1313224 words of memory out of 5000000
- 55245 multiletter control sequences out of 15000+600000
+ 26683 strings out of 467690
+ 464278 string characters out of 5409606
+ 1312165 words of memory out of 5000000
+ 55230 multiletter control sequences out of 15000+600000
  730671 words of font info for 172 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  90i,16n,98p,2286b,1822s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\Zoha Shahabuddin\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt0800.pk> <C:\Users\Zoha Shahabuddin\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecso0800.pk> <C:\Users\Zoha Shahabuddin\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecsx0800.pk> <C:\Users\Zoha Shahabuddin\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecss0800.pk> <C:\Users\Zoha Shahabuddin\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecsi0900.pk> <C:\Users\Zoha Shahabuddin\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecsx0900.pk> <C:\Users\Zoha Shahabuddin\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1000.pk> <C:\Users\Zoha Shahabuddin\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecss0900.pk><C:/Users/Zoha Shahabuddin/AppData/Local/Programs/MiKTeX/fonts/type1/public/stix/STIXGeneral-Bold.pfb><C:/Users/Zoha Shahabuddin/AppData/Local/Programs/MiKTeX/fonts/type1/public/stix/STIXGeneral-Italic.pfb><C:/Users/Zoha Shahabuddin/AppData/Local/Programs/MiKTeX/fonts/type1/public/stix/STIXGeneral-Regular.pfb><C:/Users/Zoha Shahabuddin/AppData/Local/Programs/MiKTeX/fonts/type1/public/stix/stix-mathcal.pfb><C:/Users/Zoha Shahabuddin/AppData/Local/Programs/MiKTeX/fonts/type1/public/stix/stix-mathex.pfb><C:/Users/Zoha Shahabuddin/AppData/Local/Programs/MiKTeX/fonts/type1/public/stix/stix-mathit.pfb><C:/Users/Zoha Shahabuddin/AppData/Local/Programs/MiKTeX/fonts/type1/public/stix/stix-mathrm.pfb><C:/Users/Zoha Shahabuddin/AppData/Local/Programs/MiKTeX/fonts/type1/public/stix/stix-mathscr.pfb>
-Output written on vehicle_paper.pdf (30 pages, 1326277 bytes).
+Output written on vehicle_paper.pdf (31 pages, 1327149 bytes).
 PDF statistics:
- 854 PDF objects out of 1000 (max. 8388607)
- 115 named destinations out of 1000 (max. 500000)
+ 860 PDF objects out of 1000 (max. 8388607)
+ 117 named destinations out of 1000 (max. 500000)
  31 words of extra memory for PDF output out of 10000 (max. 10000000)
 

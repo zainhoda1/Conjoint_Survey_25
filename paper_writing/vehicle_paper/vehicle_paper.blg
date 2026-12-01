@@ -1,27 +1,15 @@
-[0] Config.pm:328> INFO - This is Biber 2.21
-[0] Config.pm:331> INFO - Logfile is 'vehicle_paper.blg'
-[393] biber-MSWIN64:342> INFO - === 
-[468] Biber.pm:421> INFO - Reading 'vehicle_paper.bcf'
-[968] Biber.pm:1002> INFO - Found 40 citekeys in bib section 0
-[1080] Biber.pm:4487> INFO - Processing section 0
-[1126] Biber.pm:4678> INFO - Looking for bibtex file 'DCE_lit_review.bib' for section 0
-[1267] bibtex.pm:1713> INFO - LaTeX decoding ...
-[1800] bibtex.pm:1519> INFO - Found BibTeX data source 'DCE_lit_review.bib'
-[2440] Biber.pm:4678> INFO - Looking for bibtex file 'used_EV_lit_review.bib' for section 0
-[2568] bibtex.pm:1713> INFO - LaTeX decoding ...
-[2673] bibtex.pm:1519> INFO - Found BibTeX data source 'used_EV_lit_review.bib'
-[3040] Biber.pm:4678> INFO - Looking for bibtex file 'Used EV.bib' for section 0
-[3184] bibtex.pm:1713> INFO - LaTeX decoding ...
-[3458] bibtex.pm:1519> INFO - Found BibTeX data source 'Used EV.bib'
-[3821] Biber.pm:4678> INFO - Looking for bibtex file 'EV battery.bib' for section 0
-[3962] bibtex.pm:1713> INFO - LaTeX decoding ...
-[4326] bibtex.pm:1519> INFO - Found BibTeX data source 'EV battery.bib'
-[4725] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[4725] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
-[4726] Biber.pm:4307> INFO - Sorting list 'nyt/global//global/global/global' of type 'entry' with template 'nyt' and locale 'en-US'
-[4726] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
-[5130] bbl.pm:676> INFO - Writing 'vehicle_paper.bbl' with encoding 'UTF-8'
-[5305] bbl.pm:779> INFO - Output to vehicle_paper.bbl
-[5305] Biber.pm:132> WARN - Duplicate entry key: 'englerCausalEffectReligious2019' in file 'EV battery.bib', skipping ...
-[5306] Biber.pm:132> WARN - Duplicate entry key: 'prietoUsingHedonicPrice2015' in file 'EV battery.bib', skipping ...
-[5306] Biber.pm:134> INFO - WARNINGS: 2
+[2] Config.pm:328> INFO - This is Biber 2.21
+[2] Config.pm:331> INFO - Logfile is 'vehicle_paper.blg'
+[265] biber-MSWIN64:342> INFO - === 
+[320] Biber.pm:421> INFO - Reading 'vehicle_paper.bcf'
+[562] Biber.pm:1002> INFO - Found 40 citekeys in bib section 0
+[588] Biber.pm:4487> INFO - Processing section 0
+[605] Biber.pm:4678> INFO - Looking for bibtex file 'Used_Vehicles.bib' for section 0
+[682] bibtex.pm:1713> INFO - LaTeX decoding ...
+[1063] bibtex.pm:1519> INFO - Found BibTeX data source 'Used_Vehicles.bib'
+[1612] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[1612] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[1613] Biber.pm:4307> INFO - Sorting list 'nyt/global//global/global/global' of type 'entry' with template 'nyt' and locale 'en-US'
+[1613] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[1718] bbl.pm:676> INFO - Writing 'vehicle_paper.bbl' with encoding 'UTF-8'
+[1768] bbl.pm:779> INFO - Output to vehicle_paper.bbl
