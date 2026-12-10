@@ -1,16 +1,16 @@
 # Fdb version 4
-["biber battery_paper"] 1791235464.15544 "battery_paper.bcf" "battery_paper.bbl" "battery_paper" 1791235464.59939 2
+["biber battery_paper"] 1794921930.38051 "battery_paper.bcf" "battery_paper.bbl" "battery_paper" 1794921931.11684 2
   "DCE_lit_review.bib" 1791224985.26571 134906 894e899e0206d2d7e0f52e958dd73c38 ""
   "EV battery.bib" 1791224985.2666 63309 40eeb4a3f770a2daeedbfb0f1dbde497 ""
   "Used EV.bib" 1791224985.26716 35405 53d5f0a285de06ce47ab83d652e93aa7 ""
-  "battery_paper.bcf" 1791235464.00783 119778 c9b32cf20a1fa66d6565f56b348f4214 "pdflatex"
+  "battery_paper.bcf" 1794921930.22622 119778 c9b32cf20a1fa66d6565f56b348f4214 "pdflatex"
   "manual_refs.bib" 1791224985.29131 1027 585775ee94db38989168d90d8fd35c1f ""
   (generated)
   "battery_paper.bbl"
   "battery_paper.blg"
   (rewritten before read)
-["pdflatex"] 1791235460.50478 "/Users/xnw17/Documents/GitHub/Conjoint_Survey_25/paper_writing/battery paper/battery_paper_full_trd/battery_paper.tex" "battery_paper.pdf" "battery_paper" 1791235464.59948 0
-  "/Users/xnw17/Documents/GitHub/Conjoint_Survey_25/paper_writing/battery paper/battery_paper_full_trd/battery_paper.tex" 1791234391.5294 77233 c97a1e14886b737ddb3c18b2269ca916 ""
+["pdflatex"] 1794921926.43298 "/Users/xnw17/Documents/GitHub/Conjoint_Survey_25/paper_writing/battery paper/battery_paper_full_trd/battery_paper.tex" "battery_paper.pdf" "battery_paper" 1794921931.11722 0
+  "/Users/xnw17/Documents/GitHub/Conjoint_Survey_25/paper_writing/battery paper/battery_paper_full_trd/battery_paper.tex" 1794921918.17717 77233 c97a1e14886b737ddb3c18b2269ca916 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/base/8r.enc" 1165713224 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/stix/stix-t1.enc" 1388795362 7013 c55cc8669071ac14036c4a0c96c16202 ""
@@ -226,11 +226,11 @@
   "attachments/table_lc6_profile_main.tex" 1791224985.27105 9497 2786ec1633020be59ebacfaf29a77444 ""
   "attachments/wtp_lit_summary.tex" 1791224985.27167 4356 0b6d603d4231c4cc331f53e2da45b718 ""
   "attachments/wtp_pairwise_tests.tex" 1791224985.27214 2272 ea6d623c81beaea4122cb098da4b7369 ""
-  "battery_paper.abs" 1791235461.33338 1114 a1f3e29409ae5403e955454bb4698d5b "pdflatex"
-  "battery_paper.aux" 1791235463.99299 32353 2157d6693a5cde79f58b5c07b41fdba7 "pdflatex"
+  "battery_paper.abs" 1794921927.32174 1114 a1f3e29409ae5403e955454bb4698d5b "pdflatex"
+  "battery_paper.aux" 1794921930.2094 32353 2157d6693a5cde79f58b5c07b41fdba7 "pdflatex"
   "battery_paper.bbl" 1791228441.35509 236609 7c2e9acf7af5fc97974375aecd19f676 "biber battery_paper"
-  "battery_paper.out" 1791235461.23284 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "battery_paper.tex" 1791234391.5294 77233 c97a1e14886b737ddb3c18b2269ca916 ""
+  "battery_paper.out" 1794921927.21137 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "battery_paper.tex" 1794921918.17717 77233 c97a1e14886b737ddb3c18b2269ca916 ""
   "images/0_lc6_class_profiles_no_optout.png" 1791224985.28297 534779 aaca3a628fc2ee42ab1450f0e2c335f4 ""
   "images/battery-1.png" 1791224985.28724 141705 0b7137d576ae98512fe8a16de266b7e2 ""
   "images/map_all.png" 1791224985.28858 479301 cbed1144042ac36486c13d8b3396858d ""

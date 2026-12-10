@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.40">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>response_to_reviewer_r1</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="response_to_reviewer_R1_files/libs/clipboard/clipboard.min.js"></script>
+<script src="response_to_reviewer_R1_files/libs/quarto-html/quarto.js"></script>
+<script src="response_to_reviewer_R1_files/libs/quarto-html/popper.min.js"></script>
+<script src="response_to_reviewer_R1_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="response_to_reviewer_R1_files/libs/quarto-html/anchor.min.js"></script>
+<link href="response_to_reviewer_R1_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="response_to_reviewer_R1_files/libs/quarto-html/quarto-syntax-highlighting-549806ee2085284f45b00abea8c6df48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="response_to_reviewer_R1_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="response_to_reviewer_R1_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="response_to_reviewer_R1_files/libs/bootstrap/bootstrap-973236bd072d72a04ee9cd82dcc9cb29.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="fullcontent">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+
+
+
+<section id="trd-d-26-04361-response-to-reviewers-round-1-revision-plan" class="level1">
+<h1>TRD-D-26-04361: Response to Reviewers, Round 1 (Revision Plan)</h1>
+<p>Manuscript: battery_paper_full_trd/battery_paper.tex Reviewer 2, initial submission, comments received November 22 Plan drafted: 2026-12-10</p>
+<p>Note: this file contains only Reviewer 2’s comments. If Reviewer 1 (or the editor) sent separate comments, add them below in the same format.</p>
+<p>Legend for each comment: - Reviewer comment: verbatim text (paragraph breaks added for readability) - Diagnosis: what the manuscript and code currently do - Response strategy: accept / accept in part / clarify - Analyses to run: new estimation or tabulation, with the script to start from - Manuscript edits: where the text, tables, or equations change - Status: [ ] to do, [x] done</p>
+<p>====================================================================== ## Reviewer 2: Summary and Overall Assessment ======================================================================</p>
+<blockquote class="blockquote">
+<p>This manuscript uses a discrete choice experiment to examine consumers’ willingness to pay (WTP) for battery-health attributes in the U.S. used battery electric vehicle (BEV) market. Mixed logit and latent class choice models are employed to estimate consumer preferences and explore preference heterogeneity. The study addresses an important issue in used-BEV transactions, where uncertainty about battery condition may influence purchasing decisions. The relatively large sample and the empirical findings provide useful insights into how consumers value battery-health information.</p>
+<p>The manuscript is generally well organized, and the research approach is clear. However, some conclusions require stronger support from the reported statistical analyses, while several modeling decisions would benefit from additional justification. The interpretation of battery degradation WTP and certain experimental attributes also needs clarification. My specific comments are provided below.</p>
+<p>Overall Assessment: The manuscript offers useful evidence on consumers’ valuation of battery-health attributes in the used-BEV market. The main issues concern the correspondence between statistical results and their interpretation, the robustness of the latent class specification, and the clarity of several reported estimates. Most of these concerns could be addressed through additional analyses where necessary, more explicit methodological descriptions, and revisions to the interpretation of the findings.</p>
+</blockquote>
+<p>Response strategy: thank the reviewer, then a one-paragraph summary of the main changes: (1) treatment-by-attribute tests added, (2) degradation WTP units corrected and an annual-rate conversion reported, (3) 6- vs 7-class comparison and multi-start stability reported, (4) screening flow table and platform breakdown added, (5) consistency fixes.</p>
+<p>Priority ranking (by risk to the paper’s main claims): 1. Comment 4 (degradation units). The headline number is mislabeled. Must fix. 2. Comment 1 (information treatment). Discussion overclaims. Needs a new test. 3. Comment 3 (6 vs 7 classes). BIC favors 7. Needs a real argument. 4. Comment 2 (post-DCE covariates). Needs a sensitivity model. 5. Comment 5 (screening, platform). Mostly tabulation. 6. Comments 6 and 7. Text and table fixes.</p>
+<p>====================================================================== ## Comment 1. Information treatment conclusions (Sections 3.1, 5.3, 5.4) ======================================================================</p>
+<blockquote class="blockquote">
+<ol type="1">
+<li>The conclusions regarding the information treatment are not fully supported by the statistical analysis presented. (Sections 3.1, 5.3, and 5.4)</li>
+</ol>
+<p>The authors introduce basic- and extended-information treatments to examine whether additional battery-related information affects consumer choices. In Section 5.3, however, the treatment effect is assessed primarily by comparing the proportions of respondents who opted out of all six choice tasks. This test establishes whether the two groups differ in that particular outcome, but it does not determine whether the additional information influenced preferences for individual vehicle attributes or broader choice patterns.</p>
+<p>Section 5.4 goes further by suggesting that the information treatment did not change overall purchasing decisions. The evidence presented does not appear sufficient to support such a broad interpretation. A comparison of attribute preferences or choice-model estimates across the two treatment groups, potentially through treatment-by-attribute interactions, would help establish whether the information affected consumer choices in other ways. Otherwise, the conclusions should be limited to the opt-out outcome actually tested.</p>
+<p>The extended treatment also combines information on battery lifespan, replacement costs, and warranty coverage. Its observed effect should therefore not be attributed specifically to warranty information.</p>
+</blockquote>
+<section id="diagnosis" class="level3">
+<h3 class="anchored" data-anchor-id="diagnosis">Diagnosis</h3>
+<ul>
+<li>Sec 5.3 (tex line 450) tests only the all-six opt-out share: 6.81% (103/1,513) basic vs 6.80% (106/1,559) extended, chi-square p = 1.00.</li>
+<li>Sec 5.4 (line 470) says the treatment “changed neither market engagement nor the broad pattern of choices” and “additional warranties did not change stated purchasing decisions.” Neither claim is tested. The second also attributes the bundled treatment to warranties alone. The reviewer is right on both counts.</li>
+<li>Sec 3.1 (line 170) promises a test of “consumers’ choices and their propensity to opt out.” Only the second was delivered.</li>
+<li>Existing code to build on: <code>logitr_analysis/logit_original/5_mxl_model_battery_info_treat.R</code> (split-sample MXL by treatment, car/SUV) and <code>apollo_analysis/archive/2b_5c_3threshold_info_treat_interact*.R</code> (earlier LC with treatment interactions). Both use older specifications.</li>
+</ul>
+</section>
+<section id="response-strategy" class="level3">
+<h3 class="anchored" data-anchor-id="response-strategy">Response strategy</h3>
+<p>Accept. Run the interaction test the reviewer asks for, and rewrite 5.3 and 5.4 so every claim matches a reported test.</p>
+</section>
+<section id="analyses-to-run" class="level3">
+<h3 class="anchored" data-anchor-id="analyses-to-run">Analyses to run</h3>
+<ul class="task-list">
+<li><label><input type="checkbox">A1. Pooled WTP-space MXL (current spec in <code>3_mxl_model_battery_loss.R</code>) adding <code>extended x attribute</code> terms for all five attributes and the no-choice ASC. Report interaction WTPs and a joint likelihood-ratio test (restricted = current model).</label></li>
+<li><label><input type="checkbox">A2. Account for scale differences between groups. Either let the scale parameter shift with treatment or run a Swait-Louviere style test, so that a scale difference is not read as a preference difference.</label></li>
+<li><label><input type="checkbox">A3. Opt-out frequency beyond the all-six outcome: compare the distribution of the number of opt-outs (0 to 6) by treatment (chi-square or ordered logit) and task-level opt-out share (logit with respondent-clustered SE).</label></li>
+<li><label><input type="checkbox">A4. LCCM: report class shares by treatment arm (posterior assignment), or add a treatment dummy to the membership model as a robustness check. The commented Class 6 text (line 417) already notes 52.7% extended in Class 6. Decide whether to report this.</label></li>
+</ul>
+</section>
+<section id="manuscript-edits" class="level3">
+<h3 class="anchored" data-anchor-id="manuscript-edits">Manuscript edits</h3>
+<ul class="task-list">
+<li><label><input type="checkbox">Sec 3.1 (line 170): keep the design description. Add one sentence stating the treatment bundles lifetime, replacement cost, and warranty information, so effects cannot be attributed to any one component.</label></li>
+<li><label><input type="checkbox">Sec 4 (Method): add a short paragraph specifying the interaction model and the LR test.</label></li>
+<li><label><input type="checkbox">Sec 5.3 (line 450): report A1 to A3. If no interaction is significant, say the treatment did not shift attribute valuations <em>within the precision of the test</em> (report the minimum detectable difference or CI widths).</label></li>
+<li><label><input type="checkbox">Sec 5.4 (line 470): rewrite the two sentences. Remove “additional warranties did not change stated purchasing decisions.” Refer to the “extended battery information treatment” instead. Limit claims to what A1 to A3 show.</label></li>
+<li><label><input type="checkbox">Add a short supplementary table with interaction estimates (Appendix A.5 or online supplement).</label></li>
+<li><label><input type="checkbox">Contingency: if A1 shows significant interactions, the “visible attributes” argument in 5.4 needs reframing, and the Abstract sentence on information treatment needs checking.</label></li>
+</ul>
+<p>====================================================================== ## Comment 2. Timing of attitudinal covariates in the class membership model (Sections 3.1 and 4.2) ======================================================================</p>
+<blockquote class="blockquote">
+<ol start="2" type="1">
+<li>The timing of some attitudinal variables may affect the interpretation of the latent class membership model. (Sections 3.1 and 4.2)</li>
+</ol>
+<p>Section 3.1 indicates that respondents answered questions about BEV knowledge, risk attitudes, and perceptions of battery performance after completing the discrete choice experiment. Table 5 shows that some related variables were subsequently included in the latent class membership model.</p>
+<p>This raises a question about the extent to which these responses reflect pre-existing attitudes. Having received battery-related information and completed six choice tasks, respondents may have formed or revised their views during the experiment. Such variables can still be useful for describing associations with class membership, but their interpretation as prior determinants of consumer preferences requires caution.</p>
+<p>The authors should clarify when the relevant variables were measured and distinguish associations with class membership from explanations of what shaped those preferences. A sensitivity analysis using characteristics collected before the choice experiment would also be useful for examining whether the main class structure remains stable.</p>
+</blockquote>
+</section>
+<section id="diagnosis-1" class="level3">
+<h3 class="anchored" data-anchor-id="diagnosis-1">Diagnosis</h3>
+<p>Membership covariates in Table 5 (<code>attachments/model_summary_6c.tex</code>) by timing relative to the DCE: - Post-DCE (Section 5 of survey): range anxiety, risk-taking propensity, EV battery knowledge, battery environmentally positive, battery functionally negative. - Pre-DCE (Sections 1 and 2): electrical outlet access, primary vehicle fuel type (ICEV), primary vehicle typical range, SUV as next vehicle. - End of survey (Section 6) but plausibly fixed: household income. Five of ten covariates were measured after the DCE and, for half the sample, after the extended information treatment.</p>
+</section>
+<section id="response-strategy-1" class="level3">
+<h3 class="anchored" data-anchor-id="response-strategy-1">Response strategy</h3>
+<p>Accept. Clarify timing, soften causal language, and add a pre-DCE-only sensitivity model.</p>
+</section>
+<section id="analyses-to-run-1" class="level3">
+<h3 class="anchored" data-anchor-id="analyses-to-run-1">Analyses to run</h3>
+<ul class="task-list">
+<li><label><input type="checkbox">B1. Re-estimate the 6-class LCCM with membership covariates limited to pre-DCE items plus stable demographics (outlet access, primary vehicle fuel type and range, SUV next, income, and optionally budget, age, household vehicle count, neighbor EV ownership). Start from <code>apollo_analysis/2b_6c_3threshold.R</code>.</label></li>
+<li><label><input type="checkbox">B2. Compare B1 to the main model: class shares, class-specific WTPs (side-by-side table), and agreement of posterior class assignment (cross-tab and adjusted Rand index or % same modal class).</label></li>
+<li><label><input type="checkbox">B3. Check whether the post-DCE attitudes differ by treatment arm (t-tests or chi-square). If they do not, that supports the argument that the information did not shift reported attitudes.</label></li>
+</ul>
+</section>
+<section id="manuscript-edits-1" class="level3">
+<h3 class="anchored" data-anchor-id="manuscript-edits-1">Manuscript edits</h3>
+<ul class="task-list">
+<li><label><input type="checkbox">Sec 3.1 (line 212): state explicitly which covariates were collected before and after the DCE.</label></li>
+<li><label><input type="checkbox">Sec 4.2 (line 312): add a sentence that post-DCE attitudinal items are treated as correlates of class membership, not prior determinants.</label></li>
+<li><label><input type="checkbox">Sec 5.2.2 class profiles: scan for causal wording (“which shaped”, “explains”) about attitudes and rephrase as associations.</label></li>
+<li><label><input type="checkbox">Add B1 and B2 as a robustness table in the appendix or supplement, with one or two sentences in 5.2.1.</label></li>
+<li><label><input type="checkbox">Limitations paragraph (line 491): add the measurement-timing point.</label></li>
+</ul>
+<p>====================================================================== ## Comment 3. Justification for the six-class solution (Section 5.2.1, Table 4) ======================================================================</p>
+<blockquote class="blockquote">
+<ol start="3" type="1">
+<li>The selection of the six-class model would benefit from a more detailed justification. (Section 5.2.1 and Table 4)</li>
+</ol>
+<p>The authors select the six-class solution based on model fit, class size, and interpretability. This is a reasonable approach. Nevertheless, Table 4 shows that the seven-class model has a lower BIC (34,224 versus 34,258) and slightly higher entropy than the six-class model. Although the manuscript notes that additional classes account for relatively small shares of respondents, this explanation alone does not fully establish why the six-class solution is preferable.</p>
+<p>A closer comparison of the six- and seven-class solutions would be helpful, particularly regarding class characteristics and the stability of the main parameter estimates. It would be useful to know whether the additional class represents a distinct group of consumers or simply subdivides an existing segment without adding much explanatory value. Results from multiple starting values or other stability checks, if available, would provide further support for the selected model.</p>
+</blockquote>
+</section>
+<section id="diagnosis-2" class="level3">
+<h3 class="anchored" data-anchor-id="diagnosis-2">Diagnosis</h3>
+<ul>
+<li>Table 4: BIC 6c = 34,258, 7c = 34,224, 8c = 34,229. So BIC is minimized at
+<ol start="7" type="1">
+<li>Entropy 0.730 (6c) vs 0.736 (7c). The current text (line 363) says “the improvement in BIC diminishes substantially beyond six classes,” which is true but does not answer why 7 is not chosen.</li>
+</ol></li>
+<li>7c has a 5.6% class. Other shares are close to 6c (22.2/18.3/16.5/15.9/ 12.6/8.8 vs 22.7/20.8/18.5/16.6/12.8/8.7), which suggests the 7th class splits an existing class. Needs confirmation.</li>
+<li>Stability: <code>2b_6c_3threshold.R</code> has a commented 10-run loop and commented random starts. The current run warm-starts from run 1 (<code>apollo_readBeta(... "_lc_6c_1")</code>). No multi-start record is reported.</li>
+<li>Existing outputs: <code>2b_7c_3threshold.R</code>, <code>3a_summarize_model_coef_7c.R</code>, <code>3b_summarize_class_profile_7c.R</code>.</li>
+</ul>
+</section>
+<section id="response-strategy-2" class="level3">
+<h3 class="anchored" data-anchor-id="response-strategy-2">Response strategy</h3>
+<p>Accept in part. Keep six classes but replace the current justification with evidence: a cross-tab showing what the 7th class is, WTP comparison, and multi-start results. Acknowledge that BIC alone favors seven.</p>
+</section>
+<section id="analyses-to-run-2" class="level3">
+<h3 class="anchored" data-anchor-id="analyses-to-run-2">Analyses to run</h3>
+<ul class="task-list">
+<li><label><input type="checkbox">C1. Cross-tab posterior modal assignment, 6c vs 7c. Identify which 6c class(es) the 7th class draws from.</label></li>
+<li><label><input type="checkbox">C2. Side-by-side WTP and key profile variables for the split classes. Test whether the two 7c sub-classes differ on WTP (delta method, as in <code>3d_wtp_pairwise_tests_6c.R</code>).</label></li>
+<li><label><input type="checkbox">C3. Multi-start stability for 6c and 7c: 20 or more random starts (uncomment the <code>runif</code> start block or use <code>apollo_searchStart</code>). Report the share of runs reaching the best LL, LL spread, and whether class shares and main WTPs replicate across the top runs.</label></li>
+<li><label><input type="checkbox">C4. Optional: average posterior class probabilities by modal class (diagnostic of separation), 6c vs 7c.</label></li>
+<li><label><input type="checkbox">C5. Optional: check whether the 5.6% class is precisely estimated (SEs, number of significant WTPs). A class of about 163 people with mostly insignificant WTPs supports keeping six.</label></li>
+</ul>
+</section>
+<section id="manuscript-edits-2" class="level3">
+<h3 class="anchored" data-anchor-id="manuscript-edits-2">Manuscript edits</h3>
+<ul class="task-list">
+<li><label><input type="checkbox">Sec 5.2.1 (line 363): rewrite the selection paragraph. State that BIC is lowest at seven classes (34,224 vs 34,258), then give the C1 to C3 evidence for why six is kept.</label></li>
+<li><label><input type="checkbox">Add an appendix table with the 6c vs 7c cross-tab and WTP comparison.</label></li>
+<li><label><input type="checkbox">Add the multi-start result in one or two sentences (and a footnote on the number of starts).</label></li>
+</ul>
+<p>====================================================================== ## Comment 4. Definition and units of the battery degradation variable (Sections 4.1 and 5.1, Table 3, Conclusion) ======================================================================</p>
+<blockquote class="blockquote">
+<ol start="4" type="1">
+<li>The definition of the battery degradation variable and the units of its WTP estimate need to be clarified. (Sections 4.1 and 5.1, Table 3, and Conclusion)</li>
+</ol>
+<p>The manuscript explains that the annual battery degradation rate used in the experimental design was transformed to present battery range and state of health at different vehicle ages. It also describes the comparison of alternative attribute specifications. The use of a transformed variable in the final model is therefore understandable.</p>
+<p>The remaining issue concerns the interpretation of the estimated WTP. In Table 3, the degradation variable is described as the percentage range loss between Year 3 and Year 8. Section 5.1 and the Conclusion, however, interpret the estimate of approximately -$980 as the WTP change associated with a one-percentage-point increase in the annual range-loss rate. These measures refer to different time horizons and may not have the same economic interpretation.</p>
+<p>The authors should specify exactly how the degradation variable was calculated for the final model and explain how the reported estimate was converted into an annual WTP measure. The terminology and units should then be checked across the Abstract, Table 3, Results, and Conclusion. Given that this estimate is one of the paper’s main quantitative findings, its interpretation needs to be unambiguous.</p>
+</blockquote>
+</section>
+<section id="diagnosis-the-reviewer-is-correct-and-this-is-an-error-in-the-paper" class="level3">
+<h3 class="anchored" data-anchor-id="diagnosis-the-reviewer-is-correct-and-this-is-an-error-in-the-paper">Diagnosis (the reviewer is correct, and this is an error in the paper)</h3>
+<ul>
+<li>Code (<code>logitr_analysis/1_data.R</code>, <code>apollo_analysis/1_apollo_data.R</code>): range_t = range_0 * (1 - r)^t, with r = annual degradation rate (1%-8%) range_loss = (range_3 - range_8) / range_3 * 100 = [1 - (1 - r)^5] * 100 So the model variable is the cumulative five-year proportional range loss (Year 3 to Year 8), in percentage points. It is not an annual rate.</li>
+<li>The -$980 is per percentage point of five-year cumulative loss. The paper currently calls it “per percentage point of annual range loss” in four places: Abstract (line 84), Introduction (line 112), Sec 5.1 (line 352), Conclusion (line 481, “per percentage point per year”).</li>
+<li>Mapping of design levels to the model variable: r = 1%: 4.9% r = 2%: 9.6% r = 3%: 14.1% r = 4%: 18.5% r = 5%: 22.6% r = 6%: 26.6% r = 7%: 30.4% r = 8%: 34.1% Each 1-pp step in the annual rate adds about 3.6 to 4.8 pp of five-year loss (derivative 5(1 - r)^4), about 4.2 pp on average across the design.</li>
+<li>Implied WTP per 1-pp increase in the annual degradation rate: roughly -$3,500 (at r = 8%) to -$4,700 (at r = 1%), about -$4,100 averaged over the design range. The paper’s annual interpretation understates the penalty about fourfold.</li>
+<li>LCCM piecewise breakpoints (12%, 24% five-year loss) correspond to annual rates of about 2.5% and 5.3%. Levels 1-2% fall in “&lt;12%”, 3-5% in “12-24%”, 6-8% in “24%+”.</li>
+<li>Related inconsistency: class text (lines 376, 408) labels the lowest segment “5-12%” while Table 5 says “&lt;12%”. Pick one (5-12% is accurate given the 4.9% minimum).</li>
+</ul>
+</section>
+<section id="response-strategy-3" class="level3">
+<h3 class="anchored" data-anchor-id="response-strategy-3">Response strategy</h3>
+<p>Accept fully. Correct the wording, define the variable with an equation, and report an annual-rate WTP conversion as a secondary number.</p>
+</section>
+<section id="analyses-to-run-3" class="level3">
+<h3 class="anchored" data-anchor-id="analyses-to-run-3">Analyses to run</h3>
+<ul class="task-list">
+<li><label><input type="checkbox">D1. Compute the annual-rate WTP with delta-method SE (or from the 10k-draw simulation already used for Table 3): WTP_annual(r) = WTP_loss x 5(1 - r)^4. Report at r = 1%, 4.5%, 8%, or the discrete-step average (~4.17 pp per 1-pp step).</label></li>
+<li><label><input type="checkbox">D2. Same conversion for class-specific piecewise WTPs if the class text keeps “per percentage point” language. At minimum, relabel them as per pp of five-year loss.</label></li>
+<li><label><input type="checkbox">D3. Optional robustness: re-estimate the MXL with the annual rate r as the regressor (one of the six specs already compared in the footnote at line 246) and report it in a footnote. Confirms the converted number.</label></li>
+</ul>
+</section>
+<section id="manuscript-edits-3" class="level3">
+<h3 class="anchored" data-anchor-id="manuscript-edits-3">Manuscript edits</h3>
+<ul class="task-list">
+<li><label><input type="checkbox">Sec 3.1 / Table 1: keep the annual rate as the design parameter, add the compounding formula.</label></li>
+<li><label><input type="checkbox">Sec 4.1 (line 246): add the explicit definition RangeLoss = (Range_Y3 - Range_Y8) / Range_Y3 x 100 = [1 - (1 - r)^5] x 100, and state its range in the data (4.9% to 34.1%).</label></li>
+<li><label><input type="checkbox">Table 3 (<code>attachments/mxl_results.tex</code>): row label “Five-year range loss, Year 3 to Year 8 (percentage points)”. Add a table note with the annual-rate conversion.</label></li>
+<li><label><input type="checkbox">Abstract (line 84), Intro (line 112), Sec 5.1 (line 352), Conclusion (line 481): change to “per percentage point of five-year range loss” and give the annual-rate equivalent once (Abstract and Conclusion can carry only one of the two to save words). Check the abstract word limit after the edit.</label></li>
+<li><label><input type="checkbox">Sec 5.2.2 class text (lines 376, 385, 392, 408): relabel units and fix “5-12%” vs “&lt;12%”.</label></li>
+<li><label><input type="checkbox">Table 5 and Tables A.1, A.3 row labels: “Range loss (Year 3 to Year 8)”.</label></li>
+<li><label><input type="checkbox">Check Figure 5 (<code>0_lc6_class_profiles_no_optout.png</code>) axis labels and <code>5_visualize_lc6_profiles_no_optout.R</code>.</label></li>
+<li><label><input type="checkbox">Check highlights.tex and cover letter for the “$980 per year” phrasing.</label></li>
+<li><label><input type="checkbox">Lit comparison (Table A.4, <code>wtp_lit_summary.tex</code>, Sec 2.4): if degradation WTP is compared with other studies, make sure units match.</label></li>
+</ul>
+<p>====================================================================== ## Comment 5. Sample screening and sample-size reduction (Sections 3.2 and 4.2) ======================================================================</p>
+<blockquote class="blockquote">
+<ol start="5" type="1">
+<li>More detail is needed on the sample-screening procedure and the reduction in sample size between models. (Sections 3.2 and 4.2)</li>
+</ol>
+<p>The survey initially included 3,657 respondents, of whom 3,072 were retained after quality screening. The latent class model was then estimated using 2,916 respondents. The authors describe the main screening criteria, including completion time, attention checks, response consistency, and the quality of open-ended answers, but the specific thresholds and numbers of exclusions under each criterion are not reported.</p>
+<p>A concise summary of the screening procedure would make the data preparation easier to assess and reproduce. The authors should also explain the missing covariate data responsible for the exclusion of another 156 respondents from the latent class analysis. This information would help readers judge whether the reduction in sample size could have affected the estimated class profiles.</p>
+<p>Since respondents were recruited through both Prolific and Dynata, reporting the contribution of each platform to the final sample would also be useful. If there are substantial differences between the two sources, the authors could briefly discuss whether platform composition may have influenced the main results.</p>
+</blockquote>
+</section>
+<section id="diagnosis-3" class="level3">
+<h3 class="anchored" data-anchor-id="diagnosis-3">Diagnosis</h3>
+<ul>
+<li>Sec 3.2 (line 219) lists criteria (completion time, attention check, internal inconsistency, open-ended text, DCE speeding) without thresholds or counts. 3,657 to 3,072 = 585 removed.</li>
+<li>Sec 4.2 (line 268) mentions “missing data on covariates” for the 156 dropped from the LCCM without naming the variables.</li>
+<li>Relevant scripts: <code>3aa_flag_data_issues.R</code> (attention check, straightlining, entropy, Mahalanobis), <code>1b_response_time_checks.R</code> (survey and DCE durations), <code>3ab_get_missing_income.R</code>, <code>missing_values.R</code>.</li>
+<li>Data source flag exists (<code>data_source</code>: prolific, dynata, prolific_round2), so platform counts are straightforward.</li>
+</ul>
+</section>
+<section id="response-strategy-4" class="level3">
+<h3 class="anchored" data-anchor-id="response-strategy-4">Response strategy</h3>
+<p>Accept. Add a sample-flow table and platform breakdown, plus a platform robustness check.</p>
+</section>
+<section id="analyses-to-run-4" class="level3">
+<h3 class="anchored" data-anchor-id="analyses-to-run-4">Analyses to run</h3>
+<ul class="task-list">
+<li><label><input type="checkbox">E1. Sample flow (sequential exclusions with counts): 3,657 initial, minus completion-time threshold (state cutoff), minus attention-check failure, minus inconsistency flags (state rule), minus open-ended quality, minus DCE speeding (state cutoff), = 3,072. Report overlaps or apply in a fixed order.</label></li>
+<li><label><input type="checkbox">E2. LCCM exclusions: which covariates are missing and how many each (income is the likely main source). Compare the 156 excluded vs 2,916 retained on demographics and treatment arm, and the MXL WTPs on the 2,916 subsample vs the full 3,072.</label></li>
+<li><label><input type="checkbox">E3. Platform composition of the final 3,072 and the 2,916 (Prolific R1, Prolific R2, Dynata). Demographic comparison by platform.</label></li>
+<li><label><input type="checkbox">E4. MXL with platform interactions (price and key attributes x Dynata), or split-sample MXL by platform, with an LR test. Also class shares by platform from the LCCM posterior.</label></li>
+</ul>
+</section>
+<section id="manuscript-edits-4" class="level3">
+<h3 class="anchored" data-anchor-id="manuscript-edits-4">Manuscript edits</h3>
+<ul class="task-list">
+<li><label><input type="checkbox">Sec 3.2 (line 219): concise text with thresholds plus a sample-flow table (appendix) or a short flow figure.</label></li>
+<li><label><input type="checkbox">Sec 3.2: add platform counts and field dates by platform.</label></li>
+<li><label><input type="checkbox">Sec 4.2 (line 268): name the missing covariates and state that the excluded cases do not differ systematically (if E2 supports it).</label></li>
+<li><label><input type="checkbox">Sec 5.1 or appendix: platform robustness (E4) in one or two sentences.</label></li>
+</ul>
+<p>====================================================================== ## Comment 6. Interpretation of the battery pack replacement attribute (Table 1 and Section 5.4) ======================================================================</p>
+<blockquote class="blockquote">
+<ol start="6" type="1">
+<li>The interpretation of WTP for battery pack replacement should take account of the broad definition of this attribute. (Table 1 and Section 5.4)</li>
+</ol>
+<p>Table 1 defines complete battery pack replacement as the replacement of the original pack with a new, refurbished, or used pack. These conditions may differ substantially in expected battery life, reliability, and performance, and consumers may value them differently.</p>
+<p>Because they are combined into a single attribute level, the estimated coefficient reflects respondents’ valuation of the combined description rather than separate preferences for each replacement condition. This distinction deserves attention when interpreting the reported WTP penalty.</p>
+<p>The authors should clarify how this attribute was presented to respondents and discuss whether combining these replacement conditions may have influenced their evaluations. It would also be useful to consider how replacement history was interpreted alongside the displayed battery SOH and range information.</p>
+<p>Section 5.4 already acknowledges that consumers may have difficulty distinguishing the technical implications of different refurbishment methods. A more specific discussion of the pack replacement attribute would build on this point and clarify the scope of the estimated WTP, without implying that separate valuations can be recovered from the existing experimental design.</p>
+</blockquote>
+</section>
+<section id="diagnosis-4" class="level3">
+<h3 class="anchored" data-anchor-id="diagnosis-4">Diagnosis</h3>
+<ul>
+<li>Table 1 (line 190) defines pack replacement as “replaced with a new, refurbished, or used pack.” The choice card (Figure 2) likely shows only the short label. Need to confirm exactly what respondents saw in the attribute description page and on the card (survey.qmd / app.R for the battery DCE).</li>
+<li>Refurbishment status and range/SOH were varied independently in the random design. So a pack-replaced vehicle could show low SOH, which is a realistic only for a used or refurbished replacement pack. This is the point the reviewer raises about joint interpretation.</li>
+</ul>
+</section>
+<section id="response-strategy-5" class="level3">
+<h3 class="anchored" data-anchor-id="response-strategy-5">Response strategy</h3>
+<p>Accept. Text-only change. No new design is possible, and the reviewer explicitly does not ask for one.</p>
+</section>
+<section id="analyses-to-run-5" class="level3">
+<h3 class="anchored" data-anchor-id="analyses-to-run-5">Analyses to run</h3>
+<ul class="task-list">
+<li><label><input type="checkbox">F1. Pull the exact wording from the survey instrument (attribute definition page and choice card).</label></li>
+<li><label><input type="checkbox">F2. Optional: interaction of pack replacement with displayed Year 3 SOH or range loss in the MXL, to show whether the penalty depends on the displayed health. If it is flat, respondents penalize the history itself regardless of displayed condition. Report only as supporting evidence.</label></li>
+</ul>
+</section>
+<section id="manuscript-edits-5" class="level3">
+<h3 class="anchored" data-anchor-id="manuscript-edits-5">Manuscript edits</h3>
+<ul class="task-list">
+<li><label><input type="checkbox">Sec 3.1: state how the attribute was displayed (definition page wording vs card label).</label></li>
+<li><label><input type="checkbox">Sec 5.4 (line 474): add a paragraph or extend the second caveat. The pack WTP is a valuation of the combined description (new, refurbished, or used pack), averaged over whatever respondents assumed. It cannot be decomposed. Because SOH and range were shown alongside, the penalty is conditional on displayed health, so it reflects concerns beyond current capacity (reliability, workmanship, unknown provenance). Add F2 if run.</label></li>
+<li><label><input type="checkbox">Limitations (line 491): one sentence noting separate valuations for new vs used replacement packs are left to future designs.</label></li>
+</ul>
+<p>====================================================================== ## Comment 7. Consistency of methods, units, and cross-references (Sections 4.1, 4.2, 5.2, and Appendix) ======================================================================</p>
+<blockquote class="blockquote">
+<ol start="7" type="1">
+<li>Several methodological descriptions, units, and cross-references should be checked for consistency. (Sections 4.1, 4.2, 5.2, and Appendix)</li>
+</ol>
+<ol type="a">
+<li><p>Section 4.2 identifies Class 1 as the reference class in the class membership model, whereas Section 5.2.2 and Table 5 indicate that Class 5 serves as the reference class. The authors should clarify whether the classes were relabeled after estimation and use consistent references throughout the manuscript.</p></li>
+<li><p>The mixed logit formulation also describes an individual-specific scale parameter and integrates over its distribution, while Table 3 reports a single scale estimate. It should be made clear whether the scale parameter was treated as fixed or random in the estimated model. Similarly, the negative-valued estimates labeled as standard deviations in Table 3 require clarification if they represent signed distributional scale parameters.</p></li>
+<li><p>The WTP expression in Equation (9) should explicitly account for the price variable being measured in units of $10,000. Although the reported WTP values appear consistent with this conversion, the units should be stated clearly in the equation or accompanying text.</p></li>
+<li><p>The references to Tables A.2 and A.3 in Section 5.2.2 also appear to be reversed and should be corrected.</p></li>
+<li><p>Finally, the discussion of Class 3’s range preferences should distinguish between a positive and statistically significant marginal WTP within a range segment and a statistically insignificant difference in marginal WTP across segments. The current wording could be interpreted as suggesting that additional range beyond 130 miles has no significant value, although the corresponding segment-specific WTP estimates remain positive and statistically significant.</p></li>
+</ol>
+</blockquote>
+<p>(Sub-labels a to e added for tracking. They are not in the original.)</p>
+</section>
+<section id="a-reference-class" class="level3">
+<h3 class="anchored" data-anchor-id="a-reference-class">7(a) Reference class</h3>
+<p>Diagnosis: in <code>2b_6c_3threshold.R</code> the membership parameters of class “a” are fixed to zero. After estimation the classes were reordered for presentation (see memory note original_lc6_class_blocks_2026_08_06), and estimation class “a” became paper Class 5. Sec 4.2 (line 312) still says “the first class (s = 1).” - [ ] Sec 4.2 (line 312): say one class is normalized to zero for identification, and that classes are numbered by presentation order after estimation, with Class 5 as the reference. - [ ] Confirm Table 5 shows zeros or “ref.” for Class 5 membership rows.</p>
+</section>
+<section id="b-scale-parameter-and-signed-sds" class="level3">
+<h3 class="anchored" data-anchor-id="b-scale-parameter-and-signed-sds">7(b) Scale parameter and signed SDs</h3>
+<p>Diagnosis: the estimated logitr model (<code>3_mxl_model_battery_loss.R</code>) uses <code>scalePar = 'price'</code> with no <code>randScale</code>, so lambda is a single fixed parameter (0.987). Eqs (6) to (8) wrongly write lambda_n, g(lambda), and a double integral. logitr estimates normal SDs without a sign constraint, so negative values in Table 3 are a sign normalization. Only |SD| matters. - [ ] Sec 4.1 eqs (6)-(8) (lines 242-260): replace lambda_n with lambda, drop g(lambda) and the integral over lambda, and fix the text “individual-specific scale parameter.” - [ ] Table 3: report |SD|, or keep signed values with a note: “SD parameters are estimated without sign constraint. Only the absolute value is identified.” Prefer reporting absolute values. - [ ] Check that Sec 5.1 text quotes SDs as positive (it does: $13,950 etc.).</p>
+</section>
+<section id="c-wtp-equation-units" class="level3">
+<h3 class="anchored" data-anchor-id="c-wtp-equation-units">7(c) WTP equation units</h3>
+<ul class="task-list">
+<li><label><input type="checkbox">Eq. (9) (line 336): write WTP_{s,k} = -(beta_{s,k} / beta_{s,price}) x $10,000, or state below it that price enters in $10,000 so ratios are multiplied by 10,000. Also mention attribute units (range per 100 miles, mileage per 10,000 miles) so the reported dollar values are reproducible. The pairwise formula at line 300 already has the x $10,000.</label></li>
+</ul>
+</section>
+<section id="d-appendix-table-references-reversed" class="level3">
+<h3 class="anchored" data-anchor-id="d-appendix-table-references-reversed">7(d) Appendix table references reversed</h3>
+<p>Diagnosis: appendix order is A.1 profile (tab:lc6_profile), A.2 metadata (tab:lc6_metadata), A.3 pairwise (tab:wtp_pairwise_tests). Line 371 says “Metadata on opt-out behavior and pairwise WTP differences are provided in Tables <span class="math inline">\(\ref{tab:wtp_pairwise_tests}\)</span> and <span class="math inline">\(\ref{tab:lc6_metadata}\)</span>, respectively,” which reverses them. - [ ] Line 371: swap the two commands. - [ ] Recompile and check every A.x reference in the PDF.</p>
+</section>
+<section id="e-class-3-range-wording" class="level3">
+<h3 class="anchored" data-anchor-id="e-class-3-range-wording">7(e) Class 3 range wording</h3>
+<p>Diagnosis: line 392 says “marginal range beyond 130 miles provides no statistically significant incremental value.” Segment WTPs are $20,820<strong><em> (130-200) and $25,470</em></strong> (200+), both significant. What is insignificant is the difference between them (-$4,650, Table A.3). The same paragraph also writes “p = 0.003,” which breaks the paper’s asterisk convention. - [ ] Rewrite: marginal WTP remains positive and significant in every segment. It falls significantly from the first to the second segment ($17,880**), and the second and third segments do not differ significantly. So the premium is concentrated below 130 miles, while range above 130 miles is still valued. - [ ] Replace “(p = 0.003)” with asterisk notation. - [ ] Apply the same within-segment vs across-segment distinction to the Class 2 text (line 385) and the degradation pairwise statements.</p>
+<p>====================================================================== ## Additional issues found while preparing this plan (not raised by reviewer) ======================================================================</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Degradation segment label mismatch: text “5-12%” vs Table 5 “&lt;12%” (see Comment 4).</label></li>
+<li><label><input type="checkbox">Explicit p-value at line 392 (see 7e). Search for other “$p =” in the text outside Sec 5.3’s chi-square report.</label></li>
+<li><label><input type="checkbox">Sec 5.4 (line 470) cites “additional warranties.” Covered by Comment 1.</label></li>
+<li><label><input type="checkbox">After Comment 4 corrections, recheck highlights.tex and the cover letter for the same unit error.</label></li>
+</ul>
+<p>====================================================================== ## Work plan and checklist ======================================================================</p>
+<p>Analysis (R, battery_analysis paths): - [ ] D1-D3 degradation conversion (fast, do first) - [ ] A1-A4 information treatment interactions - [ ] C1-C5 six vs seven classes, multi-start (longest run time, start early) - [ ] B1-B3 pre-DCE covariate sensitivity LCCM - [ ] E1-E4 screening flow, missing covariates, platform checks - [ ] F1-F2 pack replacement wording and optional interaction</p>
+<p>Manuscript (print proposed edits in chat before editing the .tex): - [ ] Comment 4 edits (Abstract, Intro, 4.1, Table 3, 5.1, 5.2.2, Conclusion) - [ ] Comment 7 edits (eqs 6-9, Table 3 SDs, line 312, line 371, line 392) - [ ] Comment 1 edits (3.1, 4, 5.3, 5.4) - [ ] Comment 3 edits (5.2.1, appendix table) - [ ] Comment 2 edits (3.1, 4.2, class profiles, limitations) - [ ] Comment 5 edits (3.2, 4.2, appendix) - [ ] Comment 6 edits (3.1, 5.4, limitations) - [ ] Recompile with latexmk, check cross-references and table numbering</p>
+<p>Response letter: - [ ] Draft point-by-point responses under each comment, quoting changed text with page and line numbers from the revised PDF - [ ] Prepare marked-up (track changes) manuscript, e.g.&nbsp;latexdiff</p>
+</section>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
