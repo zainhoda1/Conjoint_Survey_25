@@ -1,0 +1,48 @@
+\documentclass[a4paper,fleqn]{cas-sc}
+%remove ORCID footnote
+\renewcommand{\printorcid}{}
+
+% cas-common.sty references \bibsep (a natbib length) even when natbib is not loaded.
+\newlength{\bibsep}
+\usepackage{float}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{adjustbox}
+\usepackage{hyperref}
+
+% Supplementary tables are numbered S1, S2, ...
+\renewcommand{\thetable}{S\arabic{table}}
+
+% remove the "preprint"
+\ExplSyntaxOn \cs_gset:Npn \__first_footerline: { \group_begin: \small \sffamily \__short_authors: \group_end: } \ExplSyntaxOff
+
+\shortauthors{}
+
+\begin{document}
+\let\WriteBookmarks\relax
+\shorttitle{}
+
+\title [mode = title]{Supplementary Material for ``Consumer Valuation of Battery Health Attributes in Used Electric Vehicles''}
+
+\begin{abstract}
+This document reports the test of the information treatment referenced in Section~5.3 of the main paper.
+\end{abstract}
+
+\maketitle
+
+\section*{S1. Information Treatment and Choice Behavior}
+
+Section~3.1 of the main paper describes the two information treatments. The extended treatment adds expected battery lifetime, replacement cost, and warranty coverage to the basic description of range and SOH. Any effect therefore reflects this bundle of information, not any single component.
+
+To test whether the treatment changed attribute valuations, we estimate the WTP-space mixed logit model of Table~3 separately for each treatment arm. Separate estimation lets the scale parameter differ between arms, so a difference in choice consistency cannot appear as a difference in WTP. It is equivalent to a pooled model in which every parameter, including scale, is interacted with the treatment.
+
+Table~\ref{table:s_info_treat_mxl} reports the estimates. No mean WTP, standard deviation, or scale parameter differs significantly between arms. A Wald test does not reject equal mean WTPs ($\chi^2(6) = 4.75$, $p = 0.577$), and a likelihood-ratio test against the pooled model in Table~3 does not reject equality of all 12 parameters ($\chi^2(12) = 8.16$, $p = 0.773$). The largest point differences are the refurbishment penalties, which are about \$1,100 (pack) and \$1,400 (cell) larger in the extended arm. Neither is significant at the 5\% level.
+
+Table~6 of the main paper reports the full distribution of opt-out choices by treatment arm, not only the share of respondents who opted out of all six tasks. The two distributions are nearly identical ($\chi^2(6) = 3.95$, $p = 0.684$), with 1.12 opt-outs per respondent on average in the basic arm and 1.11 in the extended arm.
+
+Within the precision of these tests, the extended information treatment did not change how respondents valued battery-health attributes or how often they chose the opt-out.
+
+\input{attachments/s_info_treat_mxl.tex}
+
+\end{document}

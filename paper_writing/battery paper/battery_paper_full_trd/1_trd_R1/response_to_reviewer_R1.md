@@ -121,29 +121,38 @@ Accept. Run the interaction test the reviewer asks for, and rewrite 5.3 and
 5.4 so every claim matches a reported test.
 
 ### Analyses to run
-- [ ] A1. Pooled WTP-space MXL (current spec in
-      `3_mxl_model_battery_loss.R`) adding `extended x attribute` terms for
-      all five attributes and the no-choice ASC. Report interaction WTPs and
-      a joint likelihood-ratio test (restricted = current model).
-- [ ] A2. Account for scale differences between groups. Either let the scale
-      parameter shift with treatment or run a Swait-Louviere style test,
-      so that a scale difference is not read as a preference difference.
-- [ ] A3. Opt-out frequency beyond the all-six outcome: compare the
-      distribution of the number of opt-outs (0 to 6) by treatment
-      (chi-square or ordered logit) and task-level opt-out share
-      (logit with respondent-clustered SE).
-- [ ] A4. LCCM: report class shares by treatment arm (posterior assignment),
-      or add a treatment dummy to the membership model as a robustness check.
-      The commented Class 6 text (line 417) already notes 52.7% extended in
-      Class 6. Decide whether to report this.
+All analyses in `logitr` only (author decision 2026-12-16: no Apollo for
+this comment).
+
+- [x] A1. Split-sample WTP-space MXL by treatment arm (basic n = 1,513,
+      extended n = 1,559), same specification and settings as the main model
+      (`3_mxl_model_battery_loss.R`: 500 Sobol draws, 10 multi-starts, panel).
+      Each arm has its own scale parameter, so a scale difference between arms
+      cannot appear as a WTP difference. Report per-attribute z-tests of the
+      mean and SD WTP differences, a joint Wald test on the six mean WTP
+      differences, and an LR test of split vs pooled model (the LR test also
+      picks up scale differences). Script: `7a_mxl_info_treat_split.R`.
+      Result (2026-12-16): no mean WTP, SD, or scale difference is
+      significant (smallest p = 0.056, cell replacement, -$1,400). Wald
+      chi2(6) = 4.75, p = 0.58. LR chi2(12) = 8.16, p = 0.77. Output:
+      `code/output/model_output/battery_analysis/logitr/0_info_treat_*.csv`.
+- [ ] A2. Dropped as a separate analysis. `logitr` 1.2.0 cannot let the scale
+      parameter vary with a covariate, so the scale issue is handled by the
+      split-sample design in A1.
+- [x] A3. Distribution of the number of opt-outs (0 to 6) by treatment arm,
+      chi-square test. Task-level opt-out propensity is covered by the
+      no-choice WTP comparison in A1. Script: `7b_info_treat_compare.R`.
+      Result: chi2(6) = 3.95, p = 0.68. Mean opt-outs 1.12 basic vs 1.11
+      extended. Note: DCE choices give 104/1,513 basic all-six opt-outs,
+      while Sec 5.3 reports 103 (from the follow-up question, n = 209).
 
 ### Manuscript edits
 - [ ] Sec 3.1 (line 170): keep the design description. Add one sentence
       stating the treatment bundles lifetime, replacement cost, and warranty
       information, so effects cannot be attributed to any one component.
-- [ ] Sec 4 (Method): add a short paragraph specifying the interaction model
-      and the LR test.
-- [ ] Sec 5.3 (line 450): report A1 to A3. If no interaction is significant,
+- [ ] Sec 4 (Method): add a short paragraph specifying the split-sample
+      comparison (arm-specific scale, z-tests, Wald and LR tests).
+- [ ] Sec 5.3 (line 450): report A1 to A3. If no WTP difference is significant,
       say the treatment did not shift attribute valuations *within the
       precision of the test* (report the minimum detectable difference or CI
       widths).
@@ -151,9 +160,10 @@ Accept. Run the interaction test the reviewer asks for, and rewrite 5.3 and
       warranties did not change stated purchasing decisions." Refer to the
       "extended battery information treatment" instead. Limit claims to what
       A1 to A3 show.
-- [ ] Add a short supplementary table with interaction estimates
+- [ ] Add a short supplementary table with arm-specific WTPs and
+      difference tests
       (Appendix A.5 or online supplement).
-- [ ] Contingency: if A1 shows significant interactions, the "visible
+- [ ] Contingency: if A1 shows significant WTP differences, the "visible
       attributes" argument in 5.4 needs reframing, and the Abstract
       sentence on information treatment needs checking.
 
