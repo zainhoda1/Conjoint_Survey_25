@@ -49,7 +49,8 @@ data <- data_raw %>%
     vehicle_type = next_veh_style,
     budget,
     starts_with("battery_cbc_q"),
-    collection_round
+    collection_round,
+    attitudes_2_a_attention_check_agree
   ) %>%
   select(-next_veh_budget) %>%
   rename(respID = battery_respID)
@@ -123,6 +124,16 @@ data_battery |>
   summarise(counts= n()) |> 
   pivot_wider(names_from= 'collection_round', values_from = 'counts')
 
+
+# Drop anyone who failed the embedded attention check ("Please select
+# Strongly agree" row in the refurbished-battery attitude matrix). Added
+# 2026-12-21 for the battery paper R1; battery pipeline only.
+data_battery <- data_battery %>%
+  filter(attitudes_2_a_attention_check_agree %in% "strongly_agree") %>%
+  select(-attitudes_2_a_attention_check_agree)
+
+print("Drop anyone who failed the embedded attention check")
+nrow(data_battery)
 
 # Drop respondents who went too fast
 # Look at summary of completion times

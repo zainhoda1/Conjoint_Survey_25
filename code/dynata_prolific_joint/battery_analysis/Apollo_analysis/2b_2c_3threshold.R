@@ -15,7 +15,7 @@ data_model <- data_model %>%
       !is.na(hhincome_num_10k) &
       !is.na(EV_charger) &
       !is.na(Veh_hh_fuel) &
-      !is.na(Veh_primary_range) &
+      !is.na(Veh_primary_range_lc) & # 0 for no-vehicle households
       !is.na(ATT_EVB_environment) &
       !is.na(ATT_EVB_function) &
       !is.na(vehicle_typesuv)
@@ -74,6 +74,7 @@ apollo_beta = c(
   gamma_evb_environment_agree_a = 0,
   gamma_evb_function_disagree_a = 0,
   gamma_hhveh_fuel_a         = 0,
+  gamma_noveh_a              = 0,
   gamma_veh_range_a          = 0,
   gamma_suv_a                = 0,
 
@@ -86,6 +87,7 @@ apollo_beta = c(
   gamma_evb_environment_agree_b = 0,
   gamma_evb_function_disagree_b = 0,
   gamma_hhveh_fuel_b         = 0,
+  gamma_noveh_b              = 0,
   gamma_veh_range_b          = 0,
   gamma_suv_b                = 0
 )
@@ -101,6 +103,7 @@ apollo_fixed = c(
   "gamma_evb_environment_agree_b",
   "gamma_evb_function_disagree_b",
   "gamma_hhveh_fuel_b",
+  "gamma_noveh_b",
   "gamma_veh_range_b",
   "gamma_suv_b"
 )
@@ -140,7 +143,8 @@ apollo_lcPars = function(apollo_beta, apollo_inputs) {
     gamma_evb_environment_agree_a * (ATT_EVB_environment > 3) +
     gamma_evb_function_disagree_a * (ATT_EVB_function < 3) +
     gamma_hhveh_fuel_a         * (Veh_hh_fuel == "icev_only") +
-    gamma_veh_range_a          * (Veh_primary_range / 100) +
+    gamma_noveh_a              * (Veh_hh_fuel == "no_vehicle") +
+    gamma_veh_range_a          * (Veh_primary_range_lc / 100) +
     gamma_suv_a                * (vehicle_typesuv == 1)
 
   V[["class_b"]] = delta_b +
@@ -152,7 +156,8 @@ apollo_lcPars = function(apollo_beta, apollo_inputs) {
     gamma_evb_environment_agree_b * (ATT_EVB_environment > 3) +
     gamma_evb_function_disagree_b * (ATT_EVB_function < 3) +
     gamma_hhveh_fuel_b         * (Veh_hh_fuel == "icev_only") +
-    gamma_veh_range_b          * (Veh_primary_range / 100) +
+    gamma_noveh_b              * (Veh_hh_fuel == "no_vehicle") +
+    gamma_veh_range_b          * (Veh_primary_range_lc / 100) +
     gamma_suv_b                * (vehicle_typesuv == 1)
 
   classAlloc_settings = list(

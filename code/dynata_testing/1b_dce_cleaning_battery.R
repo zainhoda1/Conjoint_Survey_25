@@ -36,7 +36,8 @@ data <- data_raw %>%
     next_veh_budget,
     vehicle_type = next_veh_style,
     budget,
-    starts_with("battery_cbc_q")
+    starts_with("battery_cbc_q"),
+    attitudes_2_a_attention_check_agree
   ) %>%
   select(-next_veh_budget) %>%
   rename(respID = battery_respID)
@@ -74,6 +75,16 @@ data_battery <- data_battery %>%
 print("Drop anyone who answered the same question for all choice questions except no-choice")
 nrow(data_battery)
 
+# Drop anyone who failed the embedded attention check ("Please select
+# Strongly agree" row in the refurbished-battery attitude matrix). Added
+# 2026-12-21 for the battery paper R1; battery pipeline only.
+data_battery <- data_battery %>%
+  filter(attitudes_2_a_attention_check_agree %in% "strongly_agree") %>%
+  select(-attitudes_2_a_attention_check_agree)
+
+print("Drop anyone who failed the embedded attention check")
+nrow(data_battery)
+
 # Drop respondents who went too fast
 # Look at summary of completion times
 summary(data_battery$time_min_total)
@@ -82,8 +93,10 @@ summary(data_battery$time_min_battery_cbc)
 # Drop anyone who finished the choice question section in under 30 seconds
 data_battery <- data_battery %>%
   filter(time_min_battery_cbc >= 0.5) %>%
-  # dropping non-unique respID (keeping first one)
-  distinct(respID, .keep_all = TRUE)
+  # drop duplicate respondents only. respID is the design version and repeats
+  # across the car/SUV x budget blocks, so distinct(respID) alone dropped
+  # different respondents who were shown different designs.
+  distinct(respID, psid, .keep_all = TRUE)
 
 print("Drop anyone who finished the choice question section in under 30 seconds")
 nrow(data_battery)

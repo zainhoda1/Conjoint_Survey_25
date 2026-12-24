@@ -114,7 +114,7 @@ fit_table <- map_dfr(model_configs, function(cfg) {
 }) %>%
   mutate(
     `L²` = if (!is.na(LL_null)) {
-      as.integer(round(-2 * (LL_null - LL)))
+      as.integer(round(-2 * (round(LL_null) - LL))) # LL is already rounded
     } else {
       NA_integer_
     }

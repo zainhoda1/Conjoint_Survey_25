@@ -32,12 +32,12 @@ data_dce <- data_dce |>
 data_basic <- data_dce |> filter(battery_info_treat == 0)
 data_extended <- data_dce |> filter(battery_info_treat == 1)
 
-n_distinct(data_basic$respID) # 1,513
-n_distinct(data_extended$respID) # 1,559
+n_distinct(data_basic$respID) # 1,577
+n_distinct(data_extended$respID) # 1,667
 
 # Estimate MXL model----
 ## Same random parameters and settings as the saved main model
-## (mxl_wtp_model_all.RData: 500 Sobol draws, 10 multi-starts)
+## (mxl_wtp_model_all.RData: 1000 Sobol draws, 10 multi-starts)
 randPars <- c(
   mileage = "n",
   battery_range_year3 = "n",
@@ -45,7 +45,7 @@ randPars <- c(
   battery_refurbishpackreplace = "n",
   battery_refurbishcellreplace = "n"
 )
-numDraws <- 500
+numDraws <- 1000
 numCores <- 1
 
 mxl_model_wtp <- function(data, start_vals) {

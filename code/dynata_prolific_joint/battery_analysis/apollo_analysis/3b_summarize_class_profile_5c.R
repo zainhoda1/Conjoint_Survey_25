@@ -46,7 +46,7 @@ data_model <- read_parquet(here(
       # !is.na(Veh_hh_count) &
       !is.na(Veh_hh_fuel) &
       # !is.na(Veh_primary_refuel_monthly) &
-      !is.na(Veh_primary_range) &
+      !is.na(Veh_primary_range_lc) & # 0 for no-vehicle households
       !is.na(ATT_EVB_environment) &
       !is.na(ATT_EVB_function)
   )

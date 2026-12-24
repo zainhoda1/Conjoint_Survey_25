@@ -87,13 +87,13 @@ var_meta <- tribble(
   "no_choice"           , "No-Choice Option (opt-out)"                        , "Vehicle Attributes" , "dollar" ,
   "mileage"             , "Mileage (10,000 miles)"                            , "Vehicle Attributes" , "dollar" ,
   # Range (year 3) piecewise segments
-  "range_pw1"           , "BEV Electric Range (Year 3): <130 miles"           , "Vehicle Attributes" , "dollar" ,
+  "range_pw1"           , "BEV Electric Range (Year 3): 40-130 miles"           , "Vehicle Attributes" , "dollar" ,
   "range_pw2"           , "BEV Electric Range (Year 3): 130-200 miles"        , "Vehicle Attributes" , "dollar" ,
-  "range_pw3"           , "BEV Electric Range (Year 3): 200+ miles"           , "Vehicle Attributes" , "dollar" ,
+  "range_pw3"           , "BEV Electric Range (Year 3): 200-340 miles"           , "Vehicle Attributes" , "dollar" ,
   # Range loss piecewise segments
-  "loss_pw1"            , "Range Loss Rate: <12%"                             , "Vehicle Attributes" , "dollar" ,
+  "loss_pw1"            , "Range Loss Rate: 5-12%"                             , "Vehicle Attributes" , "dollar" ,
   "loss_pw2"            , "Range Loss Rate: 12%-24%"                          , "Vehicle Attributes" , "dollar" ,
-  "loss_pw3"            , "Range Loss Rate: 24%+"                             , "Vehicle Attributes" , "dollar" ,
+  "loss_pw3"            , "Range Loss Rate: 24-34%"                             , "Vehicle Attributes" , "dollar" ,
   "packreplace"         , "Battery Refurbishment: Pack Replace"               , "Vehicle Attributes" , "dollar" ,
   "cellreplace"         , "Battery Refurbishment: Cell Replace"               , "Vehicle Attributes" , "dollar" ,
   "price"               , "Purchase Price (10,000 USD)"                       , "Vehicle Attributes" , "dollar" ,
@@ -107,6 +107,7 @@ var_meta <- tribble(
   "knowledge_ev"        , "EV Battery Knowledge: Yes"                         , "Active Indicators"  , "number" ,
   "ev_charge"           , "Electrical Outlet Access"                          , "Active Indicators"  , "pct"    ,
   "hhveh_fuel"          , "Current Primary Household Vehicle Fuel Type: ICEV" , "Active Indicators"  , "pct"    ,
+  "noveh"               , "No Household Vehicle"                              , "Active Indicators"  , "pct"    ,
   "veh_range"           , "Current Primary Vehicle Typical Range (miles)"     , "Active Indicators"  , "number" ,
   "suv"                 , "SUV/Crossover as the Next Vehicle"                 , "Active Indicators"  , "pct"
 )

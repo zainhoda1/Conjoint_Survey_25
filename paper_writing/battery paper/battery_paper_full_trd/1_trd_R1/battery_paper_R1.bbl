@@ -85,6 +85,44 @@
       \endverb
       \keyw{closed-loop supply chains,consumer products,remanufacturing,sustainability}
     \endentry
+    \entry{andreassenClimateTechnologyValue2024}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=c273fa4dd69a5cbf3fe35a1d66cdab47}{%
+           family={Andreassen},
+           familyi={A\bibinitperiod},
+           given={G{ø}ril\bibnamedelima L.},
+           giveni={G\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=159ba0c243a6904aaccdd72eba3e6896}{%
+           family={Lind},
+           familyi={L\bibinitperiod},
+           given={Jo\bibnamedelima Thori},
+           giveni={J\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+      }
+      \strng{namehash}{bc4a43ff025f2eaf211676de608eff68}
+      \strng{fullhash}{bc4a43ff025f2eaf211676de608eff68}
+      \strng{fullhashraw}{bc4a43ff025f2eaf211676de608eff68}
+      \strng{bibnamehash}{bc4a43ff025f2eaf211676de608eff68}
+      \strng{authorbibnamehash}{bc4a43ff025f2eaf211676de608eff68}
+      \strng{authornamehash}{bc4a43ff025f2eaf211676de608eff68}
+      \strng{authorfullhash}{bc4a43ff025f2eaf211676de608eff68}
+      \strng{authorfullhashraw}{bc4a43ff025f2eaf211676de608eff68}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Environmental and Resource Economics}
+      \field{number}{7}
+      \field{title}{Climate, Technology and Value: Insights from the First Decade with Mass-Consumption of Electric Vehicles}
+      \field{volume}{87}
+      \field{year}{2024}
+      \field{pages}{1783\bibrangedash 1844}
+      \range{pages}{62}
+      \verb{doi}
+      \verb 10.1007/s10640-024-00872-z
+      \endverb
+    \endentry
     \entry{attiaReviewKneesLithiumIonBattery2022}{article}{}{}
       \name{author}{17}{}{%
         {{hash=249d6ac28574ee1219b06f162dac35b9}{%
@@ -1334,6 +1372,43 @@
       \endverb
       \verb{url}
       \verb https://ideas.repec.org//a/eee/transb/v37y2003i8p681-698.html
+      \endverb
+    \endentry
+    \entry{guoResidualValueAnalysis2019}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=27dc3cb0538a504dfc52b634c586bf37}{%
+           family={Guo},
+           familyi={G\bibinitperiod},
+           given={Zhaomiao},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=4e0475edaa62e84bf94694cb79012f66}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Yan},
+           giveni={Y\bibinitperiod}}}%
+      }
+      \strng{namehash}{cac357a37015702314112db28cfe7299}
+      \strng{fullhash}{cac357a37015702314112db28cfe7299}
+      \strng{fullhashraw}{cac357a37015702314112db28cfe7299}
+      \strng{bibnamehash}{cac357a37015702314112db28cfe7299}
+      \strng{authorbibnamehash}{cac357a37015702314112db28cfe7299}
+      \strng{authornamehash}{cac357a37015702314112db28cfe7299}
+      \strng{authorfullhash}{cac357a37015702314112db28cfe7299}
+      \strng{authorfullhashraw}{cac357a37015702314112db28cfe7299}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Energy Policy}
+      \field{title}{Residual Value Analysis of Plug-in Vehicles in the {{United States}}}
+      \field{volume}{125}
+      \field{year}{2019}
+      \field{pages}{445\bibrangedash 455}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1016/j.enpol.2018.10.023
       \endverb
     \endentry
     \entry{guzekElectricVehiclesOverview2024}{article}{}{}
@@ -3114,6 +3189,49 @@
       \endverb
       \keyw{battery,electric vehicle,EV,second-hand EV,secondary market,warranty}
     \endentry
+    \entry{robersonBatterypoweredBargainsAssessing2024}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=7a835d2140bf8c998bb2f22b129785d9}{%
+           family={Roberson},
+           familyi={R\bibinitperiod},
+           given={Laura},
+           giveni={L\bibinitperiod}}}%
+        {{hash=2828af4f1a743d620e2fbbbfc2d0d929}{%
+           family={Pantha},
+           familyi={P\bibinitperiod},
+           given={Saurav},
+           giveni={S\bibinitperiod}}}%
+        {{hash=9817d5f69c3b5815283345d5deaf3adb}{%
+           family={Helveston},
+           familyi={H\bibinitperiod},
+           given={John\bibnamedelima Paul},
+           giveni={J\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+      }
+      \strng{namehash}{005186c5705a8f4465938bdf915a2a56}
+      \strng{fullhash}{45f95d30ee8056d6205035417e64f5fb}
+      \strng{fullhashraw}{45f95d30ee8056d6205035417e64f5fb}
+      \strng{bibnamehash}{45f95d30ee8056d6205035417e64f5fb}
+      \strng{authorbibnamehash}{45f95d30ee8056d6205035417e64f5fb}
+      \strng{authornamehash}{005186c5705a8f4465938bdf915a2a56}
+      \strng{authorfullhash}{45f95d30ee8056d6205035417e64f5fb}
+      \strng{authorfullhashraw}{45f95d30ee8056d6205035417e64f5fb}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Environmental Research Letters}
+      \field{number}{5}
+      \field{title}{Battery-Powered Bargains? {{Assessing}} Electric Vehicle Resale Value in the {{United States}}}
+      \field{volume}{19}
+      \field{year}{2024}
+      \field{pages}{054053}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1748-9326/ad3fce
+      \endverb
+    \endentry
     \entry{scarpaModellingAttributeNonattendance2009}{article}{}{}
       \name{author}{4}{}{%
         {{hash=59c4289108dd3a9da3ffa51eeb392330}{%
@@ -3179,6 +3297,38 @@
       \endverb
       \verb{url}
       \verb https://doi.org/10.1093/erae/jbp012
+      \endverb
+    \endentry
+    \entry{schloterEmpiricalAnalysisDepreciation2022}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=08a1a0fc6d79e07fec441935a629506a}{%
+           family={Schloter},
+           familyi={S\bibinitperiod},
+           given={Lukas},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{08a1a0fc6d79e07fec441935a629506a}
+      \strng{fullhash}{08a1a0fc6d79e07fec441935a629506a}
+      \strng{fullhashraw}{08a1a0fc6d79e07fec441935a629506a}
+      \strng{bibnamehash}{08a1a0fc6d79e07fec441935a629506a}
+      \strng{authorbibnamehash}{08a1a0fc6d79e07fec441935a629506a}
+      \strng{authornamehash}{08a1a0fc6d79e07fec441935a629506a}
+      \strng{authorfullhash}{08a1a0fc6d79e07fec441935a629506a}
+      \strng{authorfullhashraw}{08a1a0fc6d79e07fec441935a629506a}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Transport Policy}
+      \field{title}{Empirical Analysis of the Depreciation of Electric Vehicles Compared to Gasoline Vehicles}
+      \field{volume}{126}
+      \field{year}{2022}
+      \field{pages}{268\bibrangedash 279}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1016/j.tranpol.2022.07.021
       \endverb
     \endentry
     \entry{shaikhSystemDynamicsCosting2023}{article}{}{}

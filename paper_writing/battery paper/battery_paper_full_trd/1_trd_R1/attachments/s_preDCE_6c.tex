@@ -1,0 +1,34 @@
+\begin{table}[pos=H]
+\fontfamily{ptm}\selectfont
+\color{blue}\colorlet{scolor}{blue}
+\caption{\textcolor{blue}{Latent Class Model with Pre-DCE Membership Covariates Compared with the Main Model.}}
+\label{table:s_preDCE_6c}
+\centering
+\begin{tabular}{lrrr}
+\toprule
+ & \multicolumn{2}{c}{Class share} & Same modal class\\
+\cmidrule(lr){2-3}
+Class & Main model & Pre-DCE covariates & (\% of main-model class)\\
+\midrule
+Class 1 & 22.5\% & 22.9\% & 96.0\%\\
+Class 2 & 21.1\% & 21.1\% & 96.4\%\\
+Class 3 & 15.6\% & 15.1\% & 92.7\%\\
+Class 4 & 12.5\% & 12.5\% & 92.9\%\\
+Class 5 & 10.7\% & 10.6\% & 98.5\%\\
+Class 6 & 17.6\% & 17.6\% & 94.3\%\\
+All respondents & 100.0\% & 100.0\% & 95.2\%\\
+\midrule
+Log-likelihood & -16,977.38 & -17,110.61 & \\
+Parameters & 126 & 101 & \\
+BIC & 35,191.07 & 35,212.23 & \\
+\midrule
+\multicolumn{3}{l}{Adjusted Rand index, modal class assignment} & 0.89\\
+\multicolumn{3}{l}{Correlation of class-specific WTPs, Classes 1--5} & 0.999\\
+\multicolumn{3}{l}{Median absolute change in class-specific WTPs, Classes 1--5} & 2.8\%\\
+\multicolumn{3}{l}{LR test: post-DCE covariates jointly zero} & $\chi^2(25) = 266.5$, $p < 0.001$\\
+\bottomrule
+\end{tabular}
+\begin{minipage}{\textwidth}\footnotesize\color{blue}
+Class numbers follow Table~5 of the main paper. Both models use the same 3,042 respondents.
+\end{minipage}
+\end{table}

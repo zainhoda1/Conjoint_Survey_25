@@ -1,0 +1,333 @@
+here() starts at /Users/xnw17/Documents/GitHub/Conjoint_Survey_25
+
+Attaching package: ‘lubridate’
+
+The following objects are masked from ‘package:base’:
+
+    date, intersect, setdiff, union
+
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr   1.2.0     ✔ readr   2.1.6
+✔ forcats 1.0.1     ✔ stringr 1.6.0
+✔ ggplot2 4.0.2     ✔ tibble  3.3.1
+✔ purrr   1.2.1     ✔ tidyr   1.3.2
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:lubridate’:
+
+    duration
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Version:  1.3.0
+Author:   John Paul Helveston, Pingfan Hu, Bogdan Bunea (George Washington University)
+
+Consider submitting praise at
+https://github.com/jhelvy/surveydown/issues/41.
+
+Please cite our package in your publications, see:
+citation("surveydown")
+
+Version:  1.2.0
+Author:   John Paul Helveston (George Washington University)
+
+Consider submitting praise at
+https://github.com/jhelvy/logitr/issues/8.
+
+Please cite the JSS article in your publications, see:
+citation("logitr")
+Version:  0.7.2
+Author:   John Paul Helveston (George Washington University)
+
+Consider submitting praise at
+https://github.com/jhelvy/cbcTools/issues/3.
+
+Please cite the package in your publications, see:
+citation("cbcTools")
+
+Attaching package: ‘janitor’
+
+The following objects are masked from ‘package:stats’:
+
+    chisq.test, fisher.test
+
+
+
+             . ,,                                                            
+            ,      ,,                                                        
+ ,,,,,,    ,         ,,                                                      
+,     ,,  ,            ,,,,.                                                 
+,,     , ,,   ,,,,,,    ,,,                                 //  //           
+  ,     ,,,.   ,,,,,.   ,,      ////                        //  //           
+,,     ,,,,,.           ,,     // //     //////    /////    //  //    /////  
+,,,        ,,           ,      //  //    /    //  //   //   //  //   //   // 
+              ,,       ,      ////////   /    //  //   //   //  //   //   // 
+                ,,   ,,      //     //   /   ///  //   //   //  //   //   // 
+                   ,         //      //  /////      ///      //  //    ///   
+                                         //                                  
+                                         //                                  
+
+Apollo 0.3.6
+https://www.ApolloChoiceModelling.com
+See url for a detailed manual, examples and a user forum.
+Sign up to the user forum to receive updates on new releases.
+
+Please cite Apollo in all written material you produce:
+Hess S, Palma D (2019). "Apollo: a flexible, powerful and customisable
+freeware package for choice model estimation and application." Journal
+of Choice Modelling, 32. doi.org/10.1016/j.jocm.2019.100170
+
+The developers of Apollo acknowledge the substantial support provided by
+the European Research Council (ERC) through the consolidator grant DECISIONS,
+the proof of concept grant APOLLO, and the advanced grant SYNERGY.
+
+Attaching package: ‘psych’
+
+The following objects are masked from ‘package:ggplot2’:
+
+    %+%, alpha
+
+
+Attaching package: ‘rlang’
+
+The following object is masked from ‘package:arrow’:
+
+    string
+
+The following objects are masked from ‘package:purrr’:
+
+    flatten, flatten_chr, flatten_dbl, flatten_int, flatten_lgl,
+    flatten_raw, invoke, splice
+
+Loading required package: viridisLite
+
+Attaching package: ‘maps’
+
+The following object is masked from ‘package:viridis’:
+
+    unemp
+
+The following object is masked from ‘package:purrr’:
+
+    map
+
+
+Attaching package: ‘scales’
+
+The following object is masked from ‘package:viridis’:
+
+    viridis_pal
+
+The following objects are masked from ‘package:psych’:
+
+    alpha, rescale
+
+The following object is masked from ‘package:purrr’:
+
+    discard
+
+The following object is masked from ‘package:readr’:
+
+    col_factor
+
+
+Attaching package: ‘fixest’
+
+The following object is masked from ‘package:scales’:
+
+    pvalue
+
+The following object is masked from ‘package:logitr’:
+
+    se
+
+
+Attaching package: ‘cowplot’
+
+The following object is masked from ‘package:gt’:
+
+    as_gtable
+
+The following object is masked from ‘package:lubridate’:
+
+    stamp
+
+
+INFORMATION: Your version of Apollo is more than six months old. Using
+  the latest version will ensure you have all current functionality and
+  bug fixes. You can update to the latest version by typing:
+  install.packages("apollo") 
+Apollo ignition sequence completed
+All checks on apollo_control completed.
+WARNING: Your database contains some entries that are NA. This may well
+  be intentional, but be advised that if these entries are used in your
+  model, the behaviour may be unexpected. 
+All checks on database completed.
+Preparing user-defined functions.
+
+Testing likelihood function...
+Apollo found a model component of type classAlloc without a
+  componentName. The name was set to "classAlloc" by default.
+INFORMATION: Setting "avail" is missing, so full availability is
+  assumed. 
+Apollo found a model component of type MNL without a componentName. The
+  name was set to "Class_1" by default.
+
+Overview of choices for MNL model component Class_1:
+                                     alt1    alt2     alt3 no_choice
+Times available                  17496.00 17496.0 17496.00  17496.00
+Times chosen                      4588.00  4952.0  4714.00   3242.00
+Percentage chosen overall           26.22    28.3    26.94     18.53
+Percentage chosen when available    26.22    28.3    26.94     18.53
+
+Apollo found a model component of type MNL without a componentName. The
+  name was set to "Class_2" by default.
+
+Overview of choices for MNL model component Class_2:
+                                     alt1    alt2     alt3 no_choice
+Times available                  17496.00 17496.0 17496.00  17496.00
+Times chosen                      4588.00  4952.0  4714.00   3242.00
+Percentage chosen overall           26.22    28.3    26.94     18.53
+Percentage chosen when available    26.22    28.3    26.94     18.53
+
+Apollo found a model component of type MNL without a componentName. The
+  name was set to "Class_3" by default.
+
+Overview of choices for MNL model component Class_3:
+                                     alt1    alt2     alt3 no_choice
+Times available                  17496.00 17496.0 17496.00  17496.00
+Times chosen                      4588.00  4952.0  4714.00   3242.00
+Percentage chosen overall           26.22    28.3    26.94     18.53
+Percentage chosen when available    26.22    28.3    26.94     18.53
+
+Apollo found a model component of type MNL without a componentName. The
+  name was set to "Class_4" by default.
+
+Overview of choices for MNL model component Class_4:
+                                     alt1    alt2     alt3 no_choice
+Times available                  17496.00 17496.0 17496.00  17496.00
+Times chosen                      4588.00  4952.0  4714.00   3242.00
+Percentage chosen overall           26.22    28.3    26.94     18.53
+Percentage chosen when available    26.22    28.3    26.94     18.53
+
+Apollo found a model component of type MNL without a componentName. The
+  name was set to "Class_5" by default.
+
+Overview of choices for MNL model component Class_5:
+                                     alt1    alt2     alt3 no_choice
+Times available                  17496.00 17496.0 17496.00  17496.00
+Times chosen                      4588.00  4952.0  4714.00   3242.00
+Percentage chosen overall           26.22    28.3    26.94     18.53
+Percentage chosen when available    26.22    28.3    26.94     18.53
+
+Apollo found a model component of type MNL without a componentName. The
+  name was set to "Class_6" by default.
+
+Overview of choices for MNL model component Class_6:
+                                     alt1    alt2     alt3 no_choice
+Times available                  17496.00 17496.0 17496.00  17496.00
+Times chosen                      4588.00  4952.0  4714.00   3242.00
+Percentage chosen overall           26.22    28.3    26.94     18.53
+Percentage chosen when available    26.22    28.3    26.94     18.53
+
+
+Summary of class allocation for model component :
+         Mean prob.
+Class_1     0.16771
+Class_2     0.35547
+Class_3     0.13646
+Class_4     0.08469
+Class_5     0.13420
+Class_6     0.12147
+The class allocation probabilities for model component "model" are
+  calculated at the observation level in 'apollo_lcPars', but are used
+  in 'apollo_probabilities' to multiply within class probabilities that
+  are at the individual level. Apollo will average the class allocation
+  probabilities across observations for the same individual level
+  before using them to multiply the within-class probabilities. If your
+  class allocation probabilities are constant across choice situations
+  for the same individual, then this is of no concern. If your class
+  allocation probabilities however vary across choice tasks, then you
+  should change your model specification in 'apollo_probabilities' to
+  only call 'apollo_panelProd' after calling 'apollo_lc'.
+
+Pre-processing likelihood function...
+Creating cluster...
+Preparing workers for multithreading...
+
+Testing influence of parameters
+Starting main estimation
+
+BGW using analytic model derivatives supplied by caller...
+
+
+Iterates will be written to: 
+ /Users/xnw17/Documents/GitHub/Conjoint_Survey_25/code/output/model_output/battery_analysis/apollo/multistart/multistart_piecewise_rangeloss_car_suv_lc_6c_12_iterations.csv
+    it    nf     F            RELDF    PRELDF    RELDX    MODEL stppar
+     0     1 2.409295502e+04
+     1     4 2.311064140e+04 4.077e-02 4.823e-02 6.52e-02   G   6.60e-01
+     2     5 2.129658633e+04 7.849e-02 4.814e-02 2.03e-01   G   1.23e-01
+     3     8 2.038229984e+04 4.293e-02 3.216e-02 3.82e-02  G-S  6.34e+00
+     4     9 1.937021306e+04 4.966e-02 3.987e-02 1.12e-01   G   1.04e+00
+     5    11 1.814460973e+04 6.327e-02 5.852e-02 1.89e-01   S   2.62e-01
+     6    12 1.741826422e+04 4.003e-02 3.623e-02 1.72e-01   S   1.16e-01
+     7    13 1.709610835e+04 1.850e-02 2.721e-02 2.24e-01   S   1.38e-01
+     8    14 1.683854354e+04 1.507e-02 1.128e-02 2.02e-01   S   8.69e-03
+     9    15 1.673447431e+04 6.180e-03 5.344e-03 1.79e-01   S   8.55e-04
+    10    17 1.670030602e+04 2.042e-03 1.478e-03 7.21e-02  S-G  0.00e+00
+    11    18 1.668672948e+04 8.130e-04 5.326e-04 4.74e-02   G   0.00e+00
+    12    19 1.667885897e+04 4.717e-04 2.919e-04 2.85e-02   G   0.00e+00
+    13    20 1.667065600e+04 4.918e-04 6.867e-04 1.04e-01   S   -4.10e-03
+    14    22 1.666580747e+04 2.908e-04 2.748e-04 2.33e-02  S-G  0.00e+00
+    15    23 1.666343596e+04 1.423e-04 1.137e-04 1.82e-02   G   0.00e+00
+    16    24 1.666146505e+04 1.183e-04 9.534e-05 1.48e-02   G   0.00e+00
+    17    25 1.665969306e+04 1.064e-04 9.531e-05 1.44e-02   G   0.00e+00
+    18    26 1.665816638e+04 9.164e-05 9.659e-05 2.13e-02   G   0.00e+00
+    19    27 1.665685383e+04 7.879e-05 1.054e-04 1.83e-02   G   0.00e+00
+    20    28 1.665581545e+04 6.234e-05 1.202e-04 3.50e-02   G   0.00e+00
+    21    29 1.665495382e+04 5.173e-05 1.490e-04 2.14e-02   G   0.00e+00
+    22    30 1.665436913e+04 3.511e-05 1.909e-04 5.31e-02   G   0.00e+00
+    23    31 1.665387709e+04 2.954e-05 2.518e-04 2.93e-02   G   0.00e+00
+    24    33 1.665099725e+04 1.729e-04 1.399e-04 3.21e-02  G-S  0.00e+00
+    25    34 1.664978831e+04 7.260e-05 4.143e-05 3.36e-02   S   0.00e+00
+    26    35 1.664773408e+04 1.234e-04 1.072e-04 1.07e-01   S   0.00e+00
+    27    36 1.664699553e+04 4.436e-05 2.508e-05 1.50e-02   S   0.00e+00
+    28    37 1.664535984e+04 9.826e-05 7.615e-05 6.38e-02   S   0.00e+00
+    29    38 1.664481433e+04 3.277e-05 1.966e-05 3.18e-02   S   0.00e+00
+    30    39 1.664411241e+04 4.217e-05 3.247e-05 6.02e-02   S   0.00e+00
+    31    40 1.664385887e+04 1.523e-05 8.962e-06 7.37e-03   S   0.00e+00
+    32    41 1.664346279e+04 2.380e-05 1.850e-05 2.12e-02   S   0.00e+00
+    33    42 1.664333495e+04 7.681e-06 4.620e-06 8.04e-03   S   0.00e+00
+    34    43 1.664317372e+04 9.687e-06 7.669e-06 1.35e-02   S   0.00e+00
+    35    44 1.664312137e+04 3.146e-06 2.008e-06 4.11e-03   S   0.00e+00
+    36    45 1.664306971e+04 3.104e-06 2.398e-06 5.19e-03   S   0.00e+00
+    37    46 1.664304852e+04 1.273e-06 8.420e-07 1.81e-03   S   0.00e+00
+    38    47 1.664303125e+04 1.038e-06 7.940e-07 1.61e-03   S   0.00e+00
+    39    48 1.664302398e+04 4.369e-07 3.019e-07 1.27e-03   S   0.00e+00
+    40    49 1.664301931e+04 2.804e-07 2.130e-07 8.84e-04   S   0.00e+00
+    41    50 1.664301740e+04 1.149e-07 8.179e-08 5.76e-04   S   0.00e+00
+    42    51 1.664301637e+04 6.177e-08 4.629e-08 6.62e-04   S   0.00e+00
+    43    52 1.664301591e+04 2.744e-08 1.933e-08 3.26e-04   S   0.00e+00
+    44    53 1.664301562e+04 1.747e-08 1.250e-08 3.62e-04   S   0.00e+00
+    45    54 1.664301544e+04 1.124e-08 7.740e-09 2.60e-04   S   0.00e+00
+    46    55 1.664301529e+04 8.709e-09 6.108e-09 2.88e-04   S   0.00e+00
+    47    56 1.664301519e+04 6.239e-09 4.285e-09 2.45e-04   S   0.00e+00
+    48    57 1.664301511e+04 4.803e-09 3.355e-09 2.09e-04   S   0.00e+00
+    49    58 1.664301505e+04 3.396e-09 2.342e-09 1.35e-04   S   0.00e+00
+    50    59 1.664301501e+04 2.516e-09 1.759e-09 8.09e-05   S   0.00e+00
+    51    60 1.664301498e+04 1.755e-09 1.213e-09 5.87e-05   S   0.00e+00
+    52    61 1.664301496e+04 1.283e-09 8.952e-10 5.82e-05   S   0.00e+00
+    53    62 1.664301494e+04 9.025e-10 6.241e-10 5.46e-05   S   0.00e+00
+    54    63 1.664301493e+04 6.609e-10 4.606e-10 6.42e-05   S   0.00e+00
+    55    64 1.664301493e+04 4.693e-10 3.249e-10 5.91e-05   S   0.00e+00
+    56    65 1.664301492e+04 3.427e-10 2.388e-10 4.71e-05   S   0.00e+00
+    57    66 1.664301492e+04 2.424e-10 1.682e-10 3.25e-05   S   0.00e+00
+    58    67 1.664301491e+04 1.730e-10 1.209e-10 3.00e-05   S   0.00e+00
+    59    68 1.664301491e+04 1.181e-10 8.253e-11 3.04e-05   S   0.00e+00

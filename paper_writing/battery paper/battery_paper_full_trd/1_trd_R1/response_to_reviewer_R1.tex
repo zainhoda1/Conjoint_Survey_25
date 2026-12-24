@@ -1,0 +1,455 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{mathptmx}
+\usepackage{amsmath}
+\usepackage{float}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{adjustbox}
+\usepackage{xcolor}
+\usepackage[round]{natbib}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+
+% Revised manuscript text, as in battery_paper_R1.tex
+\newcommand{\rev}[1]{\textcolor{blue}{#1}}
+% Placeholder for responses not yet drafted
+\newcommand{\todo}[1]{\textcolor{red}{[#1]}}
+
+% The table files in attachments/ are written for the cas-sc class and open
+% with \begin{table}[pos=H]. Ignore that option and place them with float's H.
+\let\origtable\table
+\let\endorigtable\endtable
+\renewenvironment{table}[1][]{\origtable[H]}{\endorigtable}
+
+\newenvironment{reviewercomment}{\begin{quote}\small\itshape}{\end{quote}}
+\newcommand{\response}{\textbf{Response:}\ }
+
+\title{Response to Reviewers\\[0.3em]\large Manuscript TRD-D-26-04361: ``Consumer Valuation of Battery Health Attributes in Used Electric Vehicles''}
+\date{}
+
+\begin{document}
+
+% ======================================================================
+% Cover letter to the editor
+\noindent\textbf{Revisions for: Consumer Valuation of Battery Health Attributes in Used Electric Vehicles (Manuscript TRD-D-26-04361)}
+
+\par
+
+Dear Transportation Research Part D Editorial Board,
+
+Please find our detailed responses to the reviewers' comments below. We have revised the manuscript and added a Supplementary Material document. Changes in the revised manuscript are shown in \rev{blue}, and the Supplementary Material is new in full. The major revisions are as follows:
+
+\begin{itemize}
+\item We tested whether the extended battery information changed attribute valuations, not only full opt-out, by estimating the mixed logit model separately for each treatment group and comparing the full distribution of opt-out choices. We revised the conclusions about the treatment to match these tests (Sections~5.1, 5.3, and 5.4, Supplementary Material S1).
+\item We now keep the same sample for both the mixed logit and latent class models. Section~3.2 now reports each screening step, and Supplementary Material S4 reports the sample flow and the model estimates by survey platform.
+\item We re-estimated the latent class model with only covariates measured before the choice tasks, and we now interpret the post-task attitudinal covariates as associations with class membership (Section~4.2, Supplementary Material S2).
+\item We explain why we retain the six-class solution, with a comparison to the seven- and eight-class solutions (Section~5.2.1, Supplementary Material S3).
+\item We corrected the definition and units of the range-loss attribute throughout the manuscript, and we clarified what the battery refurbishment attribute measures and its limits.
+\item We added a review of how used BEV prices are set (Section~2.1). 
+\item We included a new figure showing how WTP varies with range, range loss, and refurbishment history for the attribute-sensitive classes (Figure~5).
+\item We describe what the opt-out barrier findings add to prior EV research (Section~5.3), and we explain the scope of the implications we can offer given the funding agency's non-regulatory mission.
+\end{itemize}
+
+\par
+
+We hope that these revisions address the reviewers' concerns and improve the clarity, rigor, and contribution of the manuscript.
+
+Sincerely,\\
+The Authors
+
+\clearpage
+\maketitle
+
+We thank the editor and the two reviewers for their comments. Reviewer comments are shown in italics, followed by our response. Revised texts in the manuscript and Supplemental Material document are shown in \rev{blue}.
+
+% ======================================================================
+\section*{Reviewer 2}
+
+\begin{reviewercomment}
+This manuscript uses a discrete choice experiment to examine consumers' willingness to pay (WTP) for battery-health attributes in the U.S. used battery electric vehicle (BEV) market. Mixed logit and latent class choice models are employed to estimate consumer preferences and explore preference heterogeneity. The study addresses an important issue in used-BEV transactions, where uncertainty about battery condition may influence purchasing decisions. The relatively large sample and the empirical findings provide useful insights into how consumers value battery-health information.
+
+The manuscript is generally well organized, and the research approach is clear. However, some conclusions require stronger support from the reported statistical analyses, while several modeling decisions would benefit from additional justification. The interpretation of battery degradation WTP and certain experimental attributes also needs clarification. My specific comments are provided below.
+
+Overall Assessment: The manuscript offers useful evidence on consumers' valuation of battery-health attributes in the used-BEV market. The main issues concern the correspondence between statistical results and their interpretation, the robustness of the latent class specification, and the clarity of several reported estimates. Most of these concerns could be addressed through additional analyses where necessary, more explicit methodological descriptions, and revisions to the interpretation of the findings.
+\end{reviewercomment}
+
+
+% ----------------------------------------------------------------------
+\subsection*{Comment 1. Information treatment}
+
+\begin{reviewercomment}
+1. The conclusions regarding the information treatment are not fully supported by the statistical analysis presented. (Sections 3.1, 5.3, and 5.4)
+
+The authors introduce basic- and extended-information treatments to examine whether additional battery-related information affects consumer choices. In Section 5.3, however, the treatment effect is assessed primarily by comparing the proportions of respondents who opted out of all six choice tasks. This test establishes whether the two groups differ in that particular outcome, but it does not determine whether the additional information influenced preferences for individual vehicle attributes or broader choice patterns.
+
+Section 5.4 goes further by suggesting that the information treatment did not change overall purchasing decisions. The evidence presented does not appear sufficient to support such a broad interpretation. A comparison of attribute preferences or choice-model estimates across the two treatment groups, potentially through treatment-by-attribute interactions, would help establish whether the information affected consumer choices in other ways. Otherwise, the conclusions should be limited to the opt-out outcome actually tested.
+
+The extended treatment also combines information on battery lifespan, replacement costs, and warranty coverage. Its observed effect should therefore not be attributed specifically to warranty information.
+\end{reviewercomment}
+
+\response We thank the reviewer for these comments. We added two analyses.
+
+First, we estimate the model of Table~3 separately for each treatment group, so that each group has its own scale parameter (new Supplementary Material S1, Table~S1 below). Section~5.1 summarizes the results:
+
+\begin{quote}
+\rev{Because half of the respondents received extended battery information (Section~3.1), we test whether the treatment changed attribute valuations. We estimate the model in Table~3 separately for each treatment group, which lets the scale parameter differ between groups, and compare the estimates. Joint tests do not reject equal mean WTPs (Wald $\chi^2(6) = 9.55$, $p = 0.145$) or equal parameters (likelihood-ratio $\chi^2(12) = 11.68$, $p = 0.471$), and no standard deviation or scale parameter differs significantly between the two groups. The largest differences are in the refurbishment penalties, which are about \$1,370 (pack) and \$1,770 (cell) larger in the extended-information group. The cell difference is significant at the 5\% level, and the pack difference is not. Full estimates are reported in Supplementary Material S1 (Table~S1).}
+\end{quote}
+
+\renewcommand{\thetable}{S1}
+\input{attachments/s_info_treat_mxl.tex}
+
+Second, we test the full distribution of opt-out choices (0 to 6 tasks), not only the all-six share. Section~5.3 opens with a new Table~6 summarizing opt-out behavior for each group and the full sample.
+
+\renewcommand{\thetable}{6}
+\input{attachments/optout_distribution.tex}
+
+The revised text reads (Section~5.3):
+
+\begin{quote}
+Regarding the impact of the information treatment on opt-out, the \rev{share of respondents who opted out of all six tasks} is \rev{8.16\% (=121/1,482)} for the basic-information group and 9.74\% (=152/1,560) for the extended-information group. A chi-square test finds no difference \rev{in this share} between treatment groups ($\chi^2(1) = 2.32$, $p = \rev{0.128}$). \rev{The full distribution of opt-out choices also does not differ between arms ($\chi^2(6) = 6.16$, $p = 0.405$).}
+\end{quote}
+
+We added a sentence to Section~3.1 where the treatment is introduced:
+
+\begin{quote}
+\rev{Because these three pieces of information were provided together, any treatment effect reflects the bundle as a whole and cannot be attributed to a single component such as warranty coverage.}
+\end{quote}
+
+We also revised the discussion of the treatment in Section~5.4 so that it refers to the full information bundle, not to warranties alone, and reflects the cell refurbishment result:
+
+\begin{quote}
+\rev{Giving half the respondents additional detail on battery lifetime, replacement costs, and warranties did not change market engagement or the overall pattern of attribute valuations, although it increased the penalty for cell-level refurbishment (Section~5.1). Once the attributes themselves are visible, the additional information did little to change stated choices.}
+\end{quote}
+
+
+
+% ----------------------------------------------------------------------
+\subsection*{Comment 2. Attitudinal covariates in the class membership model}
+
+\begin{reviewercomment}
+2. The timing of some attitudinal variables may affect the interpretation of the latent class membership model. (Sections 3.1 and 4.2)
+
+Section 3.1 indicates that respondents answered questions about BEV knowledge, risk attitudes, and perceptions of battery performance after completing the discrete choice experiment. Table 5 shows that some related variables were subsequently included in the latent class membership model.
+
+This raises a question about the extent to which these responses reflect pre-existing attitudes. Having received battery-related information and completed six choice tasks, respondents may have formed or revised their views during the experiment. Such variables can still be useful for describing associations with class membership, but their interpretation as prior determinants of consumer preferences requires caution.
+
+The authors should clarify when the relevant variables were measured and distinguish associations with class membership from explanations of what shaped those preferences. A sensitivity analysis using characteristics collected before the choice experiment would also be useful for examining whether the main class structure remains stable.
+\end{reviewercomment}
+
+\response We thank the reviewer for this comment. We asked attitudinal questions after the choice tasks on purpose, so they would not prime respondents or steer attention to particular attributes during the DCE \citep{mariel2021}. However, the reviewer also correctly identified the potential issues of this design. We made three changes.
+
+First, Section~4.2 now states which covariates were measured after the DCE and interprets them as correlates of class membership:
+
+\begin{quote}
+\rev{Five covariates (range anxiety, risk-taking propensity, EV battery knowledge, and the two refurbished-battery items) were measured after the choice tasks and may partly reflect the information and tasks respondents had just completed. We therefore interpret their coefficients as associations with class membership, not as prior determinants of preferences. Re-estimating the model with only covariates measured before the choice tasks, plus household income, leaves the class structure and class-specific WTPs nearly unchanged (Supplementary Material S2).}
+\end{quote}
+
+Second, the Limitations paragraph in Section~6 adds:
+
+\begin{quote}
+\rev{Attitudinal covariates in the class membership model were measured after the choice tasks, so the class profiles describe who belongs to each segment but do not establish what shaped their preferences.}
+\end{quote}
+
+Third, new Supplementary Material S2 (Table~S2 below) reports the model re-estimated with only pre-DCE covariates. The post-DCE covariates improve the fit of the membership model (LR $\chi^2(25) = 266.5$), so we keep them in the main specification.
+
+\renewcommand{\thetable}{S2}
+\input{attachments/s_preDCE_6c.tex}
+
+
+% ----------------------------------------------------------------------
+\subsection*{Comment 3. Justification for the six-class solution}
+
+\begin{reviewercomment}
+3. The selection of the six-class model would benefit from a more detailed justification. (Section 5.2.1 and Table 4)
+
+The authors select the six-class solution based on model fit, class size, and interpretability. This is a reasonable approach. Nevertheless, Table 4 shows that the seven-class model has a lower BIC (34,224 versus 34,258) and slightly higher entropy than the six-class model. Although the manuscript notes that additional classes account for relatively small shares of respondents, this explanation alone does not fully establish why the six-class solution is preferable.
+
+A closer comparison of the six- and seven-class solutions would be helpful, particularly regarding class characteristics and the stability of the main parameter estimates. It would be useful to know whether the additional class represents a distinct group of consumers or simply subdivides an existing segment without adding much explanatory value. Results from multiple starting values or other stability checks, if available, would provide further support for the selected model.
+\end{reviewercomment}
+
+\response We thank the reviewer for this suggestion. New Supplementary Material S3 (Table~S3 below) compares the six- and seven-class solutions and also discusses the eight-class solution. The additional classes reflect a strong aversion to refurbished batteries within existing segments rather than new segments, so we keep six classes. We added a footnote to Section~5.2:
+
+\begin{quote}
+\rev{BIC continues to decline beyond six classes (35,191 for six, 35,145 for seven, and 35,133 for eight classes), but the gains are small (46 and 12 points), and entropy is similar (0.739, 0.745, and 0.734). We nevertheless select six classes because the additional classes do not add distinct segments. Six of the seven classes in the seven-class model each correspond to one class of the six-class model, drawing 93--98\% of their members from it, and their WTPs are nearly identical. The additional class holds 6.1\% of respondents, drawn mainly from Classes 6 and 2. Its price coefficient is not significant, none of its WTPs is significant at the 5\% level, and none differs significantly from the WTPs of the two classes it draws from. It also does not improve class separation (average posterior probability of the assigned class 0.81 versus 0.82). The eight-class model keeps this class (6.2\%) and adds a 6.1\% class drawn mainly from Class~2 with a much larger price coefficient ($-4.66$ versus $-1.23$). Supplementary Material S3 reports the comparison.}
+\end{quote}
+
+\renewcommand{\thetable}{S3}
+\input{attachments/s_6c_7c.tex}
+
+% ----------------------------------------------------------------------
+\subsection*{Comment 4. Battery degradation and range loss}
+
+\begin{reviewercomment}
+4. The definition of the battery degradation variable and the units of its WTP estimate need to be clarified. (Sections 4.1 and 5.1, Table 3, and Conclusion)
+
+The manuscript explains that the annual battery degradation rate used in the experimental design was transformed to present battery range and state of health at different vehicle ages. It also describes the comparison of alternative attribute specifications. The use of a transformed variable in the final model is therefore understandable.
+
+The remaining issue concerns the interpretation of the estimated WTP. In Table 3, the degradation variable is described as the percentage range loss between Year 3 and Year 8. Section 5.1 and the Conclusion, however, interpret the estimate of approximately $-$\$980 as the WTP change associated with a one-percentage-point increase in the annual range-loss rate. These measures refer to different time horizons and may not have the same economic interpretation.
+
+The authors should specify exactly how the degradation variable was calculated for the final model and explain how the reported estimate was converted into an annual WTP measure. The terminology and units should then be checked across the Abstract, Table 3, Results, and Conclusion. Given that this estimate is one of the paper's main quantitative findings, its interpretation needs to be unambiguous.
+\end{reviewercomment}
+
+\response We thank the reviewer for identifying this inconsistency. The variable in the final model is the cumulative range loss between Year~3 and Year~8, in percentage points. The estimate of $-$\$990 is therefore per percentage point of five-year range loss. Section~4.1 now states how the variable is computed:
+
+\begin{quote}
+\rev{The range-loss attribute is computed from the annual degradation rate $r$ in the design as $\text{RangeLoss} = (\text{Range}_{Y3} - \text{Range}_{Y8})/\text{Range}_{Y3} \times 100 = [1-(1-r)^5] \times 100$, where $\text{Range}_{Yt} = \text{Range}_{Y0}(1-r)^t$. It ranges from 4.9\% ($r = 1\%$) to 34.1\% ($r = 8\%$).}
+\end{quote}
+
+We corrected the wording and units in the Abstract, Introduction, Table~3, Results, and Conclusion. For example:
+
+\begin{itemize}
+\item Abstract: ``\ldots battery degradation (\rev{$-$\$990 per percentage point of range loss between Year 3 and Year 8}) \ldots''
+\item Table~3, row label: ``\rev{Range loss, Year 3 to Year 8 (percentage points)}''
+\item Section~5.1: ``\ldots and \rev{discount each additional percentage point of range loss between Year~3 and Year~8 by \$990.}''
+\item Section~4.2: ``\ldots \rev{WTP is reported per unit of each attribute as it enters the model: \ldots per percentage point of five-year range loss} \ldots''
+\item Conclusion: ``\ldots degradation costs \rev{\$990 per percentage point of range loss between Year~3 and Year~8} \ldots''
+\end{itemize}
+
+% ----------------------------------------------------------------------
+\subsection*{Comment 5. Sample screening and data cleaning}
+
+\begin{reviewercomment}
+5. More detail is needed on the sample-screening procedure and the reduction in sample size between models. (Sections 3.2 and 4.2)
+
+The authors describe the main screening criteria, including completion time, attention checks, response consistency, and the quality of open-ended answers, but the specific thresholds and numbers of exclusions under each criterion are not reported.
+
+A concise summary of the screening procedure would make the data preparation easier to assess and reproduce. The authors should also explain the missing covariate data responsible for the exclusion of respondents from the latent class analysis. This information would help readers judge whether the reduction in sample size could have affected the estimated class profiles.
+
+Since respondents were recruited through both Prolific and Dynata, reporting the contribution of each platform to the final sample would also be useful. If there are substantial differences between the two sources, the authors could briefly discuss whether platform composition may have influenced the main results.
+\end{reviewercomment}
+
+\response We thank the reviewer for this comment. We revised the screening procedure and its description.
+
+The mixed logit and latent class models are now estimated on the same sample. In the original submission, respondents with a missing class membership covariate were dropped only from the latent class model. We now remove incomplete records, including those with a missing covariate, before applying the quality screens, so both models use the same 3,042 respondents (18,252 choice observations). These missing covariate values do not reflect item nonresponse. Every question in the survey was required, so the blanks reflect responses lost in recording due to a server issue, not respondents skipping questions. Because this loss is unrelated to how respondents answered, we do not expect it to affect the class profiles. Section~3.2 now states each screening criterion, its threshold, and the number of respondents it removes:
+
+\begin{quote}
+\rev{Of the respondents who passed the screener, 3,668 reached the end of the survey. We removed 5 duplicate entries and 197 incomplete records (missing responses to one or more choice tasks, to the next-vehicle type, or to a covariate used in the class membership model). This left 3,466 eligible and complete responses. We then applied three quality screens in sequence: failing an embedded attention check that asked respondents to select ``Strongly agree'' (n=251), choosing the same non-opt-out alternative in all six choice tasks (n=24), and completing the six battery choice tasks in under 30 seconds (n=149). The final sample consists of 3,042 respondents (375 from Platform A and 2,667 from Platform B), yielding 18,252 choice observations. The MXL and LCCM are estimated on this same sample. Supplementary Material S4 reports details on data cleaning procedures and why combining data from two platforms has little effect on the main results..}
+\end{quote}
+
+
+The funder's commercial product disclaimer does not allow us to compare named commercial platforms, so the paper and supplement refer to them as Platform~A and Platform~B. New Supplementary Material S4 reports the sample flow and the mixed logit estimates by platform (Tables~S4 and S5 below). It reads:
+
+\begin{quote}
+\rev{We collected an initial wave on each platform with the same survey instrument and compared data quality under the same screening rules. Table~\ref{table:s_sample_flow} reports the sample flow by platform. Platform~A respondents failed the embedded attention check far more often than Platform~B respondents (28.9\% versus 2.8\%). The timing screen removed 5.8\% of Platform~A respondents, compared with 4.0\% of Platform~B respondents. Platform~A respondents also opted out of all six choice tasks more often (16.3\% versus 7.1--10.8\% across Platform~B waves). Based on these results, we collected the remaining sample on Platform~B, and Platform~A contributes only 12.3\% of the final sample.}
+
+\rev{To assess whether platform composition affects the main results, we estimate the mixed logit model of Table~3 separately for each platform (Table~\ref{table:s_platform_mxl}). As in S1, separate estimation lets the scale parameter differ between groups. The Platform~A scale parameter is smaller (0.66 versus 1.09), which indicates noisier choices. Platform~A respondents also value range less (\$7,330 versus \$11,400 per 100 miles, a difference significant at the 5\% level). None of the other mean WTPs differs significantly between platforms at the 5\% level, although a joint Wald test rejects equality of the six means. Because Platform~B contributes 88\% of the final sample, its estimates are close to the full-sample estimates in Table~3. Platform composition therefore has little effect on the main results. The platform-split estimates also agree with the data-quality comparison that led us to collect the remaining sample on Platform~B.}
+\end{quote}
+
+\renewcommand{\thetable}{S4}
+\input{attachments/s_sample_flow.tex}
+
+\renewcommand{\thetable}{S5}
+\input{attachments/s_platform_mxl.tex}
+
+% ----------------------------------------------------------------------
+\subsection*{Comment 6. Interpretation of the battery refurbishment attribute}
+
+\begin{reviewercomment}
+6. The interpretation of WTP for battery pack replacement should take account of the broad definition of this attribute. (Table 1 and Section 5.4)
+
+Table 1 defines complete battery pack replacement as the replacement of the original pack with a new, refurbished, or used pack. These conditions may differ substantially in expected battery life, reliability, and performance, and consumers may value them differently.
+
+Because they are combined into a single attribute level, the estimated coefficient reflects respondents' valuation of the combined description rather than separate preferences for each replacement condition. This distinction deserves attention when interpreting the reported WTP penalty.
+
+The authors should clarify how this attribute was presented to respondents and discuss whether combining these replacement conditions may have influenced their evaluations. It would also be useful to consider how replacement history was interpreted alongside the displayed battery SOH and range information.
+
+Section 5.4 already acknowledges that consumers may have difficulty distinguishing the technical implications of different refurbishment methods. A more specific discussion of the pack replacement attribute would build on this point and clarify the scope of the estimated WTP, without implying that separate valuations can be recovered from the existing experimental design.
+\end{reviewercomment}
+
+\response We thank the reviewer for this comment. 
+To clarify, before the choice tasks, respondents saw a one-line description of refurbishment history (``the repair or replacement work that has been done on the vehicle's main battery'') and an icon for each level, labeled ``Original Battery,'' ``Some battery cells replaced,'' and ``Entire battery pack replaced.'' In the choice tasks, the levels appeared as ``Original Battery,'' ``Refurbished Cell-Replaced,'' and ``Refurbished Pack-Replaced.'' Respondents were not told whether a replacement pack was new, refurbished, or used. We removed ``with a new, refurbished, or used pack'' from the Table~1 definition so that it describes what respondents saw:
+
+\begin{quote}
+\textit{(3) Entire battery pack replaced:} \rev{The full battery pack has been replaced, typically after battery performance declined below a specified threshold.}
+\end{quote}
+
+The refurbishment caveats in Section~5.4 now read:
+
+\begin{quote}
+In addition, the refurbishment WTP estimates warrant \rev{three} caveats. [\dots] Second, [\dots] respondents encountered the distinction only through \rev{the attribute labels and icons}, [\dots] \rev{Third, the choice tasks did not specify whether the replacement cells or pack were new, used and refurbished, or used without refurbishment. Respondents had to supply their own assumption about their condition, so the estimated penalty is a valuation of this combined description, averaged over whatever condition respondents assumed. Because refurbishment varied independently of the displayed SOH and range, the penalty is measured with battery capacity held fixed. It reflects concerns that the SOH figure does not settle, such as the quality of the replacement work. Stating the source of the replacement cells or pack as a separate attribute level would allow future studies to separate these cases.}
+\end{quote}
+
+% ----------------------------------------------------------------------
+\subsection*{Comment 7. Consistency of methods, units, and cross-references}
+
+\begin{reviewercomment}
+7. Several methodological descriptions, units, and cross-references should be checked for consistency. (Sections 4.1, 4.2, 5.2, and Appendix)
+
+(a) Section 4.2 identifies Class 1 as the reference class in the class membership model, whereas Section 5.2.2 and Table 5 indicate that Class 5 serves as the reference class. The authors should clarify whether the classes were relabeled after estimation and use consistent references throughout the manuscript.
+
+(b) The mixed logit formulation also describes an individual-specific scale parameter and integrates over its distribution, while Table 3 reports a single scale estimate. It should be made clear whether the scale parameter was treated as fixed or random in the estimated model. Similarly, the negative-valued estimates labeled as standard deviations in Table 3 require clarification if they represent signed distributional scale parameters.
+
+(c) The WTP expression in Equation (9) should explicitly account for the price variable being measured in units of \$10,000. Although the reported WTP values appear consistent with this conversion, the units should be stated clearly in the equation or accompanying text.
+
+(d) The references to Tables A.2 and A.3 in Section 5.2.2 also appear to be reversed and should be corrected.
+
+(e) Finally, the discussion of Class 3's range preferences should distinguish between a positive and statistically significant marginal WTP within a range segment and a statistically insignificant difference in marginal WTP across segments. The current wording could be interpreted as suggesting that additional range beyond 130 miles has no significant value, although the corresponding segment-specific WTP estimates remain positive and statistically significant.
+\end{reviewercomment}
+
+\response We thank the reviewer for the careful reading. We corrected each point.
+
+(a) Classes were renumbered after estimation for presentation, and Class~5 is the reference class in the final model. Section~4.2 now states this:
+
+\begin{quote}
+\rev{The membership parameters of one class, the reference class, are normalized to zero for identification. Classes are numbered after estimation in order of presentation, and Class~5 serves as the reference class in the final model (Table~5).}
+\end{quote}
+
+(b) The scale parameter is a single fixed parameter common to all respondents. Only the WTP parameters are random. We removed the individual subscript from $\lambda$ in Equations (1) to (3), and Section~4.1 now reads: ``\rev{$\lambda > 0$ is a scale parameter, estimated as a single fixed parameter common to all respondents}.'' The integral in Equation~(2) is taken over the WTP distribution only. On the standard deviations: \textit{logitr} estimates the standard deviation of each normal parameter without a sign constraint, so only its absolute value is identified, and a negative estimate has the same meaning as its positive counterpart. Table~3 now reports absolute values and adds the note: ``\rev{Standard deviations of normally distributed parameters are estimated without a sign constraint, so only their absolute values are identified. Absolute values are reported.}''
+
+(c) Equation~(9) now includes the conversion factor ($\times$ \$10,000), and the text that follows states the units:
+
+\begin{quote}
+\rev{Because purchase price enters the model in units of \$10,000, the coefficient ratio is multiplied by 10,000 to express WTP in dollars. WTP is reported per unit of each attribute as it enters the model: per 100 miles of range at Year~3, per 10,000 miles of odometer mileage, per percentage point of five-year range loss, and for each refurbishment type relative to an original battery.}
+\end{quote}
+
+(d) We corrected the reversed references. Section~5.2.2 now points to the metadata table (Table~A.2) and the pairwise test table (Table~A.3), in that order.
+
+(e) The revised discussion of Class~3 separates the segment-specific WTPs, all positive and significant, from the differences between segments:
+
+\begin{quote}
+\rev{Pairwise tests (see Table~A.3) indicate that this drop is statistically significant (\$16,040**). The WTP for the 200--340 mile segment (\$26,580***) does not differ significantly from that for the 130--200 mile segment. Consumers in this class therefore value range in every segment, but they pay the largest premium up to a minimum viable threshold of about 130 miles and a lower, roughly constant rate beyond it.}
+\end{quote}
+
+% ======================================================================
+\clearpage
+\section*{Reviewer 3}
+
+\begin{reviewercomment}
+This paper investigates used BEV buyers' WTP for battery health-related attributes using a national survey. The authors develop a mixed logit model and find that electric driving range, mileage, battery degradation, and refurbishment history influence consumers' willingness to purchase used EVs. Additionally, the paper identifies six consumer segments using a latent class choice model. Overall, the manuscript is well-structured and addresses important questions regarding the secondary battery electric vehicle (BEV) market.
+
+I have several comments and suggestions that I believe could further strengthen the manuscript.
+\end{reviewercomment}
+
+% ----------------------------------------------------------------------
+\subsection*{Comment 1. Background on how used EV prices are set}
+
+\begin{reviewercomment}
+Page 2, Lines 7--11: Could the authors provide additional background on how sellers determine prices for used EVs? Specifically, what are the key factors influencing used EV prices, and how do the relative importance and valuation of these factors differ between used and new BEVs? For example, do factors such as battery health, mileage, and driving range carry different weights in determining the value of a used BEV compared to a new BEV?
+\end{reviewercomment}
+
+\response We thank the reviewer for this question. We added a paragraph to Section~2.1 that reviews how used BEV prices are set and which factors weigh differently in the used and new BEV markets:
+
+\begin{quote}
+\rev{Used vehicle prices, including those of used BEVs, are typically benchmarked against recent transactions of comparable vehicles, with make, model, model year, mileage, and observable condition as the main inputs. Studies of listing and transaction prices find that used BEVs lose value faster than comparable gasoline vehicles (Andreassen and Lind, 2024; Schloter, 2022). In the U.S., older short-range BEV models depreciate faster than conventional and hybrid vehicles, whereas newer long-range models retain value at rates approaching those of gasoline cars (Guo and Zhou, 2019; Roberson et al., 2024). Two factors weigh more heavily in the used BEV market than in the new one. First, driving range is a stronger determinant of value, and the faster price decline is concentrated among models with shorter range (Andreassen and Lind, 2024). Second, purchase incentives for new BEVs lower the resale prices of the same models, with the \$7,500 federal tax credit (now discontinued) associated with resale prices about 3\% lower on average (Roberson et al., 2024). Mileage and battery health become pricing factors only once a vehicle leaves the new market, where every battery starts at full capacity under warranty. Battery health in particular is rarely disclosed, so existing price studies cannot show how much it contributes to used BEV value. This study estimates that contribution directly.}
+\end{quote}
+
+% ----------------------------------------------------------------------
+\subsection*{Comment 2. Discrete choice experiment design}
+
+\begin{reviewercomment}
+Page 7, Line 14: How many choice experiment sets were selected from the random design? Please clarify the number of choice sets ultimately included in the survey.
+\end{reviewercomment}
+
+\response We thank the reviewer for this question. Section~3.1 now reports the design size:
+
+\begin{quote}
+\rev{We generated 1,000 random design versions for each of the four vehicle type and budget blocks (car or SUV, low or high budget), each with six choice tasks, for a total of 4,000 versions and 24,000 choice sets. Each choice set contains three BEV alternatives and the opt-out. Each respondent was assigned one version at random from their block. Because versions were drawn with replacement, some were shown to more than one respondent: the 3,042 respondents in the final sample answered 2,110 distinct versions (12,660 distinct choice sets). }
+\end{quote}
+
+% ----------------------------------------------------------------------
+\subsection*{Comment 3. Rationale and description of the two survey platforms}
+
+\begin{reviewercomment}
+3. Page 10, Lines 9--12: Why did the authors choose two different platforms to administer the survey? Do these platforms have overlapping respondent populations? Could the authors provide a brief introduction to both platforms, including their general survey quality (e.g., acceptance rates), key differences, and the standard compensation offered to respondents?
+\end{reviewercomment}
+
+\response We thank the reviewer for these questions. As explained in our response to Reviewer~2, Comment~5, the funder's commercial product disclaimer requires us to refer to the platforms as Platform~A and Platform~B. New Supplementary Material S4 introduces both platforms and compares their data quality:
+
+\begin{quote}
+\rev{Both platforms are widely used for online survey research, but they recruit and compensate respondents differently. Platform~A is a market research panel that recruits members through its own and partner networks, including loyalty and rewards programs, and compensates them through its own incentive programs. Platform~B is a participant pool built for academic research. It verifies participants' identities, pays participants directly for each study at a rate set by the researcher above a minimum hourly rate, and lets researchers filter participants by their record in previous studies. On Platform~B, we limited the study to participants with an approval rate of at least 99\% in previous studies. Each platform assigns its own anonymous identifiers, so respondents cannot be linked across platforms. Some overlap is possible because people can belong to several panels, but duplicate entries within each platform were removed.}
+
+\rev{We collected an initial wave on each platform with the same survey instrument and compared data quality under the same screening rules. Table~\ref{table:s_sample_flow} reports the sample flow by platform. Platform~A respondents failed the embedded attention check far more often than Platform~B respondents (28.9\% versus 2.8\%). The timing screen removed 5.8\% of Platform~A respondents, compared with 4.0\% of Platform~B respondents. Platform~A respondents also opted out of all six choice tasks more often (16.3\% versus 7.1--10.8\% across Platform~B waves). Based on these results, we collected the remaining sample on Platform~B, and Platform~A contributes only 12.3\% of the final sample.}
+\end{quote}
+
+Tables~S4 and S5, which report the sample flow and the mixed logit estimates by platform, are reproduced in our response to Reviewer~2, Comment~5.
+
+We also added a brief note to Section~3.2:
+
+\begin{quote}
+\rev{After an initial wave on each panel, we collected the remaining sample on the panel that produced higher-quality data under the same screening rules (Supplementary Material S4).}
+\end{quote}
+
+% ----------------------------------------------------------------------
+\subsection*{Comment 4. Visualizing how individual attributes affect WTP}
+
+\begin{reviewercomment}
+4. Page 17, Lines 23--31: Rather than reporting only the average effects, readers may benefit from visualizations illustrating how individual BEV attributes influence WTP. For example, the authors could provide a line plot showing WTP (y-axis) as a function of driving range (x-axis, ranging from 50 to 350 miles), while holding all other attributes constant. Similar plots could be developed for other attributes. These visualizations would provide a more intuitive understanding of the marginal effects of individual attributes and facilitate comparisons of their relative impacts on WTP.
+\end{reviewercomment}
+
+\response We thank the reviewer for this suggestion. We added Figure~5 to Section~5.2.2. Each line in the figure is the plot the reviewer describes, WTP as a function of driving range with all other attributes held constant. Rather than giving each attribute its own plot, we draw these lines for several levels of a second attribute in the same panel (range loss in panel~a, battery refurbishment in panel~b). We believe this layout serves the reviewer's goal of comparing the relative impacts of attributes better than separate plots would. Readers can compare figures across one panel. The layout also matches how buyers see used BEVs, since every listing presents range and battery condition together, and it shows directly whether more range can offset a weaker battery. We base the figure on the latent class model. Section~5.2.2 now reads:
+
+\begin{quote}
+\rev{Tables~5 and~A.1 report each class's coefficients and marginal WTP one attribute at a time. They do not show how WTP changes when several attributes vary together, as they do in a real vehicle offering. Figure~5 therefore plots WTP against electric range at Year~3 for each range-loss segment between Year~3 and Year~8 (panel~a) and for each battery refurbishment status (panel~b), with the other attributes held constant. We show only the attribute-sensitive classes (Classes~1--3) because the WTPs of Classes~4--6 are small, mostly insignificant, or unreliable. Class~3 is also omitted from (b) because its refurbishment WTPs are not significant. The figure confirms the patterns described for each class above. Class~1 is the most sensitive to range loss. Its lines for the three range-loss segments sit far apart, and the gaps between them are larger than the gain from additional range. Class~3 responds most to range. Its lines are the steepest, especially below 130 miles, and stay close together across range-loss segments. Class~2 falls in between, with moderately sloped and evenly spaced lines. In panel~(b), the lines for cell and pack replacement nearly coincide in both classes, so consumers value the two refurbishment types almost equally. Both lines lie consistently below the line for an original battery, so these consumers prefer a battery that has not been refurbished.}
+\end{quote}
+
+\begin{figure}[H]
+\centering
+\renewcommand{\thefigure}{5}
+\includegraphics[width=\linewidth]{images/lc6_wtp_curves.png}
+\caption{\textcolor{blue}{WTP by Electric Range, Range Loss, and Battery Refurbishment History.}}
+\begin{minipage}{\linewidth}
+\footnotesize\color{blue}
+Notes: 1. Range loss enters the model as a continuous piecewise-linear term, so each line in panel (a) is drawn at the midpoint of one segment (8.5\%, 18\%, and 29\%) within the levels shown to respondents (5--34\%). 2. Shaded bands are 95\% confidence intervals from 10,000 draws of the estimated coefficients.
+\end{minipage}
+\end{figure}
+
+% ----------------------------------------------------------------------
+\subsection*{Comment 5. Contribution of the opt-out barrier findings}
+
+\begin{reviewercomment}
+5. Section 5.3: Similar barriers have been extensively discussed in previous EV market research, including studies cited in the Literature Review section. Could the authors further elaborate on the additional insights provided by these findings and explain their contributions to the existing literature?
+\end{reviewercomment}
+
+\response We thank the reviewer for this comment. Section~5.3 now closes with a paragraph stating what the findings add:
+
+\begin{quote}
+\rev{These barriers overlap with those reported in prior EV research (Section~2.1), but the way they were elicited adds to that evidence in three ways. First, prior evidence on the used market describes the concerns of people who have already bought a used BEV (Loh and Noland, 2024), that is, concerns they overcame. Our respondents intend to buy a used vehicle and rejected every BEV offered, so their reasons describe the barriers that keep the hardest-to-reach part of the target market out. Second, prior surveys ask about used BEVs in general (Fernandes, 2023), so the barriers they report may partly reflect missing information. Our respondents gave their reasons right after rejecting six sets of concrete offers, each matching their chosen body type, priced for their budget, and described by a detailed vehicle profile. Their reasons therefore describe barriers that remain after the battery information pages and the vehicle attributes, including battery condition, were presented. Third, the reasons were collected in an open-ended format. Closed lists measure agreement with reasons the researcher anticipates, whereas unprompted answers show which reasons come to mind first. For example, some respondents cited features they valued in gasoline vehicles (engine sound, manual transmissions) rather than a shortcoming of BEVs per se.}
+\end{quote}
+
+% ----------------------------------------------------------------------
+\subsection*{Comment 6. Policy and practical implications}
+
+\begin{reviewercomment}
+6. Policy and Practical Implications: Given the six identified classes of used BEV buyers, as well as the characteristics of respondents who chose the opt-out option, what are the implications for promoting green and sustainable transportation? Could the authors discuss how these findings might inform targeted policies or market strategies to encourage greater adoption of used BEVs?
+\end{reviewercomment}
+
+\response We thank the reviewer for this question. This study was funded by a non-regulatory federal agency whose mission is to advance measurement science, standards, and technology. They research by the agency provides technical findings and objective guidance rather than recommendations on public policy. Under the requirements, information that the agaency disseminates must meet standards of utility, objectivity, and integrity. Keeping empirical findings separate from policy or regulatory recommendations protects that objectivity and the agency's neutrality. For this reason, we are unable to propose specific policies for promoting used BEV adoption.
+
+The manuscript does discuss what the findings imply for used BEV market, which we hope addresses the practical side of the reviewer's question:
+\begin{itemize}
+\item \textit{Battery-health information (Section~5.4).} Consumers price battery-health attributes when they can observe them, so standardized battery information at the point of sale would allow prices to reflect battery quality. Certification depends on access to battery data, and OEM-backed certified pre-owned programs may be the most feasible near-term route.
+\item \textit{Matching vehicles with buyers (Section~5.4).} Credible battery information would let vehicles with healthy batteries earn higher prices from buyers who care most about battery quality, and steer vehicles with refurbished batteries toward price-focused buyers who accept them.
+\item \textit{Segment-specific market reach-out (Section~5.2.2).} Each class description discusses how sellers could reach that segment, for example financing or warranty terms tied to battery SOH for Class~1, joint disclosure of range, degradation, and refurbishment status for Class~2, performance-oriented marketing for Class~3, and transparent vehicle information for budget-constrained buyers in Class~4.
+\item \textit{Barriers among non-adopters (Section~5.3).} The reasons given by respondents who rejected every BEV describe barriers that remain after battery information is provided. Together with the profile of Class~5, they identify the part of the target market that better battery information alone is unlikely to reach.
+\end{itemize}
+
+\begin{thebibliography}{9}
+\bibitem[Gilbride and Allenby(2004)]{gilbride2004}
+Gilbride, T.J., Allenby, G.M., 2004. A choice model with conjunctive, disjunctive, and compensatory screening rules. \textit{Marketing Science} 23(3), 391--406.
+
+\bibitem[Hess et~al.(2010)]{hess2010}
+Hess, S., Rose, J.M., Polak, J., 2010. Non-trading, lexicographic and inconsistent behaviour in stated choice data. \textit{Transportation Research Part D: Transport and Environment} 15(7), 405--417.
+
+\bibitem[Jensen et~al.(2013)]{jensen2013}
+Jensen, A.F., Cherchi, E., Mabit, S.L., 2013. On the stability of preferences and attitudes before and after experiencing an electric vehicle. \textit{Transportation Research Part D: Transport and Environment} 25, 24--32.
+
+\bibitem[Kroesen et~al.(2017)]{kroesen2017}
+Kroesen, M., Handy, S., Chorus, C., 2017. Do attitudes cause behavior or vice versa? An alternative conceptualization of the attitude-behavior relationship in travel behavior modeling. \textit{Transportation Research Part A: Policy and Practice} 101, 190--202.
+
+\bibitem[Mariel et~al.(2021)]{mariel2021}
+Mariel, P., Hoyos, D., Meyerhoff, J., Czajkowski, M., Dekker, T., Glenk, K., Jacobsen, J.B., Liebe, U., Olsen, S.B., Sagebiel, J., Thiene, M., 2021. \textit{Environmental Valuation with Discrete Choice Experiments: Guidance on Design, Implementation and Data Analysis}. SpringerBriefs in Economics. Springer, Cham.
+\bibitem[Nylund et~al.(2007)]{nylund2007}
+Nylund, K.L., Asparouhov, T., Muth\'{e}n, B.O., 2007. Deciding on the number of classes in latent class analysis and growth mixture modeling: A Monte Carlo simulation study. \textit{Structural Equation Modeling} 14(4), 535--569.
+
+\bibitem[S{\ae}lensminde(2006)]{saelensminde2006}
+S{\ae}lensminde, K., 2006. Causes and consequences of lexicographic choices in stated choice studies. \textit{Ecological Economics} 59(3), 331--340.
+
+\bibitem[Swait(2001)]{swait2001}
+Swait, J., 2001. A non-compensatory choice model incorporating attribute cutoffs. \textit{Transportation Research Part B: Methodological} 35(10), 903--928.
+\end{thebibliography}
+
+\end{document}

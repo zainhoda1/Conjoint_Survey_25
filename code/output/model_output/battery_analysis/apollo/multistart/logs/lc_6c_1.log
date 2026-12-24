@@ -1,0 +1,527 @@
+here() starts at /Users/xnw17/Documents/GitHub/Conjoint_Survey_25
+
+Attaching package: ‘lubridate’
+
+The following objects are masked from ‘package:base’:
+
+    date, intersect, setdiff, union
+
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr   1.2.0     ✔ readr   2.1.6
+✔ forcats 1.0.1     ✔ stringr 1.6.0
+✔ ggplot2 4.0.2     ✔ tibble  3.3.1
+✔ purrr   1.2.1     ✔ tidyr   1.3.2
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:lubridate’:
+
+    duration
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Version:  1.3.0
+Author:   John Paul Helveston, Pingfan Hu, Bogdan Bunea (George Washington University)
+
+Consider submitting praise at
+https://github.com/jhelvy/surveydown/issues/41.
+
+Please cite our package in your publications, see:
+citation("surveydown")
+
+Version:  1.2.0
+Author:   John Paul Helveston (George Washington University)
+
+Consider submitting praise at
+https://github.com/jhelvy/logitr/issues/8.
+
+Please cite the JSS article in your publications, see:
+citation("logitr")
+Version:  0.7.2
+Author:   John Paul Helveston (George Washington University)
+
+Consider submitting praise at
+https://github.com/jhelvy/cbcTools/issues/3.
+
+Please cite the package in your publications, see:
+citation("cbcTools")
+
+Attaching package: ‘janitor’
+
+The following objects are masked from ‘package:stats’:
+
+    chisq.test, fisher.test
+
+
+
+             . ,,                                                            
+            ,      ,,                                                        
+ ,,,,,,    ,         ,,                                                      
+,     ,,  ,            ,,,,.                                                 
+,,     , ,,   ,,,,,,    ,,,                                 //  //           
+  ,     ,,,.   ,,,,,.   ,,      ////                        //  //           
+,,     ,,,,,.           ,,     // //     //////    /////    //  //    /////  
+,,,        ,,           ,      //  //    /    //  //   //   //  //   //   // 
+              ,,       ,      ////////   /    //  //   //   //  //   //   // 
+                ,,   ,,      //     //   /   ///  //   //   //  //   //   // 
+                   ,         //      //  /////      ///      //  //    ///   
+                                         //                                  
+                                         //                                  
+
+Apollo 0.3.6
+https://www.ApolloChoiceModelling.com
+See url for a detailed manual, examples and a user forum.
+Sign up to the user forum to receive updates on new releases.
+
+Please cite Apollo in all written material you produce:
+Hess S, Palma D (2019). "Apollo: a flexible, powerful and customisable
+freeware package for choice model estimation and application." Journal
+of Choice Modelling, 32. doi.org/10.1016/j.jocm.2019.100170
+
+The developers of Apollo acknowledge the substantial support provided by
+the European Research Council (ERC) through the consolidator grant DECISIONS,
+the proof of concept grant APOLLO, and the advanced grant SYNERGY.
+
+Attaching package: ‘psych’
+
+The following objects are masked from ‘package:ggplot2’:
+
+    %+%, alpha
+
+
+Attaching package: ‘rlang’
+
+The following object is masked from ‘package:arrow’:
+
+    string
+
+The following objects are masked from ‘package:purrr’:
+
+    flatten, flatten_chr, flatten_dbl, flatten_int, flatten_lgl,
+    flatten_raw, invoke, splice
+
+Loading required package: viridisLite
+
+Attaching package: ‘maps’
+
+The following object is masked from ‘package:viridis’:
+
+    unemp
+
+The following object is masked from ‘package:purrr’:
+
+    map
+
+
+Attaching package: ‘scales’
+
+The following object is masked from ‘package:viridis’:
+
+    viridis_pal
+
+The following objects are masked from ‘package:psych’:
+
+    alpha, rescale
+
+The following object is masked from ‘package:purrr’:
+
+    discard
+
+The following object is masked from ‘package:readr’:
+
+    col_factor
+
+
+Attaching package: ‘fixest’
+
+The following object is masked from ‘package:scales’:
+
+    pvalue
+
+The following object is masked from ‘package:logitr’:
+
+    se
+
+
+Attaching package: ‘cowplot’
+
+The following object is masked from ‘package:gt’:
+
+    as_gtable
+
+The following object is masked from ‘package:lubridate’:
+
+    stamp
+
+
+INFORMATION: Your version of Apollo is more than six months old. Using
+  the latest version will ensure you have all current functionality and
+  bug fixes. You can update to the latest version by typing:
+  install.packages("apollo") 
+Apollo ignition sequence completed
+All checks on apollo_control completed.
+WARNING: Your database contains some entries that are NA. This may well
+  be intentional, but be advised that if these entries are used in your
+  model, the behaviour may be unexpected. 
+All checks on database completed.
+Preparing user-defined functions.
+
+Testing likelihood function...
+Apollo found a model component of type classAlloc without a
+  componentName. The name was set to "classAlloc" by default.
+INFORMATION: Setting "avail" is missing, so full availability is
+  assumed. 
+Apollo found a model component of type MNL without a componentName. The
+  name was set to "Class_1" by default.
+
+Overview of choices for MNL model component Class_1:
+                                     alt1    alt2     alt3 no_choice
+Times available                  17496.00 17496.0 17496.00  17496.00
+Times chosen                      4588.00  4952.0  4714.00   3242.00
+Percentage chosen overall           26.22    28.3    26.94     18.53
+Percentage chosen when available    26.22    28.3    26.94     18.53
+
+Apollo found a model component of type MNL without a componentName. The
+  name was set to "Class_2" by default.
+
+Overview of choices for MNL model component Class_2:
+                                     alt1    alt2     alt3 no_choice
+Times available                  17496.00 17496.0 17496.00  17496.00
+Times chosen                      4588.00  4952.0  4714.00   3242.00
+Percentage chosen overall           26.22    28.3    26.94     18.53
+Percentage chosen when available    26.22    28.3    26.94     18.53
+
+Apollo found a model component of type MNL without a componentName. The
+  name was set to "Class_3" by default.
+
+Overview of choices for MNL model component Class_3:
+                                     alt1    alt2     alt3 no_choice
+Times available                  17496.00 17496.0 17496.00  17496.00
+Times chosen                      4588.00  4952.0  4714.00   3242.00
+Percentage chosen overall           26.22    28.3    26.94     18.53
+Percentage chosen when available    26.22    28.3    26.94     18.53
+
+Apollo found a model component of type MNL without a componentName. The
+  name was set to "Class_4" by default.
+
+Overview of choices for MNL model component Class_4:
+                                     alt1    alt2     alt3 no_choice
+Times available                  17496.00 17496.0 17496.00  17496.00
+Times chosen                      4588.00  4952.0  4714.00   3242.00
+Percentage chosen overall           26.22    28.3    26.94     18.53
+Percentage chosen when available    26.22    28.3    26.94     18.53
+
+Apollo found a model component of type MNL without a componentName. The
+  name was set to "Class_5" by default.
+
+Overview of choices for MNL model component Class_5:
+                                     alt1    alt2     alt3 no_choice
+Times available                  17496.00 17496.0 17496.00  17496.00
+Times chosen                      4588.00  4952.0  4714.00   3242.00
+Percentage chosen overall           26.22    28.3    26.94     18.53
+Percentage chosen when available    26.22    28.3    26.94     18.53
+
+Apollo found a model component of type MNL without a componentName. The
+  name was set to "Class_6" by default.
+
+Overview of choices for MNL model component Class_6:
+                                     alt1    alt2     alt3 no_choice
+Times available                  17496.00 17496.0 17496.00  17496.00
+Times chosen                      4588.00  4952.0  4714.00   3242.00
+Percentage chosen overall           26.22    28.3    26.94     18.53
+Percentage chosen when available    26.22    28.3    26.94     18.53
+
+
+Summary of class allocation for model component :
+         Mean prob.
+Class_1     0.13903
+Class_2     0.37417
+Class_3     0.13751
+Class_4     0.07169
+Class_5     0.13265
+Class_6     0.14495
+The class allocation probabilities for model component "model" are
+  calculated at the observation level in 'apollo_lcPars', but are used
+  in 'apollo_probabilities' to multiply within class probabilities that
+  are at the individual level. Apollo will average the class allocation
+  probabilities across observations for the same individual level
+  before using them to multiply the within-class probabilities. If your
+  class allocation probabilities are constant across choice situations
+  for the same individual, then this is of no concern. If your class
+  allocation probabilities however vary across choice tasks, then you
+  should change your model specification in 'apollo_probabilities' to
+  only call 'apollo_panelProd' after calling 'apollo_lc'.
+
+Pre-processing likelihood function...
+Creating cluster...
+Preparing workers for multithreading...
+
+Testing influence of parameters
+Starting main estimation
+
+BGW using analytic model derivatives supplied by caller...
+
+
+Iterates will be written to: 
+ /Users/xnw17/Documents/GitHub/Conjoint_Survey_25/code/output/model_output/battery_analysis/apollo/multistart/multistart_piecewise_rangeloss_car_suv_lc_6c_1_iterations.csv
+    it    nf     F            RELDF    PRELDF    RELDX    MODEL stppar
+     0     1 2.552585551e+04
+     1     4 2.287774766e+04 1.037e-01 4.899e-02 8.69e-02   G   6.46e-01
+     2     6 2.123192583e+04 7.194e-02 5.058e-02 2.87e-01   G   7.41e-02
+     3     7 1.921232831e+04 9.512e-02 6.918e-02 1.75e-01   S   9.71e-02
+     4     8 1.835350633e+04 4.470e-02 6.621e-02 1.77e-01   S   -1.26e+00
+     5    10 1.821404150e+04 7.599e-03 2.850e-02 3.33e-01  S-G  2.54e-03
+     6    11 1.761474672e+04 3.290e-02 5.450e-02 5.52e-01   G   2.43e-03
+     7    12 1.732450976e+04 1.648e-02 1.367e-02 1.79e-01   G   7.62e-04
+     8    14 1.718477013e+04 8.066e-03 6.397e-03 2.56e-02   G   2.26e-01
+     9    15 1.708838654e+04 5.609e-03 3.774e-03 2.93e-02   G   1.03e-01
+    10    16 1.706311438e+04 1.479e-03 6.184e-03 7.39e-02   S   2.57e-02
+    11    18 1.705775550e+04 3.141e-04 8.510e-03 1.07e-01  S-G  6.07e-03
+    12    19 1.700993787e+04 2.803e-03 8.642e-03 1.16e-01   S   9.32e-02
+    13    21 1.690025505e+04 6.448e-03 5.784e-03 7.40e-02  S-G  9.90e-03
+    14    22 1.685899791e+04 2.441e-03 1.809e-03 5.28e-02   G   0.00e+00
+    15    23 1.684194392e+04 1.012e-03 1.096e-03 4.74e-02   G   0.00e+00
+    16    24 1.683498188e+04 4.134e-04 6.290e-04 3.40e-02   G   0.00e+00
+    17    25 1.682922938e+04 3.417e-04 6.578e-04 4.32e-02   G   0.00e+00
+    18    26 1.682496387e+04 2.535e-04 5.855e-04 4.45e-02   G   0.00e+00
+    19    27 1.681837938e+04 3.914e-04 6.973e-04 4.15e-02   G   0.00e+00
+    20    28 1.681224845e+04 3.645e-04 6.237e-04 5.81e-02   G   0.00e+00
+    21    29 1.680198006e+04 6.108e-04 7.577e-04 3.98e-02   G   0.00e+00
+    22    30 1.679130709e+04 6.352e-04 6.831e-04 5.31e-02   G   0.00e+00
+    23    31 1.677783324e+04 8.024e-04 7.744e-04 3.06e-02   G   0.00e+00
+    24    32 1.676462452e+04 7.873e-04 6.860e-04 3.91e-02   G   0.00e+00
+    25    33 1.674993532e+04 8.762e-04 7.327e-04 2.53e-02   G   0.00e+00
+    26    34 1.673622084e+04 8.188e-04 6.539e-04 2.57e-02   G   0.00e+00
+    27    35 1.672342391e+04 7.646e-04 6.242e-04 2.24e-02   G   0.00e+00
+    28    36 1.671299572e+04 6.236e-04 5.045e-04 2.01e-02   G   0.00e+00
+    29    37 1.670403845e+04 5.359e-04 4.465e-04 2.02e-02   G   0.00e+00
+    30    38 1.669660581e+04 4.450e-04 3.606e-04 1.66e-02   G   0.00e+00
+    31    39 1.668996235e+04 3.979e-04 3.227e-04 1.89e-02   G   0.00e+00
+    32    40 1.668399643e+04 3.575e-04 2.769e-04 1.63e-02   G   0.00e+00
+    33    41 1.667836420e+04 3.376e-04 2.592e-04 1.80e-02   G   0.00e+00
+    34    42 1.667328687e+04 3.044e-04 2.344e-04 1.61e-02   G   0.00e+00
+    35    43 1.666921859e+04 2.440e-04 2.058e-04 1.89e-02   G   0.00e+00
+    36    44 1.666647505e+04 1.646e-04 1.639e-04 1.93e-02   G   0.00e+00
+    37    45 1.666466315e+04 1.087e-04 1.442e-04 2.12e-02   G   0.00e+00
+    38    46 1.666339924e+04 7.584e-05 1.461e-04 2.86e-02   G   0.00e+00
+    39    47 1.666255963e+04 5.039e-05 1.757e-04 3.27e-02   G   0.00e+00
+    40    48 1.666206750e+04 2.953e-05 2.303e-04 4.60e-02   G   0.00e+00
+    41    50 1.665937374e+04 1.617e-04 1.299e-04 2.21e-02  G-S  0.00e+00
+    42    51 1.665816726e+04 7.242e-05 4.253e-05 7.59e-03   S   0.00e+00
+    43    52 1.665605757e+04 1.266e-04 9.675e-05 2.33e-02   S   0.00e+00
+    44    53 1.665503189e+04 6.158e-05 3.394e-05 9.45e-03   S   0.00e+00
+    45    54 1.665273555e+04 1.379e-04 1.048e-04 3.17e-02   S   0.00e+00
+    46    55 1.665176090e+04 5.853e-05 3.104e-05 5.07e-03   S   0.00e+00
+    47    56 1.664895651e+04 1.684e-04 1.978e-04 3.49e-02   S   0.00e+00
+    48    57 1.664809652e+04 5.165e-05 4.430e-05 1.38e-02   S   0.00e+00
+    49    58 1.664745498e+04 3.854e-05 2.246e-05 2.47e-03   S   0.00e+00
+    50    59 1.664577995e+04 1.006e-04 1.993e-04 2.56e-02   G   0.00e+00
+    51    60 1.664552995e+04 1.502e-05 1.467e-04 2.30e-02   G   0.00e+00
+    52    61 1.664413794e+04 8.363e-05 7.425e-05 9.43e-03   S   0.00e+00
+    53    62 1.664389898e+04 1.436e-05 9.022e-06 4.73e-03   S   0.00e+00
+    54    63 1.664361196e+04 1.724e-05 1.377e-05 7.07e-03   S   0.00e+00
+    55    64 1.664348405e+04 7.686e-06 5.119e-06 4.01e-03   S   0.00e+00
+    56    65 1.664335748e+04 7.604e-06 5.749e-06 5.44e-03   S   0.00e+00
+    57    66 1.664327713e+04 4.828e-06 3.213e-06 3.44e-03   S   0.00e+00
+    58    67 1.664319830e+04 4.737e-06 3.382e-06 3.89e-03   S   0.00e+00
+    59    68 1.664314636e+04 3.121e-06 2.107e-06 2.70e-03   S   0.00e+00
+    60    69 1.664310540e+04 2.461e-06 1.763e-06 2.51e-03   S   0.00e+00
+    61    70 1.664308018e+04 1.515e-06 1.037e-06 1.34e-03   S   0.00e+00
+    62    71 1.664306089e+04 1.159e-06 8.231e-07 1.30e-03   S   0.00e+00
+    63    72 1.664304793e+04 7.784e-07 5.364e-07 1.01e-03   S   0.00e+00
+    64    73 1.664303803e+04 5.953e-07 4.226e-07 1.07e-03   S   0.00e+00
+    65    74 1.664303131e+04 4.033e-07 2.811e-07 1.19e-03   S   0.00e+00
+    66    75 1.664302637e+04 2.969e-07 2.100e-07 1.29e-03   S   0.00e+00
+    67    76 1.664302292e+04 2.072e-07 1.434e-07 1.22e-03   S   0.00e+00
+    68    77 1.664302032e+04 1.563e-07 1.097e-07 1.07e-03   S   0.00e+00
+    69    78 1.664301851e+04 1.091e-07 7.556e-08 7.91e-04   S   0.00e+00
+    70    79 1.664301721e+04 7.828e-08 5.511e-08 5.34e-04   S   0.00e+00
+    71    80 1.664301635e+04 5.157e-08 3.597e-08 3.92e-04   S   0.00e+00
+    72    81 1.664301577e+04 3.476e-08 2.456e-08 3.66e-04   S   0.00e+00
+    73    82 1.664301541e+04 2.178e-08 1.533e-08 2.59e-04   S   0.00e+00
+    74    83 1.664301518e+04 1.349e-08 9.642e-09 1.63e-04   S   0.00e+00
+    75    84 1.664301506e+04 7.613e-09 5.452e-09 1.07e-04   S   0.00e+00
+    76    85 1.664301499e+04 4.126e-09 2.995e-09 6.62e-05   S   0.00e+00
+    77    86 1.664301495e+04 2.061e-09 1.500e-09 4.92e-05   S   0.00e+00
+    78    87 1.664301494e+04 1.023e-09 7.477e-10 4.01e-05   S   0.00e+00
+    79    88 1.664301493e+04 5.287e-10 3.800e-10 2.61e-05   S   0.00e+00
+    80    89 1.664301492e+04 3.194e-10 2.246e-10 3.40e-05   S   0.00e+00
+    81    90 1.664301492e+04 2.219e-10 1.538e-10 4.24e-05   S   0.00e+00
+    82    91 1.664301491e+04 1.654e-10 1.144e-10 4.56e-05   S   0.00e+00
+    83    92 1.664301491e+04 1.241e-10 8.565e-11 4.47e-05   S   0.00e+00
+
+***** Relative function convergence (favorable) *****
+
+Estimated parameters with approximate standard errors from BHHH matrix:
+                                 Estimate     BHHH se BHH t-ratio (0)
+b_no_choice_a                   -9.546988    0.427776       -22.31774
+b_mileage_a                     -0.284767    0.026962       -10.56171
+b_range_pw1_a                    0.282002    0.213426         1.32131
+b_range_pw2_a                    0.705604    0.205107         3.44018
+b_range_pw3_a                    0.728119    0.107754         6.75726
+b_loss_pw1_a                    -0.214826    0.018975       -11.32162
+b_loss_pw2_a                    -0.227425    0.014662       -15.51135
+b_loss_pw3_a                    -0.205564    0.025903        -7.93592
+b_packreplace_a                 -0.185200    0.081674        -2.26756
+b_cellreplace_a                 -0.305170    0.082059        -3.71893
+b_price_a                       -0.990120    0.058169       -17.02139
+b_no_choice_b                   -2.327867    0.291473        -7.98655
+b_mileage_b                     -0.217152    0.026861        -8.08434
+b_range_pw1_b                    2.053690    0.163525        12.55886
+b_range_pw2_b                    1.030816    0.178766         5.76629
+b_range_pw3_b                    1.337112    0.107092        12.48569
+b_loss_pw1_b                    -0.114245    0.016636        -6.86737
+b_loss_pw2_b                    -0.091973    0.012067        -7.62168
+b_loss_pw3_b                    -0.045496    0.017636        -2.57975
+b_packreplace_b                 -0.254598    0.088279        -2.88400
+b_cellreplace_b                 -0.279704    0.091885        -3.04408
+b_price_b                       -1.478712    0.063965       -23.11770
+b_no_choice_c                   -2.851333    1.101863        -2.58774
+b_mileage_c                     -0.344224    0.113904        -3.02205
+b_range_pw1_c                   -0.288511    0.675294        -0.42724
+b_range_pw2_c                    1.960270    0.715642         2.73918
+b_range_pw3_c                    1.332855    0.407308         3.27236
+b_loss_pw1_c                    -0.216669    0.068987        -3.14071
+b_loss_pw2_c                    -0.038557    0.064198        -0.60059
+b_loss_pw3_c                     0.050394    0.079605         0.63306
+b_packreplace_c                 -0.888489    0.354778        -2.50435
+b_cellreplace_c                 -1.152591    0.364540        -3.16176
+b_price_c                       -1.590408    0.271589        -5.85593
+b_no_choice_d                   -4.613001    0.300124       -15.37031
+b_mileage_d                     -0.142064    0.016742        -8.48532
+b_range_pw1_d                   -0.047232    0.150046        -0.31479
+b_range_pw2_d                   -0.226651    0.139248        -1.62767
+b_range_pw3_d                    0.140210    0.099855         1.40414
+b_loss_pw1_d                    -0.004398    0.014553        -0.30222
+b_loss_pw2_d                    -0.010584    0.009016        -1.17391
+b_loss_pw3_d                    -0.023929    0.011022        -2.17098
+b_packreplace_d                8.4248e-04    0.063496         0.01327
+b_cellreplace_d                 -0.068052    0.064723        -1.05144
+b_price_d                       -0.376448    0.036968       -10.18314
+b_no_choice_e                   -5.260634    0.346043       -15.20226
+b_mileage_e                     -0.285818    0.027870       -10.25524
+b_range_pw1_e                    4.052057    0.216957        18.67679
+b_range_pw2_e                    2.236351    0.211827        10.55745
+b_range_pw3_e                    3.194134    0.232490        13.73879
+b_loss_pw1_e                    -0.118860    0.020542        -5.78632
+b_loss_pw2_e                    -0.062803    0.012606        -4.98208
+b_loss_pw3_e                    -0.067127    0.016332        -4.11011
+b_packreplace_e                 -0.066097    0.086751        -0.76192
+b_cellreplace_e                 -0.075719    0.088714        -0.85351
+b_price_e                       -2.323472    0.109090       -21.29870
+b_no_choice_f                   -3.097622    0.658805        -4.70188
+b_mileage_f                     -0.241226    0.063853        -3.77782
+b_range_pw1_f                    0.649549    0.386880         1.67894
+b_range_pw2_f                    0.994937    0.423495         2.34935
+b_range_pw3_f                    0.515918    0.219591         2.34945
+b_loss_pw1_f                  -5.2373e-04    0.037922        -0.01381
+b_loss_pw2_f                    -0.103056    0.025282        -4.07622
+b_loss_pw3_f                    -0.050834    0.034035        -1.49358
+b_packreplace_f                 -3.312587    0.280066       -11.82789
+b_cellreplace_f                 -3.082709    0.261649       -11.78186
+b_price_f                       -0.274616    0.099373        -2.76349
+delta_a                          0.000000          NA              NA
+gamma_EV_rangeanxiety_a          0.000000          NA              NA
+gamma_risktaker_a                0.000000          NA              NA
+gamma_hhincome_a                 0.000000          NA              NA
+gamma_ev_charge_a                0.000000          NA              NA
+gamma_knowledge_ev_a             0.000000          NA              NA
+gamma_evb_environment_agree_a    0.000000          NA              NA
+gamma_evb_function_disagree_a    0.000000          NA              NA
+gamma_hhveh_fuel_a               0.000000          NA              NA
+gamma_veh_range_a                0.000000          NA              NA
+gamma_suv_a                      0.000000          NA              NA
+delta_b                         -0.054257    0.364865        -0.14871
+gamma_EV_rangeanxiety_b         -0.017284    0.198569        -0.08704
+gamma_risktaker_b               -0.725286    0.155905        -4.65212
+gamma_hhincome_b                -0.013709    0.012529        -1.09413
+gamma_ev_charge_b               -0.067981    0.148335        -0.45830
+gamma_knowledge_ev_b             0.202781    0.173378         1.16959
+gamma_evb_environment_agree_b   -0.297600    0.143733        -2.07050
+gamma_evb_function_disagree_b   -0.183129    0.168906        -1.08421
+gamma_hhveh_fuel_b               0.126300    0.179612         0.70318
+gamma_veh_range_b                0.088244    0.068450         1.28918
+gamma_suv_b                     -0.241903    0.149678        -1.61615
+delta_c                         -0.822761    0.437992        -1.87849
+gamma_EV_rangeanxiety_c          0.007994    0.242592         0.03295
+gamma_risktaker_c               -0.626292    0.184257        -3.39902
+gamma_hhincome_c                -0.013898    0.015069        -0.92228
+gamma_ev_charge_c               -0.397297    0.180548        -2.20051
+gamma_knowledge_ev_c            -0.099957    0.182055        -0.54905
+gamma_evb_environment_agree_c   -1.173332    0.173761        -6.75257
+gamma_evb_function_disagree_c   -1.113460    0.270919        -4.10994
+gamma_hhveh_fuel_c               0.648585    0.255889         2.53464
+gamma_veh_range_c                0.128621    0.076815         1.67442
+gamma_suv_c                      0.232260    0.179018         1.29741
+delta_d                          1.721899    0.335581         5.13110
+gamma_EV_rangeanxiety_d         -0.727286    0.178244        -4.08029
+gamma_risktaker_d                0.119761    0.150652         0.79495
+gamma_hhincome_d                -0.018554    0.013490        -1.37541
+gamma_ev_charge_d                0.120263    0.157045         0.76579
+gamma_knowledge_ev_d            -0.275160    0.168939        -1.62875
+gamma_evb_environment_agree_d   -0.329113    0.150147        -2.19194
+gamma_evb_function_disagree_d   -0.250654    0.173552        -1.44426
+gamma_hhveh_fuel_d              -0.396989    0.170342        -2.33054
+gamma_veh_range_d               -0.170236    0.067420        -2.52502
+gamma_suv_d                     -0.340146    0.149557        -2.27436
+delta_e                         -0.321996    0.390071        -0.82548
+gamma_EV_rangeanxiety_e         -0.247242    0.200034        -1.23600
+gamma_risktaker_e               -0.490695    0.160737        -3.05279
+gamma_hhincome_e                -0.009548    0.013542        -0.70505
+gamma_ev_charge_e                0.309062    0.158588         1.94884
+gamma_knowledge_ev_e             0.164674    0.184642         0.89186
+gamma_evb_environment_agree_e    0.105948    0.156666         0.67627
+gamma_evb_function_disagree_e    0.318605    0.166687         1.91139
+gamma_hhveh_fuel_e               0.288263    0.192663         1.49621
+gamma_veh_range_e                0.115792    0.073558         1.57417
+gamma_suv_e                     -0.711173    0.162135        -4.38630
+delta_f                          0.179121    0.537464         0.33327
+gamma_EV_rangeanxiety_f         -0.158312    0.296283        -0.53433
+gamma_risktaker_f                0.142312    0.239084         0.59524
+gamma_hhincome_f                -0.012597    0.022573        -0.55804
+gamma_ev_charge_f               -0.132492    0.251571        -0.52666
+gamma_knowledge_ev_f            -0.114478    0.267353        -0.42819
+gamma_evb_environment_agree_f   -0.831173    0.231763        -3.58631
+gamma_evb_function_disagree_f   -0.927805    0.352074        -2.63525
+gamma_hhveh_fuel_f              -0.520604    0.275126        -1.89224
+gamma_veh_range_f               -0.132529    0.100308        -1.32123
+gamma_suv_f                      0.101670    0.245522         0.41410
+
+Final LL: -16643.0149
+
+
+Summary of class allocation for model component :
+         Mean prob.
+Class_1     0.25329
+Class_2     0.18570
+Class_3     0.09047
+Class_4     0.19160
+Class_5     0.21864
+Class_6     0.06029
+
+Calculating log-likelihood at equal shares (LL(0)) for applicable
+  models...
+Calculating log-likelihood at observed shares from estimation data
+  (LL(c)) for applicable models...
+Calculating LL of each model component...
+Calculating other model fit measures
+INFORMATION: Your model took more than 10 minutes to estimate, so it
+  was saved to file
+  /Users/xnw17/Documents/GitHub/Conjoint_Survey_25/code/output/model_output/battery_analysis/apollo/multistart/multistart_piecewise_rangeloss_car_suv_lc_6c_1_model.rds
+  before calculating its covariance matrix. If calculation of the
+  covariance matrix fails or is stopped before finishing, you can load
+  the model up to this point using apollo_loadModel. You may also want
+  to inspect the approximate BHHH standard errors shown above to
+  determine whether you wish to continue this process. 
+
+Your model was estimated using the BGW algorithm. Please acknowledge
+  this by citing Bunch et al. (1993) - doi.org/10.1145/151271.151279
+
+Please acknowledge the use of Apollo by citing Hess & Palma (2019) -
+  doi.org/10.1016/j.jocm.2019.100170

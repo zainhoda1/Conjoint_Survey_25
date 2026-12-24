@@ -40,10 +40,10 @@ attr_df <- tibble(
     "Mileage (per 10k mi)",
     "Range at yr. 3: 40-130mi (per 100mi)",
     "Range at yr. 3: 130-200mi (per 100mi)",
-    "Range at yr. 3: 200+mi (per 100mi)",
-    "Range Loss Rate (yr.3 - yr.8): 5-12% (per %)",
-    "Range Loss Rate (yr.3 - yr.8): 12-24% (per %)",
-    "Range Loss Rate (yr.3 - yr.8): 24+% (per %)",
+    "Range at yr. 3: 200-340mi (per 100mi)",
+    "Range Loss (Year 3–8): 5-12% (per pp)",
+    "Range Loss (Year 3–8): 12-24% (per pp)",
+    "Range Loss (Year 3–8): 24-34% (per pp)",
     "Battery Refurbishment: Pack Replace",
     "Battery Refurbishment: Cell Replace"
   )
@@ -55,33 +55,23 @@ attr_df <- tibble(
 #        loss_pw1, loss_pw2, loss_pw3, pack, cell
 wtp_raw <- tibble(
   attr = attr_df$attr,
-  c1 = c(-17.56, -3.22, 0.78, 12.84, 9.18, -1.62, -0.30, 0.24, -6.35, -7.32),
-  c2 = c(-95.82, -2.93, 4.57, 4.61, 5.31, -2.31, -2.33, -2.14, -2.74, -3.76),
-  c3 = c(-13.26, -2.09, 38.70, 20.82, 25.47, -0.87, -0.69, -0.47, -0.54, -0.67),
-  c4 = c(
-    -242.41,
-    -9.95,
-    12.31,
-    -10.06,
-    13.76,
-    0.26,
-    -1.26,
-    -1.38,
-    -26.64,
-    -32.62
-  ),
-  c5 = c(-20.85, -1.82, 11.83, 9.45, 9.50, -0.78, -0.76, -0.39, -5.76, -6.07),
-  c6 = c(-34.47, -0.57, 2.81, 1.76, 1.98, -0.21, -0.17, -0.17, 0.10, 0.27)
+  c1 = c(-8.63, -3.00, 5.60, 13.58, 9.42, -1.51, -0.28, 0.01, -7.77, -6.20),
+  c2 = c(-91.90, -2.85, 5.85, 4.34, 6.04, -2.29, -2.23, -2.10, -2.53, -3.72),
+  c3 = c(-13.41, -2.00, 36.99, 20.95, 26.58, -0.74, -0.69, -0.42, -0.80, -0.80),
+  c4 = c(-190.92, -9.26, 16.60, -15.06, 14.71, -0.38, -1.09, -0.83, -21.32, -27.14),
+  c5 = c(-19.82, -1.67, 11.73, 9.37, 8.96, -0.77, -0.73, -0.36, -5.31, -5.50),
+  c6 = c(-34.53, -0.52, 2.72, 1.69, 2.04, -0.22, -0.15, -0.16, -0.06, 0.16)
 )
 
+# Significance: larger of the attribute and price robust p-values
 sig_raw <- tibble(
   attr = attr_df$attr,
-  c1 = c(".", ".", "", "", "*", "*", "", "", "*", "*"),
-  c2 = c("***", "***", ".", ".", "**", "***", "***", "***", "*", "**"),
+  c1 = c("", "*", "", "", "*", "*", "", "", "*", "*"),
+  c2 = c("***", "***", "*", ".", "***", "***", "***", "***", "*", "**"),
   c3 = c("**", "***", "***", "***", "***", "***", "***", "***", "", ""),
-  c4 = c("**", "**", "", "", ".", "", ".", "*", "**", "**"),
+  c4 = c("***", "***", "", "", "*", "", "*", "", "***", "***"),
   c5 = c("***", "***", "***", "***", "***", "***", "***", "*", "***", "***"),
-  c6 = c("***", "***", "**", "*", "", "**", "***", "***", "", "")
+  c6 = c("***", "***", "**", ".", ".", "**", "**", "***", "", "")
 )
 
 # ── CLASS METADATA ────────────────────────────────────────────────────────────
@@ -89,8 +79,8 @@ sig_raw <- tibble(
 class_meta <- tibble(
   id = c("c2", "c5", "c3", "c6", "c1", "c4"),
   num = 1:6,
-  n = c(661, 606, 485, 373, 252, 539),
-  share = c(23, 21, 17, 13, 9, 18),
+  n = c(683, 643, 475, 380, 325, 536),
+  share = c(22, 21, 16, 12, 11, 18),
   group = c(
     "sensitive",
     "sensitive",
@@ -153,7 +143,7 @@ class_chars <- list(
     "Highest vehicle budget · Most risk-taking"
   ),
   c5 = paste0(
-    "Only 5.2% never opt out\n",
+    "Only 4.6% never opt out\n",
     "High concern about EV battery functionality\n",
     "High Range anxiety\n",
     "High Refurbishment-averse\n",
@@ -449,7 +439,7 @@ ggsave(
 )
 
 ggsave(
-  "/Users/xnw17/Documents/GitHub/Conjoint_Survey_25/paper_writing/battery_paper/images/0_lc6_class_profiles_no_optout.png",
+  here("paper_writing", "battery paper", "battery_paper_full_trd", "1_trd_R1", "images", "0_lc6_class_profiles_no_optout.png"),
   plot = final_fig,
   width = 14,
   height = 8.5,

@@ -103,6 +103,7 @@ var_meta <- tribble(
   "knowledge_ev"        , "EV Battery Knowledge: Yes"                  , "Active Indicators"  , "number" ,
   "ev_charge"           , "Electrical Outlet Access"                   , "Active Indicators"  , "pct"    ,
   "hhveh_fuel"          , "Primary Household Vehicle Fuel Type: ICEV"  , "Active Indicators"  , "pct"    ,
+  "noveh"               , "No Household Vehicle"                              , "Active Indicators"  , "pct"    ,
   "veh_range"           , "Primary Vehicle Typical Range (miles)"      , "Active Indicators"  , "number" ,
   "suv"                 , "SUV Segment"                                , "Active Indicators"  , "pct"
 )

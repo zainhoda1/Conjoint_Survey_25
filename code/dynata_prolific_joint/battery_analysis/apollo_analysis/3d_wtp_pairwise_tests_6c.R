@@ -22,8 +22,8 @@ class_labels <- c("Class 5", "Class 1", "Class 3", "Class 6", "Class 2", "Class 
 # across attribute levels.
 #
 # Tested attributes:
-#   Range piecewise: pw1 (<130 mi), pw2 (130–200 mi), pw3 (200+ mi)
-#   Range loss rate: pw1 (<12%), pw2 (12–24%), pw3 (24%+)
+#   Range piecewise: pw1 (40–130 mi), pw2 (130–200 mi), pw3 (200–340 mi)
+#   Range loss rate: pw1 (5–12%), pw2 (12–24%), pw3 (24–34%)
 #   Refurbishment:   pack replace vs cell replace
 
 build_exprs <- function(cl) {
@@ -235,11 +235,11 @@ wide <- display_tbl %>%
 row_meta <- tribble(
   ~comparison             , ~tex_label                        , ~section ,
   "Range: pw1 - pw2"      , "40--130 mi minus 130--200 mi"    , "range"  ,
-  "Range: pw1 - pw3"      , "40--130 mi minus 200+ mi"        , "range"  ,
-  "Range: pw2 - pw3"      , "130--200 mi minus 200+ mi"       , "range"  ,
-  "Range loss: pw1 - pw2" , "$<$12\\% minus 12--24\\%"        , "loss"   ,
-  "Range loss: pw1 - pw3" , "$<$12\\% minus 24\\%+"           , "loss"   ,
-  "Range loss: pw2 - pw3" , "12--24\\% minus 24\\%+"          , "loss"   ,
+  "Range: pw1 - pw3"      , "40--130 mi minus 200--340 mi"        , "range"  ,
+  "Range: pw2 - pw3"      , "130--200 mi minus 200--340 mi"       , "range"  ,
+  "Range loss: pw1 - pw2" , "5--12\\% minus 12--24\\%"        , "loss"   ,
+  "Range loss: pw1 - pw3" , "5--12\\% minus 24--34\\%"           , "loss"   ,
+  "Range loss: pw2 - pw3" , "12--24\\% minus 24--34\\%"          , "loss"   ,
   "Refurb: pack - cell"   , "Pack replace minus Cell replace" , "refurb"
 )
 
@@ -267,12 +267,12 @@ col_spec <- paste0(
 )
 
 cls_headers <- c(
-  "Class 1 (n=661, 22.7\\%)",
-  "Class 2 (n=606, 20.8\\%)",
-  "Class 3 (n=485, 16.6\\%)",
-  "Class 4 (n=373, 12.8\\%)",
-  "Class 5 (n=252, 8.7\\%)",
-  "Class 6 (n=539, 18.5\\%)"
+  "Class 1 (n=683, 22.5\\%)",
+  "Class 2 (n=643, 21.1\\%)",
+  "Class 3 (n=475, 15.6\\%)",
+  "Class 4 (n=380, 12.5\\%)",
+  "Class 5 (n=325, 10.7\\%)",
+  "Class 6 (n=536, 17.6\\%)"
 )
 col_header <- paste0(" & ", paste(cls_headers, collapse = " & "), "\\\\")
 

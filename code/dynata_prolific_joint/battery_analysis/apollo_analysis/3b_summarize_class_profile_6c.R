@@ -46,7 +46,7 @@ data_model <- read_parquet(here(
       # !is.na(Veh_hh_count) &
       !is.na(Veh_hh_fuel) &
       # !is.na(Veh_primary_refuel_monthly) &
-      !is.na(Veh_primary_range) &
+      !is.na(Veh_primary_range_lc) & # 0 for no-vehicle households
       !is.na(ATT_EVB_environment) &
       !is.na(ATT_EVB_function)
   )
@@ -410,10 +410,10 @@ var_meta <- tribble(
   "mileage"                , "Mileage (10,000 miles)"                        , "WTP (*1000 USD) for Vehicle Attributes" , "dollar" ,
   "range_pw1"              , "BEV Range: 40-130 mi segment (per 100 miles)"  , "WTP (*1000 USD) for Vehicle Attributes" , "dollar" ,
   "range_pw2"              , "BEV Range: 130-200 mi segment (per 100 miles)" , "WTP (*1000 USD) for Vehicle Attributes" , "dollar" ,
-  "range_pw3"              , "BEV Range: 200+ mi segment (per 100 miles)"    , "WTP (*1000 USD) for Vehicle Attributes" , "dollar" ,
+  "range_pw3"              , "BEV Range: 200-340 mi segment (per 100 miles)"    , "WTP (*1000 USD) for Vehicle Attributes" , "dollar" ,
   "loss_pw1"               , "Range Loss Rate: 5-12% (per %)"                , "WTP (*1000 USD) for Vehicle Attributes" , "dollar" ,
   "loss_pw2"               , "Range Loss Rate: 12-24% (per %)"               , "WTP (*1000 USD) for Vehicle Attributes" , "dollar" ,
-  "loss_pw3"               , "Range Loss Rate: 24%+ (per %)"                 , "WTP (*1000 USD) for Vehicle Attributes" , "dollar" ,
+  "loss_pw3"               , "Range Loss Rate: 24-34% (per %)"                 , "WTP (*1000 USD) for Vehicle Attributes" , "dollar" ,
   "packreplace"            , "Battery Refurbishment: Pack Replace"           , "WTP (*1000 USD) for Vehicle Attributes" , "dollar" ,
   "cellreplace"            , "Battery Refurbishment: Cell Replace"           , "WTP (*1000 USD) for Vehicle Attributes" , "dollar" ,
   # Active variables

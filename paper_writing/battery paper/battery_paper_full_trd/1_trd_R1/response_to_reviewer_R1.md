@@ -100,6 +100,28 @@ Priority ranking (by risk to the paper's main claims):
 > replacement costs, and warranty coverage. Its observed effect should
 > therefore not be attributed specifically to warranty information.
 
+### Response
+We thank the reviewer's comments. We added two analyses.
+
+First, we estimate the WTP-space mixed logit model of Table 3 separately for respondents with short vs. long information treatment. Separate estimation gives each group its own scale parameter, which is equivalent to interacting every parameter (including scale) with the treatment. No mean WTP, standard deviation, or scale parameter differs significantly between these two groups (Wald test on the six mean WTPs, chi2(6) = 4.75, p = 0.577. LR test against the pooled model, chi2(12) = 8.16, p = 0.773). These results are reported in the new Supplementary Material S1 (Table S1).
+
+Second, we test the full distribution of opt-out choices (0 to 6 tasks), not only the all-six share. Section 5.3 opens with
+a new Table 6 summarizing opt-out behavior for each group and the full sample. The revised text reads (Section 5.3):
+
+> "Regarding the impact of the information treatment on opt-out, the share
+> of respondents who opted out of all six tasks is 6.87% (=104/1,513) for the
+> basic-information group and 6.80% (=106/1,559) for the extended-information
+> group. A chi-square test finds no difference in this share between
+> treatment groups (chi2 ≈ 0, p = 0.99). The full distribution of opt-out
+> choices also does not differ between arms (chi2(6) = 3.95, p = 0.684)."
+
+The split-sample WTP test is summarized in a new paragraph at the end of
+Section 5.1 that cites Supplementary Material S1 (quoted in full in
+response_to_reviewer_R1.tex).
+
+[TO ADD once drafted: the Sec 3.1 bundling sentence and the Sec 5.4 rewrite
+that removes the warranty attribution.]
+
 ### Diagnosis
 - Sec 5.3 (tex line 450) tests only the all-six opt-out share: 6.81%
   (103/1,513) basic vs 6.80% (106/1,559) extended, chi-square p = 1.00.
@@ -152,7 +174,11 @@ this comment).
       information, so effects cannot be attributed to any one component.
 - [ ] Sec 4 (Method): add a short paragraph specifying the split-sample
       comparison (arm-specific scale, z-tests, Wald and LR tests).
-- [ ] Sec 5.3 (line 450): report A1 to A3. If no WTP difference is significant,
+- [x] Sec 4.3 retitled "Opt-out and Thematic Analysis of Reasons", with
+      full-sample description added. 210 systematic opt-outs, 209 reasons.
+- [x] Sec 5.3 (line 450): report A1 to A3. Done 2026-12-16: new Table 6
+      (opt-out distribution) opens 5.3, treatment paragraph corrected
+      (104/1,513, p = 0.99) and moved under it, cites Supplementary S1. If no WTP difference is significant,
       say the treatment did not shift attribute valuations *within the
       precision of the test* (report the minimum detectable difference or CI
       widths).
@@ -160,9 +186,8 @@ this comment).
       warranties did not change stated purchasing decisions." Refer to the
       "extended battery information treatment" instead. Limit claims to what
       A1 to A3 show.
-- [ ] Add a short supplementary table with arm-specific WTPs and
-      difference tests
-      (Appendix A.5 or online supplement).
+- [x] Add a short supplementary table with arm-specific WTPs and
+      difference tests. Done: `supplementary_material.tex`, Table S1.
 - [ ] Contingency: if A1 shows significant WTP differences, the "visible
       attributes" argument in 5.4 needs reframing, and the Abstract
       sentence on information treatment needs checking.
@@ -211,28 +236,46 @@ Accept. Clarify timing, soften causal language, and add a pre-DCE-only
 sensitivity model.
 
 ### Analyses to run
-- [ ] B1. Re-estimate the 6-class LCCM with membership covariates limited to
-      pre-DCE items plus stable demographics (outlet access, primary vehicle
-      fuel type and range, SUV next, income, and optionally budget, age,
-      household vehicle count, neighbor EV ownership). Start from
-      `apollo_analysis/2b_6c_3threshold.R`.
-- [ ] B2. Compare B1 to the main model: class shares, class-specific WTPs
-      (side-by-side table), and agreement of posterior class assignment
-      (cross-tab and adjusted Rand index or % same modal class).
-- [ ] B3. Check whether the post-DCE attitudes differ by treatment arm
-      (t-tests or chi-square). If they do not, that supports the argument
-      that the information did not shift reported attitudes.
+- [x] B1. Re-estimate the 6-class LCCM with membership covariates limited to
+      pre-DCE items plus income (outlet access, ICEV-only household, primary
+      vehicle range, SUV next, income). Same 2,916 respondents, warm start
+      from the main estimates. Script: `apollo_analysis/2c_6c_3threshold_preDCE.R`.
+      Result (2026-12-16): LL -16,648.08, 96 parameters, BIC 34,234
+      (main: LL -16,537.86, 121 parameters, BIC 34,258). LR test of the five
+      post-DCE covariates: chi2(25) = 220.4, so they add to membership fit.
+- [x] B2. Compare B1 to the main model. Script: `3e_compare_preDCE_6c.R`.
+      Result: class shares change by at most 0.5 pp (Class 3: 16.6% vs
+      16.1%). 94.9% of respondents keep the same modal class, adjusted Rand
+      index 0.88. Class WTPs for Classes 1-5 correlate at r = 0.999, median
+      absolute change 3.8%. Significance by the paper's rule (max of
+      attribute and price robust p, as in Table A.1): in Classes 1-4 no WTP
+      significant at 5% loses significance or changes sign (Class 3 no-choice
+      ** to *). In Class 5, range loss <12%, pack, cell, and range 200+ go
+      from * to . (10% level), with similar point estimates. Two
+      insignificant WTPs flip sign (Class 4 pack replace, Class 5 range
+      <130 mi). Tables: `3g_preDCE_6c_tables.R` writes Table S2
+      (`s_preDCE_6c.tex`) and the response-letter WTP table
+      (`r2c2_wtp_compare.tex`). Output:
+      `code/output/model_output/battery_analysis/apollo/0_preDCE_6c_*.csv`.
+      Random-start check (2026-12-18, `2d_6c_3threshold_preDCE_random.R`,
+      `3f_compare_preDCE_random_6c.R`): two runs from random starting
+      values (seeds 3, 4) reach the same optimum (LL -16,648.08, same class
+      shares and price coefficients, 94.9% agreement with the main model).
+      Seeds 1 and 2 were interrupted before finishing.
+
 
 ### Manuscript edits
 - [x] Sec 3.1 (line 212): state explicitly which covariates were collected
       before and after the DCE.
-- [ ] Sec 4.2 (line 312): add a sentence that post-DCE attitudinal items are
+- [x] Sec 4.2 (line 312): add a sentence that post-DCE attitudinal items are
       treated as correlates of class membership, not prior determinants.
 - [ ] Sec 5.2.2 class profiles: scan for causal wording ("which shaped",
       "explains") about attitudes and rephrase as associations.
-- [ ] Add B1 and B2 as a robustness table in the appendix or supplement,
+- [x] Add B1 and B2 as a robustness table in the appendix or supplement,
       with one or two sentences in 5.2.1.
 - [x] Limitations paragraph (line 491): add the measurement-timing point.
+      Done 2026-12-18 (one sentence). Sec 4.2 sentence and Supplementary S2
+      also done. Response letter (.tex) has the Comment 2 response.
 
 
 ======================================================================
@@ -279,27 +322,42 @@ evidence: a cross-tab showing what the 7th class is, WTP comparison, and
 multi-start results. Acknowledge that BIC alone favors seven.
 
 ### Analyses to run
-- [ ] C1. Cross-tab posterior modal assignment, 6c vs 7c. Identify which 6c
+- [x] C1. Cross-tab posterior modal assignment, 6c vs 7c. Identify which 6c
       class(es) the 7th class draws from.
-- [ ] C2. Side-by-side WTP and key profile variables for the split classes.
-      Test whether the two 7c sub-classes differ on WTP (delta method, as in
-      `3d_wtp_pairwise_tests_6c.R`).
-- [ ] C3. Multi-start stability for 6c and 7c: 20 or more random starts
+      Result (2026-12-18, `3i_compare_6c_7c.R`): six 7c classes each match
+      one 6c class (93.5-98.1% of members from that class). The extra 7c
+      class (5.6%, 152 modal members) has no majority source: 63 from
+      Class 2, 63 from Class 6, 17 from Class 1. The six matched classes
+      reproduce the 6c WTPs (r = 0.999 for Classes 1-5, median absolute
+      change 5.1%).
+- [x] C2. Extra 7c class vs the 7c counterparts of its two source classes
+      (Classes 2 and 6), delta-method WTP differences: none of 20
+      significant (all p > 0.28). SEs of $1,400 to $171,000.
+- [-] C3. Multi-start stability for 6c and 7c (dropped, see below): 20 or more random starts
       (uncomment the `runif` start block or use `apollo_searchStart`). Report
       the share of runs reaching the best LL, LL spread, and whether class
       shares and main WTPs replicate across the top runs.
-- [ ] C4. Optional: average posterior class probabilities by modal class
-      (diagnostic of separation), 6c vs 7c.
-- [ ] C5. Optional: check whether the 5.6% class is precisely estimated (SEs,
-      number of significant WTPs). A class of about 163 people with mostly
-      insignificant WTPs supports keeping six.
+- [x] C4. Average posterior probability of the modal class: 0.813 (6c) vs
+      0.803 (7c). Extra 7c class: 0.757.
+- [x] C5. Extra 7c class: price coefficient -0.414 (p = 0.37), 0 of 10
+      WTPs significant at 5% (paper rule), refurbishment WTPs about
+      -$80,000. Other 7c classes: 7-8 of 10 significant, except the Class 6
+      counterpart (0 of 10, price p = 0.05).
+- [x] C3. Dropped (author decision 2026-12-18): C1, C2, C4, C5 are enough
+      for the response. Multi-start runs were stopped. Scripts
+      `2h_6c/7c_3threshold_multistart.R` and `3h_multistart_6c_7c.R` are kept
+      but not used in the paper.
 
 ### Manuscript edits
-- [ ] Sec 5.2.1 (line 363): rewrite the selection paragraph. State that BIC
+- [x] Sec 5.2.1 (line 363): rewrite the selection paragraph. Done
+      2026-12-18 as a footnote after "We selected a six-class solution..."
+      (author choice). Main-text sentences kept as written. State that BIC
       is lowest at seven classes (34,224 vs 34,258), then give the C1 to C3
       evidence for why six is kept.
-- [ ] Add an appendix table with the 6c vs 7c cross-tab and WTP comparison.
-- [ ] Add the multi-start result in one or two sentences (and a footnote on
+- [x] Add an appendix table with the 6c vs 7c cross-tab and WTP comparison.
+      Done as Supplementary S3, Table S3 (`3j_6c_7c_tables.R`,
+      `attachments/s_6c_7c.tex`).
+- [-] Dropped with C3: Add the multi-start result in one or two sentences (and a footnote on
       the number of starts).
 
 
@@ -518,11 +576,6 @@ explicitly does not ask for one.
 ### Analyses to run
 - [ ] F1. Pull the exact wording from the survey instrument (attribute
       definition page and choice card).
-- [ ] F2. Optional: interaction of pack replacement with displayed Year 3
-      SOH or range loss in the MXL, to show whether the penalty depends on
-      the displayed health. If it is flat, respondents penalize the history
-      itself regardless of displayed condition. Report only as supporting
-      evidence.
 
 ### Manuscript edits
 - [ ] Sec 3.1: state how the attribute was displayed (definition page
@@ -648,33 +701,6 @@ writes "p = 0.003," which breaks the paper's asterisk convention.
 - [ ] After Comment 4 corrections, recheck highlights.tex and the cover
       letter for the same unit error.
 
-
-======================================================================
-## R2 Work plan and checklist
-======================================================================
-
-Analysis (R, battery_analysis paths):
-- [ ] D1-D3 degradation conversion (fast, do first)
-- [ ] A1-A4 information treatment interactions
-- [ ] C1-C5 six vs seven classes, multi-start (longest run time, start early)
-- [ ] B1-B3 pre-DCE covariate sensitivity LCCM
-- [ ] E1-E4 screening flow, missing covariates, platform checks
-- [ ] F1-F2 pack replacement wording and optional interaction
-
-Manuscript (print proposed edits in chat before editing the .tex):
-- [ ] Comment 4 edits (Abstract, Intro, 4.1, Table 3, 5.1, 5.2.2, Conclusion)
-- [ ] Comment 7 edits (eqs 6-9, Table 3 SDs, line 312, line 371, line 392)
-- [ ] Comment 1 edits (3.1, 4, 5.3, 5.4)
-- [ ] Comment 3 edits (5.2.1, appendix table)
-- [ ] Comment 2 edits (3.1, 4.2, class profiles, limitations)
-- [ ] Comment 5 edits (3.2, 4.2, appendix)
-- [ ] Comment 6 edits (3.1, 5.4, limitations)
-- [ ] Recompile with latexmk, check cross-references and table numbering
-
-Response letter:
-- [ ] Draft point-by-point responses under each comment, quoting changed
-      text with page and line numbers from the revised PDF
-- [ ] Prepare marked-up (track changes) manuscript, e.g. latexdiff
 
 
 ######################################################################

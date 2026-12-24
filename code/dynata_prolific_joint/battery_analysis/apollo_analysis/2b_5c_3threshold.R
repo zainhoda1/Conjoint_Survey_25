@@ -22,7 +22,7 @@ data_model <- data_model %>%
       # !is.na(Veh_hh_count) &
       !is.na(Veh_hh_fuel) &
       # !is.na(Veh_primary_refuel_monthly) &
-      !is.na(Veh_primary_range) &
+      !is.na(Veh_primary_range_lc) & # 0 for no-vehicle households
       !is.na(ATT_EVB_environment) &
       !is.na(ATT_EVB_function) &
       !is.na(vehicle_typesuv)
@@ -132,6 +132,7 @@ apollo_beta = c(
   gamma_evb_environment_agree_a = 0,
   gamma_evb_function_disagree_a = 0,
   gamma_hhveh_fuel_a = 0,
+  gamma_noveh_a = 0,
   # gamma_veh_refuel_a = 0,
   gamma_veh_range_a = 0,
   gamma_suv_a = 0,
@@ -147,6 +148,7 @@ apollo_beta = c(
   gamma_evb_environment_agree_b = 0,
   gamma_evb_function_disagree_b = 0,
   gamma_hhveh_fuel_b = 0,
+  gamma_noveh_b = 0,
   # gamma_veh_refuel_b = 0,
   gamma_veh_range_b = 0,
   gamma_suv_b = 0,
@@ -162,6 +164,7 @@ apollo_beta = c(
   gamma_evb_environment_agree_c = 0,
   gamma_evb_function_disagree_c = 0,
   gamma_hhveh_fuel_c = 0,
+  gamma_noveh_c = 0,
   # gamma_veh_refuel_c = 0,
   gamma_veh_range_c = 0,
   gamma_suv_c = 0,
@@ -177,6 +180,7 @@ apollo_beta = c(
   gamma_evb_environment_agree_d = 0,
   gamma_evb_function_disagree_d = 0,
   gamma_hhveh_fuel_d = 0,
+  gamma_noveh_d = 0,
   # gamma_veh_refuel_d = 0,
   gamma_veh_range_d = 0,
   gamma_suv_d = 0,
@@ -192,6 +196,7 @@ apollo_beta = c(
   gamma_evb_environment_agree_e = 0,
   gamma_evb_function_disagree_e = 0,
   gamma_hhveh_fuel_e = 0,
+  gamma_noveh_e = 0,
   # gamma_veh_refuel_e = 0,
   gamma_veh_range_e = 0,
   gamma_suv_e = 0
@@ -209,6 +214,7 @@ apollo_fixed = c(
   "gamma_evb_environment_agree_e",
   "gamma_evb_function_disagree_e",
   "gamma_hhveh_fuel_e",
+  "gamma_noveh_e",
   # "gamma_veh_refuel_e",
   "gamma_veh_range_e",
   "gamma_suv_e"
@@ -323,8 +329,9 @@ apollo_lcPars = function(apollo_beta, apollo_inputs) {
     gamma_evb_environment_agree_a * (ATT_EVB_environment > 3) +
     gamma_evb_function_disagree_a * (ATT_EVB_function < 3) +
     gamma_hhveh_fuel_a * (Veh_hh_fuel == "icev_only") +
+    gamma_noveh_a * (Veh_hh_fuel == "no_vehicle") +
     # gamma_veh_refuel_a * Veh_primary_refuel_monthly +
-    gamma_veh_range_a * (Veh_primary_range / 100) +
+    gamma_veh_range_a * (Veh_primary_range_lc / 100) +
     gamma_suv_a * (vehicle_typesuv == 1)
 
   V[["class_b"]] = delta_b +
@@ -338,8 +345,9 @@ apollo_lcPars = function(apollo_beta, apollo_inputs) {
     gamma_evb_environment_agree_b * (ATT_EVB_environment > 3) +
     gamma_evb_function_disagree_b * (ATT_EVB_function < 3) +
     gamma_hhveh_fuel_b * (Veh_hh_fuel == "icev_only") +
+    gamma_noveh_b * (Veh_hh_fuel == "no_vehicle") +
     # gamma_veh_refuel_b * Veh_primary_refuel_monthly +
-    gamma_veh_range_b * (Veh_primary_range / 100) +
+    gamma_veh_range_b * (Veh_primary_range_lc / 100) +
     gamma_suv_b * (vehicle_typesuv == 1)
 
   V[["class_c"]] = delta_c +
@@ -353,8 +361,9 @@ apollo_lcPars = function(apollo_beta, apollo_inputs) {
     gamma_evb_environment_agree_c * (ATT_EVB_environment > 3) +
     gamma_evb_function_disagree_c * (ATT_EVB_function < 3) +
     gamma_hhveh_fuel_c * (Veh_hh_fuel == "icev_only") +
+    gamma_noveh_c * (Veh_hh_fuel == "no_vehicle") +
     # gamma_veh_refuel_c * Veh_primary_refuel_monthly +
-    gamma_veh_range_c * (Veh_primary_range / 100) +
+    gamma_veh_range_c * (Veh_primary_range_lc / 100) +
     gamma_suv_c * (vehicle_typesuv == 1)
 
   V[["class_d"]] = delta_d +
@@ -368,8 +377,9 @@ apollo_lcPars = function(apollo_beta, apollo_inputs) {
     gamma_evb_environment_agree_d * (ATT_EVB_environment > 3) +
     gamma_evb_function_disagree_d * (ATT_EVB_function < 3) +
     gamma_hhveh_fuel_d * (Veh_hh_fuel == "icev_only") +
+    gamma_noveh_d * (Veh_hh_fuel == "no_vehicle") +
     # gamma_veh_refuel_d * Veh_primary_refuel_monthly +
-    gamma_veh_range_d * (Veh_primary_range / 100) +
+    gamma_veh_range_d * (Veh_primary_range_lc / 100) +
     gamma_suv_d * (vehicle_typesuv == 1)
 
   V[["class_e"]] = delta_e +
@@ -383,8 +393,9 @@ apollo_lcPars = function(apollo_beta, apollo_inputs) {
     gamma_evb_environment_agree_e * (ATT_EVB_environment > 3) +
     gamma_evb_function_disagree_e * (ATT_EVB_function < 3) +
     gamma_hhveh_fuel_e * (Veh_hh_fuel == "icev_only") +
+    gamma_noveh_e * (Veh_hh_fuel == "no_vehicle") +
     # gamma_veh_refuel_e * Veh_primary_refuel_monthly +
-    gamma_veh_range_e * (Veh_primary_range / 100) +
+    gamma_veh_range_e * (Veh_primary_range_lc / 100) +
     gamma_suv_e * (vehicle_typesuv == 1)
 
   ### Settings for class allocation model

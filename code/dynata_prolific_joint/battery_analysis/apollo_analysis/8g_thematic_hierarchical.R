@@ -138,12 +138,15 @@ cat(
 # Larger gap between theme blocks stretches the figure vertically so it fills
 # a full landscape letter page (11 x 8.5 in) and gives the denser arc set room.
 PARENT_GAP <- 10
+MIN_SLOT <- 22
 
 parent_layout <- parent_meta %>%
   group_by(col) %>%
   arrange(idx, .by_group = TRUE) %>%
   mutate(
-    step_h = n + PARENT_GAP,
+    # small themes get a minimum slot so their two-line labels do not overlap
+    # the next theme's label
+    step_h = pmax(n, MIN_SLOT) + PARENT_GAP,
     cum_before = cumsum(step_h) - step_h,
     y_top = -cum_before,
     y_bot = y_top - n,

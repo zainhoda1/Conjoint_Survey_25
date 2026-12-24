@@ -68,6 +68,41 @@ data_variable <- data_variable %>%
     next_veh_budget_k = next_veh_budget / 1000
   )
 
+# Battery paper R1 (2026-12-21): one analysis sample for the MXL and the LCCM.
+# Households with no vehicle skip the fuel and primary-vehicle questions, so
+# they get their own fuel level instead of NA. 3a_variable_cleaning.R intends
+# this but its is.na() rule runs first; it is fixed here, not in 3a, because
+# 3a is shared with the vehicle paper. Primary-vehicle range is set to 0 for
+# them in a separate LCCM column (the no-vehicle dummy absorbs the level).
+# Respondents missing any class-membership covariate are then dropped.
+data_variable <- data_variable |>
+  mutate(
+    Veh_hh_fuel = if_else(
+      Veh_hh_count %in% 0 & is.na(Veh_hh_fuel),
+      "no_vehicle",
+      Veh_hh_fuel
+    ),
+    Veh_primary_range_lc = if_else(
+      Veh_hh_fuel %in% "no_vehicle",
+      0,
+      Veh_primary_range
+    )
+  ) |>
+  filter(if_all(
+    c(
+      ATT_range_anxiety,
+      ATT_risktaker,
+      ATT_EVB_environment,
+      ATT_EVB_function,
+      EV_charger,
+      knowledge_ev,
+      hhincome_num_10k,
+      Veh_hh_fuel,
+      Veh_primary_range_lc
+    ),
+    \(x) !is.na(x)
+  ))
+
 # variable correlation
 # cor(
 #   data_variable$next_veh_budget,
@@ -147,7 +182,7 @@ data_dce_dummy_apollo <- data_dce_dummy %>%
 
 
 data_covariate <- data_dce_dummy_apollo %>%
-  left_join(data_variable, by = "psid")
+  inner_join(data_variable, by = "psid") # complete-case sample (see above)
 # n_distinct(data_covariate$psid) #373
 
 data_covariate_num <- data_covariate %>%

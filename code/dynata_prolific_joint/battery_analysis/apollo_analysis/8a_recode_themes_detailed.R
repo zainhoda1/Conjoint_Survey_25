@@ -276,7 +276,89 @@ spec <- c(
   "1W1PgIMnv2WmH3HlymPgdf4V|22",
   "ktYzJl7RzBklACYA1aZYYPsi|21",
   "Yl7ZHUxLaDZ3Jp4eNhZ8fI6w|6",
-  "csPMMVWSGdm1KPlxpYjqiL1A|22"
+  "csPMMVWSGdm1KPlxpYjqiL1A|22",
+  # Added 2026-12-21: respondents restored by the screening fix
+  # (Prolific round 1 full opt-outs and Dynata duplicate design IDs)
+  "65ad37a40d19c949e9421f45|15",
+  "5cd07b16df63ac00183d9f52|21",
+  "615e124f13ee2ea863034b4a|4",
+  "67337bbfdcfadc70eae866e9|21",
+  "66611f308ccb44ab7f21984e|22",
+  "694190dba0c4642ccd01dfe0|7",
+  "6941e1f60598617017dd3496|21",
+  "665f6bfe542008b77c58bad0|1",
+  "665a84880bb1618d3ce0ff1e|21",
+  "66f5b020b7863a0b648358a9|7,11",
+  "677c01af998cc4cb005028ad|21",
+  "66b410222681531f50b06b85|11,12",
+  "6941df7934ea5ed9d231e393|6",
+  "62fbeca46caf4abaaf74b5f1|15",
+  "65563f4cf137044f7feaff1c|21",
+  "654d6c6c1045285e27dda890|4",
+  "65198ae1d2294dbc8561e90c|7",
+  "675de3bd64119cef93edfc75|3,4",
+  "668870f982e2742f009b33ac|2,5",
+  "673cd384f4972909bb0741d5|21",
+  "66817f4754e17e6ec71a44b0|1",
+  "664b700b38e720bf4c02dfd7|21",
+  "6530359834d591f5e70fab8a|21",
+  "65cffd6e775b4a30b1c0f8a4|10",
+  "6595e21cfdc75e849fba1b2c|21",
+  "66048b0c77a43e6495631be8|2,5",
+  "5e07a0898dffa00ff1aaf60f|6,20",
+  "67fd8520a5dcf6eaa319fc52|3,5",
+  "65fb5eba683d15948cc79f67|6",
+  "60fcd2e26a72c518d0b60738|24",
+  "62b9e94484e7ffb27d90f991|6",
+  "614dce13da7a52dbccdff837|21",
+  "673cc0c935b49103f2be1e27|4",
+  "60fdaf4b4555dabe6ea3d8e7|7",
+  "651090beae417ded35c4ef2f|4",
+  "66063a489d8661009501e7e6|21",
+  "55b5f6b6fdf99b713277dc94|21",
+  "66704c3ca4f76cc874a3fbab|22",
+  "66a1b9ba54b6718e7704b5da|21",
+  "67215a228dbf010d07a9e056|4",
+  "652e8ba76fd669377040d788|21",
+  "652cba032e33a68d9a24c25a|3,4,6",
+  "678f0bb28ec3307e4f1afb78|4",
+  "5848ad3bdb871400012da095|21",
+  "66547fc259d4bc7ed73542d0|1,4",
+  "6657b18b2a087799023ab560|21",
+  "6941acd2375f48064c068c4d|22",
+  "5b202c6c44127b00014025f4|6",
+  "61517db6a7589569521b2356|7,15,22",
+  "674d11d7a322833bc036f7e4|4,11,20",
+  "667398b0983d3278c68bc826|3,7",
+  "652ecb92078fe073ab29b920|2,11",
+  "59c3eeac05da9d0001402bcd|12",
+  "67450946b04fde22747d21e2|2,4,15,22",
+  "673ac16a6d3d6948ef635b35|4",
+  "5f7886666ffac4081e8afa08|21",
+  "674df68dd9794abb232fc4bb|4,10",
+  "63f7e17f0d3e1d8893733753|6",
+  "668b596bce6cb1fdb760e0b7|1",
+  "5da640b9640c5d00133f384b|5",
+  "5bde6cae18f1b9000174327a|6",
+  "66b954982818133f9ced358a|21",
+  "6526c3297277ece1f3273549|6,11",
+  "67f1f1d53b5c101545b04cfc|20",
+  "60cff3ba91773f75c9504567|21",
+  "5aebbea402d69a0001f1f487|21",
+  "60b96835d5cbb2261c7fd22c|2,22",
+  "66310a860f033cc890c25c00|14",
+  "67634ea9cb3b8160fc7f00f0|1",
+  "63da967fb1bbdcf1bfdf1009|15",
+  "66b61425c6abfeabcdc8c958|4,6,7,11",
+  "VWKpapm27UKvgXAVR8vrBoNC|22",
+  "PUpWiz0voR8tgz6tMvJImsDR|4,11,15",
+  "sCRLe6qkezqr7EO29LdOgUj7|4",
+  "SjNUlUG7OQvnZvSpbX5ztSdd|6",
+  "E4lvU3MyRNJNxPJRzHf0p6Vq|8",
+  "bg2Nwd3AGXOERyn1nVyi8Sfm|21",
+  "Ujm1pI0i8yQmkTswingbDVI2|21",
+  "gFVs35YQjzobFVLp7yvHgSW7|2",
+  "LRziQmf2mVZikzqK326kdb8K|2,4"
 )
 
 # ── Expand sparse spec into binary matrix ─────────────────────────────────────
@@ -358,10 +440,19 @@ text_lookup <- data_full %>%
   ) %>%
   select(psid, no_bev_selected0, treatment)
 
+# Keep only respondents in the current analysis sample (some coded
+# respondents were later removed by the R1 screening rules).
+model_psid <- read_parquet(here(
+  "data",
+  "dynata_prolific_joint",
+  "data_apollo_battery.parquet"
+))$psid
+
 detailed <- as_tibble(mat, rownames = "psid") %>%
   left_join(text_lookup, by = "psid") %>%
   relocate(psid, no_bev_selected0, treatment) %>%
-  mutate(n_subthemes = n_subthemes)
+  mutate(n_subthemes = n_subthemes) %>%
+  filter(psid %in% model_psid)
 
 # Parent rollups: 1 if any child sub-theme = 1
 for (p in names(parent_map)) {

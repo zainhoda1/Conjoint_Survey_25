@@ -1,0 +1,8 @@
+sh: line 1: 38361 Done                    cat code/output/model_output/battery_analysis/apollo/multistart/logs/jobs.txt
+     38362 Terminated: 15          | xargs -P 6 -L 1 sh -c 'Rscript code/dynata_prolific_joint/battery_analysis/apollo_analysis/2h_$0c_3threshold_multistart.R $1 > code/output/model_output/battery_analysis/apollo/multistart/logs/lc_$0c_$1.log 2>&1'
+6: line 1: 38425 Terminated: 15          Rscript code/dynata_prolific_joint/battery_analysis/apollo_analysis/2h_$0c_3threshold_multistart.R $1 > code/output/model_output/battery_analysis/apollo/multistart/logs/lc_$0c_$1.log 2>&1
+6: line 1: 43777 Terminated: 15          Rscript code/dynata_prolific_joint/battery_analysis/apollo_analysis/2h_$0c_3threshold_multistart.R $1 > code/output/model_output/battery_analysis/apollo/multistart/logs/lc_$0c_$1.log 2>&1
+6: line 1: 41717 Terminated: 15          Rscript code/dynata_prolific_joint/battery_analysis/apollo_analysis/2h_$0c_3threshold_multistart.R $1 > code/output/model_output/battery_analysis/apollo/multistart/logs/lc_$0c_$1.log 2>&1
+6: line 1: 42718 Terminated: 15          Rscript code/dynata_prolific_joint/battery_analysis/apollo_analysis/2h_$0c_3threshold_multistart.R $1 > code/output/model_output/battery_analysis/apollo/multistart/logs/lc_$0c_$1.log 2>&1
+6: line 1: 41752 Terminated: 15          Rscript code/dynata_prolific_joint/battery_analysis/apollo_analysis/2h_$0c_3threshold_multistart.R $1 > code/output/model_output/battery_analysis/apollo/multistart/logs/lc_$0c_$1.log 2>&1
+6: line 1: 43487 Terminated: 15          Rscript code/dynata_prolific_joint/battery_analysis/apollo_analysis/2h_$0c_3threshold_multistart.R $1 > code/output/model_output/battery_analysis/apollo/multistart/logs/lc_$0c_$1.log 2>&1

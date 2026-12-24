@@ -10,6 +10,8 @@
 \usepackage{caption}
 \usepackage{adjustbox}
 \usepackage{hyperref}
+\usepackage{xcolor}
+\DeclareRobustCommand{\blueabs}{\color{blue}}
 
 % Supplementary tables are numbered S1, S2, ...
 \renewcommand{\thetable}{S\arabic{table}}
@@ -26,23 +28,56 @@
 \title [mode = title]{Supplementary Material for ``Consumer Valuation of Battery Health Attributes in Used Electric Vehicles''}
 
 \begin{abstract}
-This document reports the test of the information treatment referenced in Section~5.3 of the main paper.
+\blueabs This document reports the test of the information treatment referenced in Sections~5.1 and 5.3 of the main paper (S1), a sensitivity analysis of the latent class membership model referenced in Section~4.2 (S2), a comparison of the six- and seven-class models referenced in Section~5.2.1 (S3), and the sample screening and platform comparison referenced in Section~3.2 (S4).
 \end{abstract}
 
 \maketitle
+\color{blue}
 
 \section*{S1. Information Treatment and Choice Behavior}
+\color{blue}
 
 Section~3.1 of the main paper describes the two information treatments. The extended treatment adds expected battery lifetime, replacement cost, and warranty coverage to the basic description of range and SOH. Any effect therefore reflects this bundle of information, not any single component.
 
 To test whether the treatment changed attribute valuations, we estimate the WTP-space mixed logit model of Table~3 separately for each treatment arm. Separate estimation lets the scale parameter differ between arms, so a difference in choice consistency cannot appear as a difference in WTP. It is equivalent to a pooled model in which every parameter, including scale, is interacted with the treatment.
 
-Table~\ref{table:s_info_treat_mxl} reports the estimates. No mean WTP, standard deviation, or scale parameter differs significantly between arms. A Wald test does not reject equal mean WTPs ($\chi^2(6) = 4.75$, $p = 0.577$), and a likelihood-ratio test against the pooled model in Table~3 does not reject equality of all 12 parameters ($\chi^2(12) = 8.16$, $p = 0.773$). The largest point differences are the refurbishment penalties, which are about \$1,100 (pack) and \$1,400 (cell) larger in the extended arm. Neither is significant at the 5\% level.
+Table~\ref{table:s_info_treat_mxl} reports the estimates. A Wald test does not reject equal mean WTPs ($\chi^2(6) = 9.55$, $p = 0.145$), and a likelihood-ratio test against the pooled model in Table~3 does not reject equality of all 12 parameters ($\chi^2(12) = 11.68$, $p = 0.471$). No standard deviation or scale parameter differs significantly between arms. The largest differences are the refurbishment penalties, which are about \$1,370 (pack) and \$1,770 (cell) larger in the extended arm. The cell difference is significant at the 5\% level, and the pack difference is not.
 
-Table~6 of the main paper reports the full distribution of opt-out choices by treatment arm, not only the share of respondents who opted out of all six tasks. The two distributions are nearly identical ($\chi^2(6) = 3.95$, $p = 0.684$), with 1.12 opt-outs per respondent on average in the basic arm and 1.11 in the extended arm.
+Table~6 of the main paper reports the full distribution of opt-out choices by treatment arm, not only the share of respondents who opted out of all six tasks. The two distributions do not differ significantly ($\chi^2(6) = 6.16$, $p = 0.405$), with 1.22 opt-outs per respondent on average in the basic arm and 1.30 in the extended arm.
 
-Within the precision of these tests, the extended information treatment did not change how respondents valued battery-health attributes or how often they chose the opt-out.
+Within the precision of these tests, the extended information treatment did not change how respondents valued battery-health attributes overall or how often they chose the opt-out. The one exception is a larger penalty for cell-level refurbishment in the extended arm, consistent with the added information on replacement cost.
 
 \input{attachments/s_info_treat_mxl.tex}
+
+\section*{S2. Class Membership Model with Pre-DCE Covariates}
+\color{blue}
+
+Five of the covariates in the main class membership model were measured after the choice tasks. This section re-estimates the six-class model with only covariates measured before the choice tasks, plus household income. Table~\ref{table:s_preDCE_6c} compares the two models. Class shares differ by at most 0.5 percentage points, and 95.2\% of respondents have the same most likely class in both models. Class-specific WTPs in Classes 1 to 5 correlate at 0.999, with a median absolute change of 2.8\%. No WTP that is significant at the 5\% level changes sign, and only two lose significance at that level: the Class~5 WTP for mileage ($-$\$3,000* in the main model and $-$\$2,810 in the pre-DCE model) and the Class~6 WTP for range loss between 12\% and 24\% ($-$\$1,090* and $-$\$1,050 at the 10\% level). 
+
+The post-DCE covariates improve the fit of the membership model, so the main paper keeps them and interprets them as associations with class membership, not as prior determinants of preferences.
+
+\input{attachments/s_preDCE_6c.tex}
+
+\section*{S3. Six- versus Seven-Class Model}
+\color{blue}
+
+Table~\ref{table:s_6c_7c} shows what the seventh class adds.
+
+Six of the seven classes in the seven-class model each correspond to one class of the six-class model, drawing 93--98\% of their members from it, and their WTPs are nearly identical (correlation 0.999 for Classes 1--5). The additional class holds 6.1\% of respondents and draws mainly from Classes 6 and 2. Its price coefficient is not significant, none of its ten WTPs is significant at the 5\% level, and none differs significantly from the WTPs of the two classes it draws from (delta-method tests, all $p > 0.35$). Adding it does not improve class separation (average posterior probability of the assigned class 0.81 versus 0.82). The eight-class model has the lowest BIC (35,133 versus 35,191 for six classes, and 35,145 for seven). It keeps the additional class above (6.2\% of respondents) and adds a 6.1\% class that draws 71\% of its members from Class~2 and has a much larger price coefficient ($-4.66$ versus $-1.23$). We therefore keep the six-class model.
+
+\input{attachments/s_6c_7c.tex}
+
+
+\section*{S4. Sample Screening and Platform Comparison}
+\color{blue}
+In line with the funder's commercial product disclaimer, the two survey platforms are labeled Platform~A and Platform~B. Both platforms are widely used for online survey research, but they recruit and compensate respondents differently. Platform~A is a market research panel that recruits members through its own and partner networks, including loyalty and rewards programs, and compensates them through its own incentive programs. Platform~B is a participant pool built for academic research. It verifies participants' identities, pays participants directly for each study at a rate set by the researcher above a minimum hourly rate, and lets researchers filter participants by their record in previous studies. On Platform~B, we limited the study to participants with an approval rate of at least 99\% in previous studies. Each platform assigns its own anonymous identifiers, so respondents cannot be linked across platforms. Some overlap is possible because people can belong to several panels, but duplicate entries within each platform were removed.
+
+We collected an initial wave on each platform with the same survey instrument and compared data quality under the same screening rules. Table~\ref{table:s_sample_flow} reports the sample flow by platform. Platform~A respondents failed the embedded attention check far more often than Platform~B respondents (28.9\% versus 2.8\%). The timing screen removed 5.8\% of Platform~A respondents, compared with 4.0\% of Platform~B respondents. Platform~A respondents also opted out of all six choice tasks more often (16.3\% versus 7.1--10.8\% across Platform~B waves). Based on these results, we collected the remaining sample on Platform~B, and Platform~A contributes only 12.3\% of the final sample.
+
+\input{attachments/s_sample_flow.tex}
+
+To assess whether platform composition affects the main results, we estimate the mixed logit model of Table~3 separately for each platform (Table~\ref{table:s_platform_mxl}). As in S1, separate estimation lets the scale parameter differ between groups. The Platform~A scale parameter is smaller (0.66 versus 1.09), which indicates noisier choices. Platform~A respondents also value range less (\$7,330 versus \$11,400 per 100 miles, a difference significant at the 5\% level). None of the other mean WTPs differs significantly between platforms at the 5\% level, although a joint Wald test rejects equality of the six means. Because Platform~B contributes 88\% of the final sample, its estimates are close to the full-sample estimates in Table~3. Platform composition therefore has little effect on the main results. The platform-split estimates also agree with the data-quality comparison that led us to collect the remaining sample on Platform~B.  
+
+\input{attachments/s_platform_mxl.tex}
 
 \end{document}

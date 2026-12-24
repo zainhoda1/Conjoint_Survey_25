@@ -235,7 +235,7 @@ table_optout <- c(
   "\\end{tabular}",
   "\\end{adjustbox}",
   "\\begin{minipage}{\\textwidth}\\footnotesize",
-  "Cells show the number of respondents (row percentage), based on observed DCE choices. Of the 210 respondents who opted out of all six tasks, 209 answered the follow-up question on reasons.",
+  "Cells show the number of respondents (row percentage), based on observed DCE choices. All 273 respondents who opted out of all six tasks answered the follow-up question on reasons.",
   "\\end{minipage}",
   "\\end{table}"
 )
